@@ -239,7 +239,7 @@ input[type=range]{width:100%;margin-top:10px;accent-color:#9fc0e6;height:28px}
 </header>
 
 <nav><div class="wrap" id="nav">
- <a href="#desafio">Desafio</a><a href="#plano">Plano</a><a href="#dados">Dados</a><a href="#ferramentas">Ferramentas</a><a href="#criativos">Criativos</a><a href="#captacao">Briefing</a><a href="#apresentador">Apresentador</a><a href="#ita">Feedback Itá</a><a href="#jorge">Passagem Jorge</a><a href="#arquivos">Arquivos</a><a href="#relatorios">Relatórios</a>
+ <a href="#desafio">Desafio</a><a href="#plano">Plano</a><a href="#dados">Dados</a><a href="#ferramentas">Ferramentas</a><a href="#criativos">Criativos</a><a href="#captacao">Briefing</a><a href="#apresentador">Apresentador</a><a href="#ita">Feedback Itá</a><a href="#historico">Histórico</a><a href="#jorge">Passagem Jorge</a><a href="#arquivos">Arquivos</a><a href="#relatorios">Relatórios</a>
 </div></nav>
 
 
@@ -439,6 +439,25 @@ input[type=range]{width:100%;margin-top:10px;accent-color:#9fc0e6;height:28px}
 
 </main><div class="pband"><div class="pimg" style="background-image:url(img/entrada.jpg)"></div><p class="pquote">Nada se perde. <em>Histórico, pixel e públicos</em> passam para a W3W.</p></div>
 <main class="wrap">
+<section id="historico">
+ <h2>O que o Jorge <em>entregou</em></h2>
+ <p class="lead">Leitura dos arquivos e prints recebidos em dezembro. É o ponto de partida do piloto.</p>
+ <div class="kpis">
+  <div><span>Leads reais no site</span><b>6</b><p>8 a 23/nov · 3 linhas eram testes</p></div>
+  <div><span>Visitas na página</span><b>168</b><p>21 iniciaram o formulário</p></div>
+  <div><span>Objetivo declarado</span><b>100% morar</b><p>Nenhum lead de investidor</p></div>
+  <div><span>Orçamento</span><b>R$ 300–500 mil</b><p>3 querem já · 2 em 3–6 meses</p></div>
+ </div>
+ <div class="loopsteps" style="margin-top:44px">
+  <div><b>Criativos que trouxeram lead</b><p>Carrossel do decorado (CAD02): 4 leads. Vídeo de Moema (VAD03): 2 leads. Público 28–55, homens e mulheres, geolocalizado.</p></div>
+  <div><b>Formulário nativo performou melhor</b><p>Segundo o Jorge, as campanhas com formulário dentro do Instagram renderam mais que as do site. Vamos testar os dois lados no piloto.</p></div>
+  <div><b>Pixel só pelo navegador</b><p>PageView, IniciouFormulário e Lead chegam sem API de Conversões. O Meta aprende pouco; configurar a API é prioridade da semana 1.</p></div>
+  <div><b>Ninguém registrou o desfecho</b><p>A coluna "Qualificado/Desqualificado" veio vazia. Sem esse retorno não dá para otimizar por lead bom. É o que o Pipedrive resolve.</p></div>
+  <div><b>Landing page é da agência dele</b><p>O formulário está no domínio instintodigital.com.br. Precisamos de uma página nossa antes de subir as campanhas.</p></div>
+  <div><b>Referência do Seiza</b><p>A planilha "RISE" (leads do Seiza) traz um modelo de pontuação por renda, interesse e aderência. Vamos usar a mesma lógica no nosso funil.</p></div>
+ </div>
+</section>
+
 <section id="jorge">
  <h2>Passagem do tráfego com o Jorge</h2>
  <p class="lead">O que precisamos receber para assumir o tráfego do Síntese sem perder histórico nem aprendizado do pixel. A lista marca o que já chegou (fica salvo para todos).</p>
@@ -522,7 +541,7 @@ function par(){tick=false;const y=scrollY;if(y<innerHeight*1.2){cover.style.back
 if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
 const car=document.querySelector('.car');const step=()=>car.querySelector('img').clientWidth+10;
 $('#prev').addEventListener('click',()=>car.scrollBy({left:-step(),behavior:'smooth'}));$('#next').addEventListener('click',()=>car.scrollBy({left:step(),behavior:'smooth'}));
-const items=['Acesso ao BM: W3W como parceira (conta de anúncios, pixel, página, Instagram)','Acesso ao Google Ads / Analytics / Tag Manager','Relatório das campanhas (investimento, CTR, custo por lead, leads)','Públicos que funcionaram e públicos já criados','Criativos que rodaram e os melhores','Formulários e planilha de leads gerados','Integrações de lead e API de Conversões','Landing page: link, domínio e acesso','Forma de pagamento e orçamento usado','Observações do Jorge sobre o que funcionou'];
+const items=['Planilha de leads do formulário (recebida)','Prints do pixel e dos criativos (recebidos)','Acesso ao BM: W3W como parceira (conta de anúncios, pixel, página, Instagram)','Acesso ao Google Ads / Analytics / Tag Manager','Relatório das campanhas (investimento, CTR, custo por lead, leads)','Públicos que funcionaram e públicos já criados','Criativos que rodaram e os melhores','Formulários e planilha de leads gerados','Integrações de lead e API de Conversões','Landing page: link, domínio e acesso','Forma de pagamento e orçamento usado','Observações do Jorge sobre o que funcionou'];
 let done={};
 const ro2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro2.unobserve(e.target)}}),{rootMargin:"0px 0px 0px 0px",threshold:0.01});document.querySelectorAll('.reveal').forEach(el=>ro2.observe(el));
 const dz=$('#drop');['dragenter','dragover'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('over')}));
