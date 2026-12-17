@@ -69,15 +69,18 @@ section{position:relative}
 .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 36px;margin-top:clamp(70px,8vw,120px)}
 .feat h3{font-size:26px;font-weight:300;letter-spacing:-.02em}.feat p{color:var(--mut2);margin-top:10px;font-size:16px}
 @media(max-width:900px){.aph{grid-template-columns:1fr}.comp{grid-template-columns:1fr 1fr;gap:12px}.c1{grid-column:1/3;aspect-ratio:4/4.4}.c2{grid-column:1/2;margin-top:0!important}.c3{grid-column:2/3;margin-top:0!important;aspect-ratio:4/5}.c4{grid-column:1/3}.feat{grid-template-columns:1fr;gap:30px}}
-.ben{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(60px,7vw,100px)}
-.ben>div{background:#fff;padding:34px 30px 38px}.ben b{display:block;font:300 26px/1.15 var(--f);letter-spacing:-.02em}.ben p{color:var(--mut2);margin-top:12px;font-size:16px}
+.ben{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(60px,7vw,100px);background:#fff}
+.ben>div{display:flex;gap:22px;align-items:flex-start;padding:30px 32px;box-shadow:inset 0 -1px 0 #ebe5da}.ben>div:nth-child(odd){box-shadow:inset 0 -1px 0 #ebe5da,inset -1px 0 0 #ebe5da}
+.ben .ic{flex:none;width:52px;height:52px;display:grid;place-items:center;background:var(--iv)}.ben svg{width:26px;height:26px;fill:none;stroke:var(--bz);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.ben b{display:block;font:300 22px/1.2 var(--f);letter-spacing:-.01em}.ben p{color:var(--mut2);margin-top:6px;font-size:15.5px}
+@media(max-width:900px){.ben{grid-template-columns:1fr;margin-left:-22px;margin-right:-22px}.ben>div{padding:24px 22px}.ben>div:nth-child(odd){box-shadow:inset 0 -1px 0 #ebe5da}}
 .gh{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:clamp(100px,11vw,160px)}
 .arr.dk button{box-shadow:inset 0 0 0 1px var(--dk);color:var(--dk)}.arr.dk button:hover{background:var(--dk);color:#fff}
 .ap .ilus{color:var(--mut2)}.cg figure{flex-basis:min(560px,84vw)}.cg .im{aspect-ratio:4/3}.ap .car figcaption span{color:var(--mut2)}
 .ft{padding:clamp(110px,13vw,200px) 0;background:var(--dk)}
 .ftg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(30px,6vw,100px);align-items:start}
 .fl{margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.fl div{padding:18px 0;box-shadow:inset 0 -1px 0 #253145}.fl dt{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--lt)}.fl dd{margin:6px 0 0;font-size:18px;color:var(--iv)}
-@media(max-width:900px){.ben{grid-template-columns:1fr}.ftg{grid-template-columns:1fr}.fl{grid-template-columns:1fr}}
+@media(max-width:900px){.ftg{grid-template-columns:1fr}.fl{grid-template-columns:1fr}}
 /* planta */
 .pl{padding:clamp(110px,13vw,200px) 0;background:var(--iv2);color:var(--dk)}
 .plg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(30px,5vw,80px);align-items:center}
@@ -171,14 +174,7 @@ footer .w{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}foo
     <div class="rv"><p class="kick">Por que este apartamento</p><h2>Espaço, privacidade e tempo livre.</h2></div>
     <p class="lead rv d1">Uma planta de 227 m² pensada para quem recebe, trabalha de casa e não abre mão de silêncio. Pronto para o seu projeto, num endereço onde a cidade funciona a pé.</p>
   </div>
-  <div class="ben">
-    <div class="rv"><b>Privacidade de casa</b><p>Hall privativo: o elevador abre direto na sua porta, com acesso controlado.</p></div>
-    <div class="rv d1"><b>Suíte master de verdade</b><p>Closet e dois banheiros, um dele e um dela, com terraço próprio.</p></div>
-    <div class="rv d2"><b>Para receber bem</b><p>Sala integrada a um terraço de mais de 9 metros de frente, com vista aberta.</p></div>
-    <div class="rv"><b>Garagem sem disputa</b><p>4 vagas demarcadas no mesmo subsolo, duas grandes, e depósito privativo.</p></div>
-    <div class="rv d1"><b>Pronto para o futuro</b><p>Recarga para carro elétrico, gerador para todas as unidades e persianas automatizadas.</p></div>
-    <div class="rv d2"><b>Do seu jeito</b><p>Entregue no contrapiso, pronto para o seu projeto de interiores, sem reforma para desfazer.</p></div>
-  </div>
+  <div class="ben"><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12v17"/><path d="M3 21h18"/><path d="M10 12h.01"/><path d="M14 4v17"/></svg></span><div><b>Hall privativo</b><p>O elevador abre direto na sua porta, com acesso controlado.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M3 21v-3M21 21v-3"/><path d="M6 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M12 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/></svg></span><div><b>Suíte master completa</b><p>Closet, banho dele e banho dela, com terraço próprio.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M12 1v1M5.6 3.6l.7.7M18.4 3.6l-.7.7M2 13h20M4 13v8M20 13v8M8 13v8M12 13v8M16 13v8"/></svg></span><div><b>Terraço social</b><p>Mais de 9 m de frente, integrado à sala, com vista aberta.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18"/><path d="M8 7l4-4 4 4M8 17l4 4 4-4"/><path d="M3 3h4M3 21h4"/></svg></span><div><b>Pé-direito de 2,85 m</b><p>Na sala, nas suítes e na cozinha. Mais luz e mais ar.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14l-1.5-6.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5z"/><path d="M5 17v3M19 17v3M3 13h2M19 13h2"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/></svg></span><div><b>4 vagas demarcadas</b><p>Duas médias e duas grandes no mesmo subsolo, com depósito privativo.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 13h6l-1 9 8-11h-6z"/></svg></span><div><b>Carro elétrico</b><p>Infraestrutura para recarga na garagem.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7V4h4v3M13 11l-2 3h3l-2 3"/></svg></span><div><b>Gerador total</b><p>Energia garantida para todas as unidades.</p></div></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l3-1 12-12-2-2L4 18z"/><path d="M14 6l2 2M15 3l6 6"/></svg></span><div><b>Pronto para personalizar</b><p>Entregue no contrapiso, sem reforma para desfazer.</p></div></div></div>
 </div>
 <div class="w gh rv"><div><p class="kick">Inspiração</p><h2 style="font-size:clamp(34px,4vw,60px)">Como ele pode ficar.</h2></div><div class="arr dk"><button type="button" data-c="cg" data-d="-1" aria-label="Anterior">←</button><button type="button" data-c="cg" data-d="1" aria-label="Próxima">→</button></div></div>
 <div class="car cg" id="cg">
