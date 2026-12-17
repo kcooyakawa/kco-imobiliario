@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Residência 227 m² · 3 suítes · Zona Sul de São Paulo</title>
+<title>Apartamento 227 m² · 3 suítes · Zona Sul de São Paulo</title>
 <meta name="description" content="Apartamento de 227 m² em andar alto, com 3 suítes, 4 vagas demarcadas, hall privativo e lazer completo. Agende sua visita.">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Residência 227 m² · 3 suítes · andar alto">
+<meta property="og:title" content="Apartamento 227 m² · 3 suítes · andar alto">
 <meta property="og:description" content="Hall privativo, 4 vagas demarcadas, lazer completo e serviços. Tudo ao alcance, perto das maiores empresas de São Paulo.">
 <meta property="og:image" content="https://kcooyakawa.github.io/kco-imobiliario/r227/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -55,8 +55,8 @@ h2{font-size:clamp(40px,5.4vw,84px)}
 .hero .vd{position:relative;overflow:hidden;min-height:100svh}
 .hero .vd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zm 14s ease-out forwards}
 @keyframes zm{to{transform:scale(1)}}
-.hero .vd::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dk) 0%,rgba(14,21,34,0) 22%)}
-@media(max-width:900px){.hero{grid-template-columns:1fr;position:relative}.hero .vd{position:absolute;inset:0;min-height:0}.hero .vd::after{background:linear-gradient(180deg,rgba(14,21,34,.92) 0%,rgba(14,21,34,.78) 55%,rgba(14,21,34,.95) 100%)}.hero .tx{position:relative;z-index:1;padding:120px 22px 34px;min-height:100svh}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
+.hero .vd::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dk) 0%,rgba(14,21,34,0) 14%)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;position:relative}.hero .vd{position:absolute;inset:0;min-height:0}.hero .vd::after{background:linear-gradient(180deg,rgba(10,9,8,.88) 0%,rgba(10,9,8,.7) 50%,rgba(10,9,8,.35) 78%,rgba(10,9,8,.85) 100%)}.hero .tx{position:relative;z-index:1;padding:120px 22px 34px;min-height:100svh}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
 /* sections */
 section{position:relative}
 .ap{padding:clamp(110px,13vw,200px) 0;background:var(--iv);color:var(--dk)}.ap .lead{color:var(--mut2)}
@@ -147,7 +147,7 @@ footer .w{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}foo
 </head>
 <body>
 <nav class="nav" id="nav"><div class="w">
-  <a class="wm" href="#topo"><b>Residência</b> <span>227</span></a>
+  <a class="wm" href="#topo" aria-label="Início">W3W <span>Imóveis</span></a>
   <ul id="menu"><li><a href="#apartamento">O apartamento</a></li><li><a href="#ficha">Ficha técnica</a></li><li><a href="#planta">Planta</a></li><li><a href="#lifestyle">Lifestyle</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#contato">Contato</a></li></ul>
   <a class="btn" href="#contato">Agendar visita</a>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
@@ -317,7 +317,7 @@ document.querySelectorAll('.fwrap').forEach(w=>{const f=w.querySelector('form'),
   const lead={data:new Date().toLocaleString('pt-BR'),nome,whats,email:d.get('email')||'',metragem:'227 m² · 3 suítes',quer:'Visita',horario:d.get('horario'),origem:utm||'direto',pagina:'r227'};
   sb.disabled=true;sb.textContent='Enviando…';
   if(CFG.sheet.startsWith('https://')){try{await fetch(CFG.sheet,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)})}catch{}}
-  try{window.fbq&&fbq('track','Lead',{content_name:'Residência 227'})}catch{}
+  try{window.fbq&&fbq('track','Lead',{content_name:'Apartamento 227'})}catch{}
   try{window.gtag&&gtag('event','generate_lead',{form:'r227'})}catch{}
   const msg=`Olá! Vi o anúncio do apartamento de 227 m² com 3 suítes e quero agendar uma visita.\nNome: ${nome}\nMelhor horário: ${lead.horario}`;
   w.querySelector('.wa').href=`https://wa.me/${CFG.whats}?text=${encodeURIComponent(msg)}`;f.style.display='none';w.querySelector('.ok').classList.add('on')})});
