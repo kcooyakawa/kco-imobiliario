@@ -13,26 +13,23 @@
 <meta property="og:image" content="https://kcooyakawa.github.io/kco-imobiliario/pdc-lp/og.jpg">
 <meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kcooyakawa.github.io/kco-imobiliario/pdc-lp/og.jpg">
-<meta name="theme-color" content="#12161c">
+<meta name="theme-color" content="#1f2d45">
 <!-- PIXEL_META -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:'PP Neue Montreal';src:url(fonts/ppneuemontreal-light.woff2) format('woff2');font-weight:300;font-display:swap}
-@font-face{font-family:'PP Neue Montreal';src:url(fonts/ppneuemontreal-regular.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:'PP Neue Montreal';src:url(fonts/ppneuemontreal-semibold.woff2) format('woff2');font-weight:500 600;font-display:swap}
-@font-face{font-family:'PP Editorial New';src:url(fonts/ppeditorial-ultralight-italic.woff2) format('woff2');font-weight:200 300;font-style:italic;font-display:swap}
-:root{--bg:#12161c;--bg2:#1a2029;--bg3:#222a35;--ink:#eef1f5;--mut:#a9b3c1;--sky:#9fc0e6;--f:"PP Neue Montreal",system-ui,sans-serif;--s:'PP Editorial New',Georgia,serif}
+:root{--bg:#f6f4f0;--bg2:#ffffff;--bg3:#ece8e1;--ink:#1d2433;--mut:#5d6573;--sky:#a8774f;--dusk:#1f2d45;--dusk2:#273856;--f:"Jost",system-ui,sans-serif;--s:"Cormorant Garamond",Georgia,serif}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%}
 .w{max-width:1280px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
 .sec{padding:clamp(80px,11vw,160px) 0}
-h1,h2,h3{font-weight:300;margin:0;letter-spacing:-.02em}
+h1,h2,h3{font-weight:300;margin:0;letter-spacing:-.01em}
 h2{font-size:clamp(38px,5vw,68px);line-height:1;text-wrap:balance;margin-bottom:20px}
-em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0}
+em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0;color:var(--sky)}
 .lead{font-size:clamp(18px,1.4vw,21px);color:var(--mut);max-width:44ch;margin:0}
-.btn{font:500 16px var(--f);min-height:52px;padding:0 26px;border:0;border-radius:0;background:var(--ink);color:#111;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:background .2s,transform .15s}
-.btn:hover{background:var(--sky)}.btn:active{transform:scale(.98)}
-.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.ghost:hover{color:#111}
+.btn{font:400 15px var(--f);letter-spacing:.08em;text-transform:uppercase;min-height:52px;padding:0 28px;border:0;border-radius:0;background:var(--sky);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:background .2s,transform .15s}
+.btn:hover{background:#8d6241}.btn:active{transform:scale(.98)}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #fff}.ghost:hover{background:#fff;color:var(--ink)}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
@@ -41,22 +38,22 @@ em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0}
 <body>
 
 <style>
-.nav{position:absolute;top:0;left:0;right:0;z-index:5}.nav .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav{position:absolute;top:0;left:0;right:0;z-index:5}.nav .w{display:flex;align-items:center;justify-content:space-between;height:96px}
 .logo{height:30px;width:auto;color:#fff}.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-.hero{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;background:#12161c url(img/capa.webp) center 30%/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,22,28,.85) 0%,rgba(18,22,28,.4) 45%,rgba(18,22,28,0) 70%),linear-gradient(180deg,rgba(18,22,28,.75) 0%,rgba(18,22,28,.25) 40%,rgba(18,22,28,.35) 65%,rgba(18,22,28,1) 100%)}
-.hero .w{position:relative;padding-top:clamp(120px,16vh,170px);width:100%}
-.hero h1{font-size:clamp(54px,9vw,132px);line-height:.95;letter-spacing:-.035em;margin-bottom:22px}
+.hero{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;background:#1f2d45 url(img/capa.webp) center 30%/cover no-repeat}
+.hero .lead,.premio{color:#e6ebf2!important}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,45,69,.85) 0%,rgba(31,45,69,.4) 45%,rgba(31,45,69,0) 70%),linear-gradient(180deg,rgba(31,45,69,.75) 0%,rgba(31,45,69,.25) 40%,rgba(31,45,69,.35) 65%,rgba(31,45,69,1) 100%)}
+.hero .w{position:relative;padding-top:clamp(150px,20vh,210px);width:100%}
+.hero{color:#fff}.hero em{color:#e3c3a3}.hero h1{font-size:clamp(54px,9vw,132px);line-height:.95;letter-spacing:-.035em;margin-bottom:22px}
 .hero .lead{color:#fff;max-width:40ch}
 .hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .facts{position:relative;margin-top:auto;width:100%}.facts .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:40px;padding-bottom:40px}
-.facts b{display:block;font:300 clamp(26px,2.8vw,40px)/1 var(--f);white-space:nowrap}.facts small{color:var(--mut);font-size:15px}
+.facts b{display:block;font:300 clamp(26px,2.8vw,40px)/1 var(--f);white-space:nowrap}.facts small{color:#c9d2e0;font-size:15px}
 .premio{margin-top:28px;font-size:15px;color:#dfe5ee;max-width:42ch}
-@media(max-width:700px){.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}.nav .btn{display:none}}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(31,45,69,.85),rgba(31,45,69,.6) 60%,#1f2d45)!important}.hero{background-position:70% 30%}.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}.nav .btn{display:none}}
 </style>
 <header class="hero">
   <nav class="nav"><div class="w">
-    <a href="#" aria-label="W3W Imóveis" style="color:#fff;display:flex"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="69 71.5 154.5 61" fill="currentColor" aria-label="W3W Imóveis"><path d="M 127.45 83.73 C 126.78 83.41 125.98 83.69 125.66 84.36 L 116.27 103.91 C 115.86 104.71 115.05 105.21 114.15 105.21 C 113.25 105.21 112.44 104.71 112.03 103.91 C 112.03 103.91 112.03 103.91 112.03 103.91 L 109.91 99.48 C 109.90 99.46 109.89 99.44 109.89 99.43 L 103.70 86.55 C 103.70 86.54 103.70 86.53 103.69 86.53 C 103.69 86.53 103.69 86.53 103.69 86.52 C 102.82 84.81 101.09 83.75 99.17 83.75 C 97.25 83.75 95.52 84.81 94.65 86.52 C 94.65 86.53 94.65 86.53 94.64 86.53 C 94.64 86.54 94.64 86.55 94.63 86.55 L 90.92 94.29 C 90.90 94.33 90.87 94.35 90.85 94.39 L 86.29 103.91 C 86.29 103.91 86.29 103.91 86.28 103.91 C 85.88 104.71 85.07 105.21 84.17 105.21 C 83.27 105.21 82.46 104.71 82.05 103.91 L 72.66 84.36 C 72.34 83.69 71.54 83.41 70.87 83.73 C 70.19 84.05 69.91 84.85 70.23 85.53 L 79.64 105.11 C 79.64 105.11 79.64 105.12 79.64 105.12 C 79.64 105.12 79.64 105.12 79.64 105.12 C 79.64 105.12 79.65 105.13 79.65 105.13 C 79.65 105.13 79.65 105.13 79.65 105.14 C 79.65 105.14 79.65 105.14 79.66 105.14 C 80.53 106.85 82.25 107.91 84.17 107.91 C 86.09 107.91 87.82 106.84 88.69 105.13 C 88.69 105.12 88.69 105.12 88.69 105.11 C 88.70 105.11 88.71 105.10 88.71 105.10 L 90.15 102.10 C 90.16 102.07 90.18 102.05 90.19 102.03 L 97.05 87.75 C 97.05 87.74 97.05 87.74 97.05 87.74 C 97.46 86.94 98.27 86.44 99.17 86.44 C 100.07 86.44 100.88 86.94 101.28 87.74 L 105.02 95.51 C 105.02 95.53 105.03 95.54 105.03 95.56 L 109.61 105.10 C 109.62 105.10 109.62 105.11 109.62 105.12 C 109.63 105.12 109.63 105.12 109.63 105.13 C 110.50 106.84 112.23 107.91 114.15 107.91 C 116.01 107.91 117.69 106.90 118.58 105.27 C 118.59 105.27 118.59 105.27 118.59 105.27 C 118.62 105.23 118.64 105.19 118.66 105.16 C 118.66 105.15 118.66 105.15 118.66 105.14 C 118.67 105.14 118.67 105.14 118.67 105.13 C 118.67 105.12 118.67 105.12 118.67 105.12 C 118.68 105.12 118.68 105.11 118.68 105.11 L 128.08 85.53 C 128.41 84.85 128.12 84.05 127.45 83.73 "/><path d="M 221.67 83.73 C 221 83.41 220.19 83.69 219.87 84.36 L 210.48 103.91 C 210.08 104.71 209.26 105.21 208.37 105.21 C 207.47 105.21 206.66 104.71 206.25 103.91 C 206.25 103.91 206.25 103.91 206.25 103.91 L 204.12 99.48 C 204.11 99.46 204.11 99.44 204.10 99.43 L 197.92 86.55 C 197.91 86.54 197.91 86.53 197.91 86.53 C 197.91 86.53 197.91 86.53 197.91 86.52 C 197.04 84.81 195.30 83.75 193.39 83.75 C 191.46 83.75 189.73 84.81 188.86 86.52 C 188.86 86.53 188.86 86.53 188.86 86.53 C 188.85 86.54 188.85 86.55 188.85 86.55 L 185.13 94.29 C 185.11 94.33 185.09 94.35 185.07 94.39 L 180.50 103.91 C 180.50 103.91 180.50 103.91 180.50 103.91 C 180.09 104.71 179.28 105.21 178.38 105.21 C 177.48 105.21 176.67 104.71 176.26 103.91 L 166.88 84.36 C 166.56 83.69 165.75 83.41 165.08 83.73 C 164.41 84.05 164.13 84.85 164.45 85.53 L 173.85 105.11 C 173.85 105.11 173.85 105.12 173.86 105.12 C 173.86 105.12 173.86 105.12 173.86 105.12 C 173.86 105.12 173.86 105.13 173.86 105.13 C 173.86 105.13 173.86 105.13 173.87 105.14 C 173.87 105.14 173.87 105.14 173.87 105.14 C 174.74 106.85 176.47 107.91 178.38 107.91 C 180.30 107.91 182.03 106.84 182.91 105.13 C 182.91 105.12 182.91 105.12 182.91 105.11 C 182.91 105.11 182.92 105.10 182.92 105.10 L 184.36 102.10 C 184.38 102.07 184.40 102.05 184.41 102.03 L 191.26 87.75 C 191.26 87.74 191.26 87.74 191.27 87.74 C 191.67 86.94 192.49 86.44 193.39 86.44 C 194.28 86.44 195.09 86.94 195.50 87.74 L 199.23 95.51 C 199.24 95.53 199.24 95.54 199.25 95.56 L 203.83 105.10 C 203.83 105.10 203.83 105.11 203.84 105.12 C 203.84 105.12 203.84 105.12 203.85 105.13 C 204.71 106.84 206.44 107.91 208.37 107.91 C 210.23 107.91 211.91 106.90 212.80 105.27 C 212.80 105.27 212.80 105.27 212.81 105.27 C 212.83 105.23 212.85 105.19 212.87 105.16 C 212.87 105.15 212.88 105.15 212.88 105.14 C 212.88 105.14 212.89 105.14 212.89 105.13 C 212.89 105.12 212.89 105.12 212.89 105.12 C 212.89 105.12 212.90 105.11 212.90 105.11 L 222.30 85.53 C 222.62 84.85 222.34 84.05 221.67 83.73 "/><path d="M 134.62 73.07 C 134.30 73.56 134.58 74.15 135.25 74.39 L 154.80 81.28 C 154.80 81.29 154.80 81.29 154.81 81.29 C 155.61 81.58 156.11 82.18 156.11 82.84 C 156.11 83.50 155.61 84.10 154.81 84.40 C 154.80 84.40 154.80 84.40 154.80 84.40 L 150.37 85.96 C 150.36 85.97 150.34 85.97 150.32 85.98 L 137.44 90.52 C 137.43 90.52 137.43 90.53 137.42 90.53 C 137.42 90.53 137.42 90.53 137.42 90.53 C 135.70 91.17 134.64 92.44 134.64 93.85 C 134.64 95.26 135.70 96.53 137.42 97.17 C 137.42 97.17 137.42 97.17 137.43 97.18 C 137.44 97.18 137.44 97.19 137.45 97.19 L 145.19 99.92 C 145.22 99.93 145.25 99.95 145.29 99.96 L 154.80 103.32 C 154.80 103.32 154.81 103.32 154.81 103.32 C 155.61 103.62 156.11 104.21 156.11 104.87 C 156.11 105.53 155.61 106.13 154.81 106.43 C 154.80 106.43 154.80 106.43 154.80 106.43 L 135.25 113.33 C 134.58 113.57 134.30 114.16 134.62 114.65 C 134.94 115.14 135.75 115.35 136.42 115.11 L 156.00 108.21 C 156.01 108.21 156.01 108.20 156.01 108.20 C 156.01 108.20 156.01 108.20 156.02 108.20 C 156.02 108.20 156.02 108.20 156.02 108.20 C 156.03 108.20 156.03 108.20 156.03 108.19 C 156.03 108.19 156.04 108.19 156.04 108.19 L 156.04 108.19 C 157.75 107.55 158.80 106.28 158.80 104.87 C 158.80 103.46 157.74 102.19 156.03 101.55 C 156.02 101.55 156.01 101.55 156.01 101.55 C 156.00 101.55 156.00 101.54 155.99 101.54 L 152.99 100.48 C 152.96 100.47 152.95 100.46 152.92 100.45 L 138.64 95.41 C 138.64 95.41 138.64 95.41 138.64 95.41 C 137.83 95.11 137.33 94.51 137.33 93.85 C 137.33 93.19 137.83 92.59 138.64 92.30 L 146.41 89.55 C 146.42 89.55 146.44 89.55 146.46 89.54 L 155.99 86.18 C 156.00 86.17 156.00 86.17 156.01 86.17 C 156.01 86.17 156.02 86.17 156.03 86.16 C 157.74 85.53 158.80 84.25 158.80 82.84 C 158.80 81.47 157.80 80.24 156.17 79.58 C 156.17 79.58 156.17 79.58 156.16 79.58 C 156.13 79.56 156.09 79.55 156.05 79.53 C 156.05 79.53 156.04 79.53 156.04 79.53 C 156.03 79.53 156.03 79.52 156.02 79.52 C 156.02 79.52 156.02 79.52 156.01 79.52 C 156.01 79.51 156.01 79.51 156.00 79.51 L 136.42 72.60 C 135.75 72.37 134.94 72.57 134.62 73.07 "/><path d="M 101.19 124.78 L 102.05 124.78 L 102.05 130.77 L 101.19 130.77 Z M 101.19 124.78 "/><path d="M 112.88 130.77 L 113.16 124.78 L 113.98 124.78 L 115.81 127.90 L 117.64 124.78 L 118.44 124.78 L 118.73 130.77 L 117.88 130.77 L 117.68 126.17 L 115.99 129.00 L 115.56 129.00 L 113.89 126.21 L 113.69 130.77 Z M 112.88 130.77 "/><path d="M 131.93 124.30 L 132.58 122.95 L 133.61 122.95 L 132.66 124.30 Z M 132.38 130.12 C 132.82 130.12 133.20 130.01 133.52 129.80 C 133.85 129.58 134.10 129.29 134.28 128.94 C 134.46 128.58 134.55 128.19 134.55 127.76 C 134.55 127.33 134.46 126.94 134.28 126.58 C 134.10 126.22 133.85 125.94 133.53 125.73 C 133.21 125.51 132.82 125.41 132.38 125.41 C 131.94 125.41 131.56 125.51 131.24 125.73 C 130.91 125.94 130.66 126.22 130.49 126.58 C 130.31 126.94 130.22 127.33 130.22 127.76 C 130.22 128.19 130.31 128.58 130.49 128.94 C 130.66 129.29 130.91 129.58 131.24 129.80 C 131.56 130.01 131.94 130.12 132.38 130.12 M 132.38 130.93 C 131.95 130.93 131.55 130.85 131.17 130.69 C 130.80 130.52 130.48 130.30 130.20 130.01 C 129.93 129.71 129.71 129.38 129.55 129.00 C 129.40 128.62 129.32 128.21 129.32 127.77 C 129.32 127.33 129.40 126.92 129.55 126.54 C 129.70 126.16 129.92 125.83 130.20 125.54 C 130.48 125.25 130.80 125.03 131.17 124.87 C 131.55 124.70 131.95 124.62 132.38 124.62 C 132.81 124.62 133.21 124.70 133.58 124.87 C 133.96 125.03 134.28 125.25 134.56 125.54 C 134.84 125.83 135.06 126.16 135.21 126.54 C 135.37 126.92 135.44 127.33 135.44 127.77 C 135.44 128.21 135.37 128.62 135.21 129.00 C 135.06 129.38 134.84 129.71 134.56 130.01 C 134.28 130.30 133.96 130.52 133.58 130.69 C 133.21 130.85 132.81 130.93 132.38 130.93 "/><path d="M 147.58 130.77 L 145.26 124.78 L 146.22 124.78 L 148.05 129.71 L 149.87 124.78 L 150.78 124.78 L 148.46 130.77 Z M 147.58 130.77 "/><path d="M 161.11 130.77 L 161.11 124.78 L 164.89 124.78 L 164.89 125.54 L 161.97 125.54 L 161.97 127.28 L 164.17 127.28 L 164.17 128.06 L 161.97 128.06 L 161.97 130.00 L 165.10 130.00 L 165.10 130.77 Z M 161.11 130.77 "/><path d="M 175.71 124.78 L 176.58 124.78 L 176.58 130.77 L 175.71 130.77 Z M 175.71 124.78 "/><path d="M 187.13 129.87 L 187.74 129.32 C 187.85 129.44 187.99 129.57 188.14 129.69 C 188.29 129.82 188.46 129.92 188.66 130.01 C 188.86 130.09 189.09 130.14 189.35 130.14 C 189.75 130.14 190.06 130.05 190.28 129.86 C 190.50 129.68 190.61 129.44 190.61 129.14 C 190.61 128.80 190.49 128.55 190.24 128.39 C 189.99 128.23 189.62 128.10 189.14 128 C 188.64 127.89 188.22 127.69 187.90 127.41 C 187.58 127.12 187.42 126.74 187.42 126.27 C 187.42 125.98 187.49 125.70 187.64 125.45 C 187.79 125.21 188.02 125.00 188.32 124.85 C 188.62 124.70 188.98 124.62 189.42 124.62 C 189.82 124.62 190.14 124.67 190.39 124.78 C 190.65 124.89 190.84 125.00 190.99 125.14 C 191.13 125.27 191.23 125.37 191.30 125.46 L 190.72 125.99 C 190.67 125.93 190.59 125.85 190.48 125.76 C 190.36 125.66 190.22 125.57 190.04 125.50 C 189.86 125.42 189.64 125.39 189.39 125.39 C 189.14 125.39 188.93 125.43 188.77 125.52 C 188.60 125.60 188.48 125.71 188.41 125.84 C 188.33 125.97 188.29 126.10 188.29 126.24 C 188.29 126.53 188.41 126.76 188.66 126.90 C 188.91 127.05 189.26 127.17 189.71 127.28 C 190.01 127.34 190.30 127.44 190.57 127.58 C 190.83 127.73 191.06 127.92 191.23 128.17 C 191.40 128.42 191.48 128.75 191.48 129.16 C 191.48 129.50 191.39 129.81 191.20 130.07 C 191.02 130.33 190.77 130.55 190.45 130.70 C 190.13 130.85 189.77 130.93 189.37 130.93 C 189 130.93 188.67 130.87 188.37 130.76 C 188.08 130.66 187.83 130.52 187.63 130.35 C 187.42 130.19 187.26 130.03 187.13 129.87 "/></svg></a>
+    <a href="#" aria-label="EZ Parque da Cidade" style="display:flex"><img src="img/logo-pdc-w.png" alt="EZ Parque da Cidade" style="height:58px;width:auto"></a>
     <a class="btn" href="#visita">Agendar visita</a>
   </div></nav>
   <div class="w">
@@ -95,11 +92,11 @@ em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0}
 <style>
 .gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:48px}
 .gal figure{margin:0;position:relative;overflow:hidden;background:var(--bg2)}.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.gal figure:hover img{transform:scale(1.03)}
-.gal figcaption{position:absolute;left:14px;bottom:12px;font-size:14px;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.gal figcaption{position:absolute;left:14px;bottom:12px;font-size:14px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.7)}
 .g1{grid-column:span 8;aspect-ratio:16/10}.g2{grid-column:span 4}.g3,.g4,.g5{grid-column:span 4;aspect-ratio:4/3}
 @media(max-width:700px){.gal>*{grid-column:span 12!important;aspect-ratio:4/3!important}}
 </style>
-<section class="sec" style="background:var(--bg2)"><div class="w">
+<section class="sec dk" style="background:var(--dusk)"><div class="w">
   <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;align-items:end">
     <h2 style="margin:0">Um clube <em>dentro de casa</em></h2>
     <p class="lead">Lazer completo, pronto para usar. Fotos reais do empreendimento.</p>
@@ -115,7 +112,7 @@ em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0}
 
 <style>
 .pl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px)}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 24px}.tabs button{font:400 15px var(--f);min-height:44px;padding:0 18px;border:0;background:var(--bg3);color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--ink);color:#111}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 24px}.tabs button{font:400 15px var(--f);min-height:44px;padding:0 18px;border:0;background:var(--bg3);color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--dusk);color:#fff}
 .card{background:var(--bg2);padding:clamp(24px,3vw,40px)}.card .big{font:300 clamp(56px,7vw,96px)/.9 var(--f);letter-spacing:-.03em}.card dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:24px 0 0}.card dt{color:var(--mut)}.card dd{margin:0}
 .dec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.dec img{aspect-ratio:4/3;object-fit:cover;width:100%}
 @media(max-width:820px){.pl{grid-template-columns:1fr}}
@@ -135,9 +132,9 @@ em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0}
 </div></section>
 
 <style>
-.loc{background:var(--bg2)}.lg{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center}
+.loc{background:var(--bg3)}.dk{color:#fff}.dk .lead{color:#c9d2e0}.dk em{color:#e3c3a3}.lg{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center}
 .lg figure{margin:0;aspect-ratio:16/11;overflow:hidden}.lg figure img{width:100%;height:100%;object-fit:cover}
-.near{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}.near li{display:flex;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #2c3542}.near span{color:var(--mut)}
+.near{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}.near li{display:flex;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #d7d1c7}.near span{color:var(--mut)}
 @media(max-width:820px){.lg{grid-template-columns:1fr}}
 </style>
 <section class="sec loc"><div class="w lg">
@@ -157,14 +154,14 @@ em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:0}
 
 <style>
 .vis{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
-form{background:var(--bg2);padding:clamp(24px,3vw,44px);display:grid;gap:16px}
+form{background:var(--bg2);box-shadow:0 0 0 1px #e4dfd6;padding:clamp(24px,3vw,44px);display:grid;gap:16px}
 label{display:grid;gap:6px;font-size:15px;color:var(--mut)}
 input,select{font:400 16px var(--f);width:100%;min-height:52px;padding:0 16px;border:0;border-radius:0;background:var(--bg3);color:var(--ink)}
-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#a9b3c1 50%),linear-gradient(135deg,#a9b3c1 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5d6573 50%),linear-gradient(135deg,#5d6573 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;background:var(--bg3);color:var(--ink);cursor:pointer}.chips input{width:18px;min-height:0;height:18px;accent-color:#9fc0e6}
-.lgpd{font-size:13px;color:var(--mut);display:flex;gap:10px;align-items:flex-start}.lgpd input{width:18px;height:18px;min-height:0;flex:none;margin-top:2px;accent-color:#9fc0e6}
-.err{color:#ffb4a8;font-size:14px;min-height:20px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;background:var(--bg3);color:var(--ink);cursor:pointer}.chips input{width:18px;min-height:0;height:18px;accent-color:#a8774f}
+.lgpd{font-size:13px;color:var(--mut);display:flex;gap:10px;align-items:flex-start}.lgpd input{width:18px;height:18px;min-height:0;flex:none;margin-top:2px;accent-color:#a8774f}
+.err{color:#b3261e;font-size:14px;min-height:20px;margin:0}
 .ok{display:none;background:var(--bg2);padding:clamp(24px,3vw,44px)}.ok.on{display:block}.ok h3{font-size:32px;margin-bottom:10px}
 .steps{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:18px}.steps li b{display:block;font-weight:500}.steps li span{color:var(--mut)}
 @media(max-width:820px){.vis{grid-template-columns:1fr}}@media(max-width:480px){.row2{grid-template-columns:1fr}}
@@ -203,9 +200,9 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#a
   </div>
 </div></section>
 
-<footer style="background:#0c0f14;padding:72px 0 calc(40px + env(safe-area-inset-bottom))"><div class="w">
-  <div style="font:300 clamp(44px,8vw,120px)/.9 var(--f);letter-spacing:-.03em">Parque <em>da Cidade</em></div>
-  <p style="color:var(--mut);font-size:14px;margin:28px 0 0;max-width:80ch">W3W Imóveis · consultoria imobiliária em São Paulo. Empreendimento EZ Parque da Cidade, incorporação e construção EZTEC. Imagens ilustrativas e fotos reais do empreendimento. Informações sujeitas a alteração sem aviso prévio.</p>
+<footer style="background:var(--dusk);color:#fff;padding:72px 0 calc(40px + env(safe-area-inset-bottom))"><div class="w">
+  <img src="img/logo-pdc-w.png" alt="EZ Parque da Cidade" style="height:120px;width:auto">
+  <p style="color:#c9d2e0;font-size:14px;margin:28px 0 0;max-width:80ch">Atendimento W3W Imóveis · consultoria imobiliária em São Paulo. Empreendimento EZ Parque da Cidade, incorporação e construção EZTEC. Imagens ilustrativas e fotos reais do empreendimento. Informações sujeitas a alteração sem aviso prévio.</p>
 </div></footer>
 
 <script>
