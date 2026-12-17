@@ -85,7 +85,7 @@ section{position:relative}
 .pl{padding:clamp(110px,13vw,200px) 0;background:var(--iv2);color:var(--dk)}
 .plg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(30px,5vw,80px);align-items:center}
 .plimg{background:#fff;padding:clamp(14px,2vw,30px);cursor:zoom-in;border:0;display:block;width:100%}
-.plimg img{width:100%}
+.plimg img{width:100%}.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{min-height:42px;padding:0 18px;border:0;background:none;box-shadow:inset 0 0 0 1px var(--dk);color:var(--dk);font:400 13px var(--f);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.tabs button.on{background:var(--dk);color:#fff}
 .amb{list-style:none;padding:0;margin:34px 0 0}.amb li{padding:13px 0;box-shadow:inset 0 -1px 0 #d4ccbf;display:flex;justify-content:space-between;gap:16px}.amb span{color:var(--mut2);font-size:15px;text-align:right}
 .pl .note{font-size:13px;color:var(--mut2);margin-top:16px}
 @media(max-width:900px){.plg{grid-template-columns:1fr}.plimg{margin:0 -22px;width:calc(100% + 44px)}}
@@ -216,11 +216,12 @@ footer .w{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}foo
       <li>Cozinha<span>com terraço de serviço</span></li>
       <li>Lavabo e banho de serviço<span>na ala social</span></li>
     </ul>
-    <p class="note">Planta ilustrativa. Medidas sujeitas a variação.</p>
+    <p class="note">Planta com sugestão de decoração. Ilustrativa, medidas sujeitas a variação.</p>
   </div>
-  <button class="plimg rv d1" type="button" id="plbtn" aria-label="Ampliar planta"><img src="img/planta.webp" alt="Planta do apartamento de 227 m² com sala, terraço, cozinha e três suítes" loading="lazy"></button>
+  <div class="rv d1"><div class="tabs" role="tablist"><button type="button" class="on" data-p="planta-h">Humanizada</button><button type="button" data-p="planta">Técnica</button></div>
+  <button class="plimg" type="button" id="plbtn" aria-label="Ampliar planta"><img id="plim" src="img/planta-h.webp" alt="Planta humanizada do apartamento de 227 m² com sugestão de decoração" loading="lazy"></button></div>
 </div></section>
-<div id="pv" aria-hidden="true" role="dialog" aria-label="Planta ampliada"><div class="bar"><button type="button" id="pvz">Ampliar</button><button type="button" id="pvc">Fechar</button></div><div class="sc"><img src="img/planta.webp" alt="Planta do apartamento ampliada"></div></div>
+<div id="pv" aria-hidden="true" role="dialog" aria-label="Planta ampliada"><div class="bar"><button type="button" id="pvz">Ampliar</button><button type="button" id="pvc">Fechar</button></div><div class="sc"><img id="pvim" src="img/planta-h.webp" alt="Planta do apartamento ampliada"></div></div>
 
 <section class="tr" id="tour"><div class="w trg">
   <div class="rv">
@@ -303,7 +304,7 @@ document.querySelectorAll('.arr button').forEach(b=>b.addEventListener('click',(
 const pv=document.getElementById('pv'),pvz=document.getElementById('pvz');let lastF;
 const pvo=()=>{lastF=document.activeElement;pv.classList.add('on');pv.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('pvc').focus()};
 const pvx=()=>{pv.classList.remove('on','z');pvz.textContent='Ampliar';pv.setAttribute('aria-hidden','true');document.body.style.overflow='';lastF&&lastF.focus()};
-document.getElementById('plbtn').addEventListener('click',pvo);document.getElementById('pvc').addEventListener('click',pvx);pvz.addEventListener('click',()=>{pvz.textContent=pv.classList.toggle('z')?'Reduzir':'Ampliar'});
+document.getElementById('plbtn').addEventListener('click',pvo);document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));const f='img/'+b.dataset.p+'.webp';document.getElementById('plim').src=f;document.getElementById('pvim').src=f}));document.getElementById('pvc').addEventListener('click',pvx);pvz.addEventListener('click',()=>{pvz.textContent=pv.classList.toggle('z')?'Reduzir':'Ampliar'});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(pv.classList.contains('on'))pvx();else tm(false)});
 // formulário
 const CFG={whats:'5511978786777',sheet:'SHEET_URL'};
