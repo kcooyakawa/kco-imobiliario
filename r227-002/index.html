@@ -87,6 +87,13 @@ h2{font-size:clamp(44px,6.4vw,104px)}
 .tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{min-height:42px;padding:0 18px;border:0;background:none;box-shadow:inset 0 0 0 1px var(--dk);color:var(--dk);font:400 13px var(--f);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.tabs button.on{background:var(--dk);color:#fff}
 .tec .hs{display:none}
 @media(max-width:900px){.plg{grid-template-columns:1fr}.plw{margin-inline:-22px}.hs{width:28px;height:28px;margin:-14px 0 0 -14px}.hs i{inset:8px}}
+.pl .amb{list-style:none;padding:0;margin:34px 0 0}.pl .amb li{padding:13px 0;box-shadow:inset 0 -1px 0 #d4ccbf;display:flex;justify-content:space-between;gap:16px;opacity:1;transform:none}.pl .amb span{color:var(--mut2);font-size:15px;text-align:right;flex:none}
+.pl .note{font-size:13px;color:var(--mut2);margin-top:16px}
+.plimg{background:#fff;padding:clamp(14px,2vw,30px);cursor:zoom-in;border:0;display:block;width:100%}.plimg img{width:100%}
+@media(max-width:900px){.plimg{margin:0 -22px;width:calc(100% + 44px)}}
+#pv{position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .4s}#pv.on{opacity:1;visibility:visible}
+#pv .bar{display:flex;gap:10px;justify-content:flex-end;padding:12px;background:var(--dk)}#pv .bar button{min-height:44px;padding:0 18px;background:none;border:0;box-shadow:inset 0 0 0 1px #fff;color:#fff;font:400 13px var(--f);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+#pv .sc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}#pv .sc img{width:100%;max-width:none;margin:auto}#pv.z .sc img{width:220%}
 /* um dia */
 .dy{background:var(--dk2);position:relative}
 .dyg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,80px)}
@@ -181,13 +188,22 @@ footer{background:#070b12;padding:60px 0 calc(100px + env(safe-area-inset-bottom
 </div></section>
 
 <section class="pl" id="planta"><div class="w plg">
-  <div><p class="kick rv">Planta</p><h2 class="sw" style="font-size:clamp(40px,4.4vw,72px)">Toque e descubra cada ambiente.</h2>
-    <div class="pcard" id="pcard" aria-live="polite"><p class="tip">227 m² · 3 suítes · 4 vagas</p><b>Toque nos pontos da planta</b><p>Cada ponto mostra o que aquele ambiente tem de especial.</p></div>
+  <div class="rv">
+    <p class="kick">Planta</p><h2 class="sw"><span style="white-space:nowrap">227 m²</span> bem resolvidos.</h2>
+    <ul class="amb">
+      <li>Sala de estar e jantar<span>integradas ao terraço</span></li>
+      <li>Terraço social<span>mais de 9 m de frente</span></li>
+      <li>Suíte master<span>closet, banheiros Sr. e Sra.</span></li>
+      <li>Suítes 2 e 3<span>com banheiro</span></li>
+      <li>Cozinha<span>com terraço de serviço</span></li>
+      <li>Lavabo e banho de serviço<span>na ala social</span></li>
+    </ul>
+    <p class="note">Planta com sugestão de decoração. Ilustrativa, medidas sujeitas a variação.</p>
   </div>
-  <div class="rv"><div class="tabs"><button type="button" class="on" data-p="planta-h">Humanizada</button><button type="button" data-p="planta">Técnica</button></div>
-    <div class="plw" id="plw"><div class="plb"><img id="plim" src="../r227/img/planta-h.webp" alt="Planta humanizada do apartamento de 227 m² com sugestão de decoração" loading="lazy"><button type="button" class="hs" style="left:44%;top:51%" data-t="Sala de estar" data-d="Living em L, integrado ao terraço, com piso a teto envidraçado." aria-label="Sala de estar"><i></i></button><button type="button" class="hs" style="left:25%;top:88%" data-t="Terraço social" data-d="Mais de 9 m de frente: segunda mesa de jantar e estar ao ar livre." aria-label="Terraço social"><i></i></button><button type="button" class="hs" style="left:35%;top:33%" data-t="Jantar para 8" data-d="Mesa grande ao lado da cozinha, para receber de verdade." aria-label="Jantar para 8"><i></i></button><button type="button" class="hs" style="left:14%;top:40%" data-t="Cozinha" data-d="Ampla, com bancada e terraço de serviço." aria-label="Cozinha"><i></i></button><button type="button" class="hs" style="left:45%;top:31%" data-t="Hall privativo" data-d="O elevador abre direto aqui. Ninguém passa pela sua porta." aria-label="Hall privativo"><i></i></button><button type="button" class="hs" style="left:74.6%;top:54%" data-t="Closet" data-d="Corredor de armários entre o quarto e os banheiros." aria-label="Closet"><i></i></button><button type="button" class="hs" style="left:67%;top:80%" data-t="Banheiros Sr. e Sra." data-d="Dois banheiros separados na suíte master." aria-label="Banheiros Sr. e Sra."><i></i></button><button type="button" class="hs" style="left:89%;top:82%" data-t="Suíte master" data-d="Com terraço próprio e vista aberta." aria-label="Suíte master"><i></i></button><button type="button" class="hs" style="left:90.5%;top:52%" data-t="Suíte 2" data-d="Com banheiro e janela ampla." aria-label="Suíte 2"><i></i></button><button type="button" class="hs" style="left:81%;top:31%" data-t="Suíte 3" data-d="Com banheiro e bancada de estudo." aria-label="Suíte 3"><i></i></button></div></div>
-    <p style="font-size:13px;color:var(--mut2);margin-top:12px">Planta com sugestão de decoração. Ilustrativa, medidas sujeitas a variação.</p></div>
+  <div class="rv"><div class="tabs" role="tablist"><button type="button" class="on" data-p="planta-h">Humanizada</button><button type="button" data-p="planta">Técnica</button></div>
+  <button class="plimg rv" type="button" id="plbtn" aria-label="Ampliar planta"><img id="plim" src="../r227/img/planta-h.webp" alt="Planta humanizada do apartamento de 227 m² com sugestão de decoração" loading="lazy"></button></div>
 </div></section>
+<div id="pv" aria-hidden="true" role="dialog" aria-label="Planta ampliada"><div class="bar"><button type="button" id="pvz">Ampliar</button><button type="button" id="pvc">Fechar</button></div><div class="sc"><img id="pvim" src="../r227/img/planta-h.webp" alt="Planta do apartamento ampliada"></div></div>
 
 <section class="dy" id="dia"><div class="w dyg">
   <div class="dyl"><p class="kick rv">Um dia aqui</p><h2 class="sw">Tudo ao alcance, da manhã à noite.</h2><ol id="dyl"><li data-i="0"><span class="hr">7h</span><span class="tx2">Café da manhã servido no lounge</span></li><li data-i="1"><span class="hr">8h</span><span class="tx2">Treino na academia, sem trânsito</span></li><li data-i="2"><span class="hr">10h</span><span class="tx2">Home office com a cidade de fundo</span></li><li data-i="3"><span class="hr">12h30</span><span class="tx2">Almoço no terraço gourmet, sem sair do condomínio</span></li><li data-i="4"><span class="hr">18h</span><span class="tx2">Braçadas na piscina com raia</span></li><li data-i="5"><span class="hr">19h30</span><span class="tx2">Spa e sauna para fechar o dia</span></li><li data-i="6"><span class="hr">21h</span><span class="tx2">Jantar em casa, recebendo os amigos</span></li></ol></div>
@@ -279,8 +295,12 @@ document.getElementById('lbx').addEventListener('click',lbx);lb.querySelector('.
 addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbx();if(e.key==='ArrowLeft')lbs(li-1);if(e.key==='ArrowRight')lbs(li+1)});
 let tx0=null;lb.addEventListener('touchstart',e=>tx0=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(tx0==null)return;const d=e.changedTouches[0].clientX-tx0;if(Math.abs(d)>50)lbs(li+(d<0?1:-1));tx0=null});
 // planta
-const pc=document.getElementById('pcard');document.querySelectorAll('.hs').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.hs').forEach(x=>x.classList.toggle('on',x===b));pc.innerHTML=`<p class="tip">Ambiente</p><b>${b.dataset.t}</b><p>${b.dataset.d}</p>`;if(innerWidth<900)pc.scrollIntoView({behavior:'smooth',block:'nearest'})}));
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('plim').src='../r227/img/'+b.dataset.p+'.webp';document.getElementById('plw').classList.toggle('tec',b.dataset.p==='planta')}));
+const pv=document.getElementById('pv'),pvz=document.getElementById('pvz');let lastF;
+const pvo=()=>{lastF=document.activeElement;pv.classList.add('on');pv.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('pvc').focus()};
+const pvx=()=>{pv.classList.remove('on','z');pvz.textContent='Ampliar';pv.setAttribute('aria-hidden','true');document.body.style.overflow='';lastF&&lastF.focus()};
+document.getElementById('plbtn').addEventListener('click',pvo);document.getElementById('pvc').addEventListener('click',pvx);pvz.addEventListener('click',()=>{pvz.textContent=pv.classList.toggle('z')?'Reduzir':'Ampliar'});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&pv.classList.contains('on'))pvx()});
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));const f='../r227/img/'+b.dataset.p+'.webp';document.getElementById('plim').src=f;document.getElementById('pvim').src=f}));
 addEventListener('keydown',e=>{if(e.key==='Escape')tm(false)});
 // formulário
 const CFG={whats:'5511978786777',sheet:'SHEET_URL'};
