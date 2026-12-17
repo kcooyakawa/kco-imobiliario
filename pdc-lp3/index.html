@@ -221,6 +221,11 @@ h2.ln{overflow:hidden}.rv h2{transition:transform 1.3s var(--e) .1s}.rv:not(.in)
 .md dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0;font-size:15px}.md dt{color:var(--mut2)}.md dd{margin:0}
 .md .x{position:absolute;top:12px;right:12px;z-index:2;width:46px;height:46px;border:0;background:var(--dk);color:#fff;font-size:22px;cursor:pointer}
 @media(max-width:820px){.md .bx{grid-template-columns:1fr}.md .bx img{min-height:0;aspect-ratio:4/3}}
+.pv{position:fixed;inset:0;z-index:70;background:#fff;display:flex;flex-direction:column;visibility:hidden;opacity:0;transition:opacity .4s}.pv.on{visibility:visible;opacity:1}
+.pvbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px max(16px,env(safe-area-inset-left));background:var(--dk);color:#fff}.pvbar span{font:250 22px var(--f)}.pvbar .btn{min-height:42px;padding:0 16px}.pvbar .line{color:#fff}
+.pvsc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;display:flex;align-items:center;justify-content:center;background:#fff}.pvsc img{width:100%;height:100%;object-fit:contain;padding:12px}
+.pv.zoom .pvsc{display:block}.pv.zoom .pvsc img{width:250%;max-width:none;height:auto;object-fit:initial}
+@media(max-width:700px){.pv.zoom .pvsc img{width:400%}}
 .fab{position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;transform:translateY(130%);transition:transform .6s var(--e);box-shadow:0 14px 40px rgba(0,0,0,.4)}.fab.show{transform:none}
 @media(min-width:1021px){.fab{display:none}}
 </style>
@@ -239,6 +244,10 @@ h2.ln{overflow:hidden}.rv h2{transition:transform 1.3s var(--e) .1s}.rv:not(.in)
 
 <div class="dw" id="dw" aria-hidden="true"><div class="sc" data-close></div><div class="pn" role="dialog" aria-modal="true" aria-label="Agendar visita"><button class="x" data-close aria-label="Fechar">×</button><div class="fwrap" data-form="gaveta"></div></div></div>
 <div class="md" id="md" aria-hidden="true"><div class="sc" data-mclose></div><div class="bx" role="dialog" aria-modal="true" aria-labelledby="mdt"><button class="x" data-mclose aria-label="Fechar">×</button><img id="mdi" alt=""><div class="tx"><p class="kick" id="mdk" style="margin:0"></p><h3 id="mdt"></h3><p id="mdp"></p><dl id="mdl"></dl><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn line" type="button" id="mdsw" hidden>Ver planta</button><a class="btn" href="#contato" data-open>Agendar visita</a></div></div></div></div>
+<div class="pv" id="pv" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Planta">
+  <div class="pvbar"><span id="pvt"></span><div style="display:flex;gap:8px"><button class="btn line" type="button" id="pvz">Ampliar</button><a class="btn line" id="pvpdf" href="#" target="_blank" rel="noopener">Abrir PDF</a><button class="btn" type="button" id="pvx" aria-label="Fechar planta">Fechar</button></div></div>
+  <div class="pvsc" id="pvsc"><img id="pvi" alt=""></div>
+</div>
 <a class="btn fab" id="fab" href="#contato" data-open>Agendar visita ao decorado</a>
 
 <template id="tpl">
@@ -273,8 +282,14 @@ const md=document.getElementById('md'),mi=document.getElementById('mdi');let las
 const mopen=(img,plan,k,t,p,dl)=>{lastF=document.activeElement;mi.src=img;mi.className=plan?'plan':'';mi.alt=t;document.getElementById('mdk').textContent=k;document.getElementById('mdt').textContent=t;document.getElementById('mdp').textContent=p;document.getElementById('mdl').innerHTML=(dl||[]).map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('');md.classList.add('on');md.setAttribute('aria-hidden','false');md.querySelector('.x').focus()};
 const mclose=()=>{md.classList.remove('on');md.setAttribute('aria-hidden','true');lastF&&lastF.focus()};
 et.addEventListener('click',e=>{const b=e.target.closest('.ec');if(!b)return;document.getElementById('mdsw').hidden=true;const x=EXP[b.dataset.e];mopen(I+x[0]+'.webp',0,'Experiências',x[1],x[2])});
-const sw=document.getElementById('mdsw');let cur=null,showPl=false;sw.addEventListener('click',()=>{showPl=!showPl;mi.src=I+(showPl?cur.pl:cur.img)+'.webp';mi.className=showPl?'plan':'';sw.textContent=showPl?'Ver imagem':'Ver planta'});
-rg.addEventListener('click',e=>{const b=e.target.closest('.rc');if(!b)return;const r=RES[b.dataset.r];cur=r;showPl=false;mopen(I+r.img+'.webp',0,r.t,r.n,r.d,r.dl);sw.hidden=false;sw.textContent='Ver planta'});
+const sw=document.getElementById('mdsw');let cur=null;const pv=document.getElementById('pv'),pvi=document.getElementById('pvi'),pvz=document.getElementById('pvz');
+const PDF={'planta-epic-134-m2':'planta-epic-134-m2','planta-icon-196-m2':'planta-icon-196-m2','planta-icon-duplex-327-m2-piso-superior':'planta-icon-duplex-327-m2-piso-superior'};
+const pvopen=()=>{pvi.src='plantas/'+cur.pl+'.webp';pvi.alt='Planta '+cur.n;document.getElementById('pvt').textContent='Planta · '+cur.n;document.getElementById('pvpdf').href='../pdc/arquivos/'+PDF[cur.pl]+'.pdf';pv.classList.remove('zoom');pvz.textContent='Ampliar';pv.classList.add('on');pv.setAttribute('aria-hidden','false');document.getElementById('pvx').focus()};
+const pvclose=()=>{pv.classList.remove('on');pv.setAttribute('aria-hidden','true');sw.focus()};
+sw.addEventListener('click',pvopen);document.getElementById('pvx').addEventListener('click',pvclose);
+pvz.addEventListener('click',()=>{const z=pv.classList.toggle('zoom');pvz.textContent=z?'Reduzir':'Ampliar'});pvi.addEventListener('dblclick',()=>pvz.click());
+addEventListener('keydown',e=>{if(e.key==='Escape'&&pv.classList.contains('on')){e.stopImmediatePropagation();pvclose()}},true);
+rg.addEventListener('click',e=>{const b=e.target.closest('.rc');if(!b)return;const r=RES[b.dataset.r];cur=r;mopen(I+r.img+'.webp',0,r.t,r.n,r.d,r.dl);sw.hidden=false});
 md.querySelectorAll('[data-mclose]').forEach(b=>b.addEventListener('click',mclose));
 // formulários
 const CFG={whats:'5511978786777',sheet:'SHEET_URL'};const tpl=document.getElementById('tpl');
