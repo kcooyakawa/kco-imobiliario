@@ -53,7 +53,7 @@ h2.ln{overflow:hidden}.rv h2{transition:transform 1.3s var(--e) .1s}.rv:not(.in)
 .nav .btn{min-height:44px;padding:0 22px}
 .burger{display:none;margin-left:auto;width:46px;height:46px;border:0;background:none;cursor:pointer;position:relative}.burger i{position:absolute;left:11px;right:11px;height:1px;background:#fff;transition:transform .4s var(--e),opacity .3s}.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:23px}.burger i:nth-child(3){top:29px}
 .menu-open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}.menu-open .burger i:nth-child(2){opacity:0}.menu-open .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-@media(max-width:1020px){.nav ul{position:fixed;inset:0;z-index:-1;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;padding:0 32px;background:var(--bg);opacity:0;visibility:hidden;transition:opacity .5s}.nav ul a{font:200 44px/1 var(--f);font-stretch:100%;letter-spacing:-.01em;text-transform:none}.menu-open .nav ul{opacity:1;visibility:visible}.burger{display:block}.nav .btn{display:none}}
+@media(max-width:1020px){.nav ul{position:fixed;inset:0;z-index:-1;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;padding:0 32px;background:var(--bg);opacity:0;visibility:hidden;transition:opacity .5s}.nav ul a{font:200 44px/1 var(--f);font-stretch:100%;letter-spacing:-.01em;text-transform:none}.menu-open .nav ul{opacity:1;visibility:visible}.menu-open .nav{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}.menu-open{overflow:hidden}.nav ul{height:100dvh;background:#0e1522}.nav ul li{opacity:0;transform:translateY(18px);transition:opacity .5s var(--e),transform .6s var(--e)}.menu-open .nav ul li{opacity:1;transform:none}.menu-open .nav ul li:nth-child(2){transition-delay:.05s}.menu-open .nav ul li:nth-child(3){transition-delay:.1s}.menu-open .nav ul li:nth-child(4){transition-delay:.15s}.menu-open .nav ul li:nth-child(5){transition-delay:.2s}.menu-open .nav ul li:nth-child(6){transition-delay:.25s}.nav ul a{color:#f3efe8;font-size:clamp(34px,9vw,48px)}.nav ul a:active{color:var(--lt)}.burger{display:block}.nav .btn{display:none}}
 .hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:center}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 45% at 50% 52%,rgba(14,21,34,.62),rgba(14,21,34,.15) 75%),linear-gradient(180deg,rgba(14,21,34,.55),rgba(14,21,34,0) 30%,rgba(14,21,34,.85))}
@@ -148,22 +148,20 @@ h2.ln{overflow:hidden}.rv h2{transition:transform 1.3s var(--e) .1s}.rv:not(.in)
 <style>
 .loc{padding:clamp(110px,14vw,210px) 0;background:var(--iv);color:var(--dk)}.loc .lead{color:var(--mut2)}
 .lg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,90px);align-items:center}
-.pl{list-style:none;margin:36px 0 0;padding:0;display:grid}.pl li{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid #d6cfc3}.pl span{color:var(--mut2);font-size:15px}
-.map{position:relative;overflow:hidden;background:#e9e4da}.map svg{display:block;width:100%;height:auto}.l17{animation:dash 3s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.pulse{transform-origin:258px 285px;animation:pl 2.6s ease-out infinite}@keyframes pl{0%{transform:scale(.4);opacity:1}100%{transform:scale(1.4);opacity:0}}
+.pl{list-style:none;margin:36px 0 0;padding:0;display:grid}.pl li{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid #d6cfc3}.pl span{color:var(--mut2);font-size:15px;text-align:right;flex:none}.pl{margin-top:12px}.plh{margin:36px 0 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--bz)}.pln{margin:14px 0 0;font-size:13px;color:var(--mut2)}
+.map{position:sticky;top:110px;overflow:hidden;background:#e9e4da}.lg{align-items:start}@media(max-width:900px){.map{position:relative;top:0;margin:0 -22px}.pl li{font-size:15px}.pl span{font-size:13px}}.map svg{display:block;width:100%;height:auto}.l17{animation:dash 3s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.pulse{transform-origin:258px 285px;animation:pl 2.6s ease-out infinite}@keyframes pl{0%{transform:scale(.4);opacity:1}100%{transform:scale(1.4);opacity:0}}
 .map .pin{position:absolute;left:16px;bottom:16px;background:var(--dk);color:#fff;padding:14px 18px;font-size:14px}
 .mob{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin-top:36px}.mob b{display:block;font:250 26px/1.1 var(--f);letter-spacing:-.02em;color:var(--dk)}.mob span{font-size:14px;color:var(--mut2)}@media(max-width:900px){.lg{grid-template-columns:1fr}}
 </style>
 <section class="loc" id="localizacao"><div class="w lg">
   <div class="rv"><p class="kick">Localização e mobilidade</p><h2>O novo eixo <span style="color:var(--bz)">de São Paulo.</span></h2>
     <p class="lead" style="margin-top:28px">Entre a Marginal Pinheiros e a Av. Dr. Chucri Zaidan, onde estão as sedes das maiores empresas da cidade. Tudo a pé, dentro do mesmo complexo.</p>
-    <ul class="pl"><li>Shopping Parque da Cidade<span>no complexo</span></li><li>Hotel Four Seasons<span>no complexo</span></li><li>Parque linear<span>integrado</span></li><li>Escritórios Triple A<span>no complexo</span></li><li>Estação Morumbi da CPTM<span>próxima</span></li></ul>
-    <div class="mob">
-      <div><b>Linha 17-Ouro</b><span>Monotrilho com estação Chucri Zaidan, ligado ao Aeroporto de Congonhas</span></div>
-      <div><b>CPTM Linha 9</b><span>Estação Morumbi, na Marginal Pinheiros</span></div>
-      <div><b>15 min</b><span>de carro até o Aeroporto de Congonhas</span></div>
-      <div><b>Marginal Pinheiros</b><span>acesso direto pela Av. Roque Petroni Jr.</span></div>
-    </div>
-    <p style="margin-top:32px"><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Shopping+Parque+da+Cidade+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a></p>
+    <p class="plh">Dentro do complexo, a pé</p>
+    <ul class="pl"><li>Shopping Parque da Cidade<span>no térreo do complexo</span></li><li>Hotel Four Seasons<span>no complexo</span></li><li>Parque linear<span>integrado ao residencial</span></li><li>Escritórios Triple A<span>cinco torres corporativas</span></li></ul>
+    <p class="plh">Ao redor, de carro</p>
+    <ul class="pl"><li>Shopping Morumbi<span>cerca de 5 min</span></li><li>Shopping Market Place<span>cerca de 5 min</span></li><li>Estação Morumbi · CPTM Linha 9<span>cerca de 5 min</span></li><li>Ponte Estaiada<span>cerca de 6 min</span></li><li>Hospital Albert Einstein<span>cerca de 10 min</span></li><li>Parques Burle Marx e Severo Gomes<span>cerca de 10 min</span></li><li>Shopping Cidade Jardim e D&amp;D<span>cerca de 12 min</span></li><li>Aeroporto de Congonhas<span>cerca de 15 min</span></li></ul>
+    <p class="pln">Tempos aproximados, fora do horário de pico.</p>
+        <p style="margin-top:32px"><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Shopping+Parque+da+Cidade+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a></p>
   </div>
   <div class="map rvi"><svg viewBox="0 0 640 560" role="img" aria-label="Mapa ilustrativo da região do Parque da Cidade">
   <defs><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#d9ab80"/><stop offset="1" stop-color="#a8774f"/></linearGradient>
@@ -184,7 +182,7 @@ h2.ln{overflow:hidden}.rv h2{transition:transform 1.3s var(--e) .1s}.rv:not(.in)
     <text x="400" y="376">AV. ROQUE PETRONI JR.</text>
   </g>
   <g font-family="Archivo,sans-serif" font-size="12.5" fill="#1b2333">
-    <text x="20" y="136">Ponte Estaiada</text>
+    <text x="20" y="136">Ponte Estaiada</text><path d="M60 262 l-40 0 m6 -6 l-6 6 l6 6" stroke="#a8774f" stroke-width="2" fill="none"/><text x="20" y="252" font-size="11.5">Hosp. Einstein</text><path d="M60 512 l-40 0 m6 -6 l-6 6 l6 6" stroke="#a8774f" stroke-width="2" fill="none"/><text x="20" y="502" font-size="11.5">Parque Burle Marx</text>
     <circle cx="150" cy="385" r="6" fill="#fff" stroke="#3c5a86" stroke-width="2.5"/><text x="20" y="412">Estação Morumbi</text><text x="20" y="427" fill="#6b6457" font-size="10.5">CPTM Linha 9</text>
     <circle cx="330" cy="175" r="6" fill="#fff" stroke="#a8774f" stroke-width="2.5"/><text x="342" y="200">Estação Chucri Zaidan</text><text x="342" y="215" fill="#6b6457" font-size="10.5">Linha 17-Ouro</text>
     <rect x="236" y="410" width="74" height="30" fill="#d6cdbd"/><text x="273" y="460" text-anchor="middle">Shopping Morumbi</text>
