@@ -53,7 +53,7 @@ h2{font-size:clamp(40px,5.4vw,84px)}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:auto;padding-top:60px}
 .facts b{display:block;font:200 clamp(30px,3vw,46px)/1 var(--f);letter-spacing:-.03em}.facts span{display:block;font-size:13px;color:var(--mut);margin-top:8px}
 .hero .vd{position:relative;overflow:hidden;min-height:100svh}
-.hero .vd video{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+.hero .vd .inn{position:absolute;inset:0}.hero .vd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);animation:kb 18s linear infinite;will-change:transform,opacity;backface-visibility:hidden}.hero .vd img:first-child{opacity:1}@keyframes kb{0%{opacity:0;transform:scale(1)}3%{opacity:1}17%{opacity:1}22%{opacity:0;transform:scale(1.2)}100%{opacity:0;transform:scale(1.2)}}
 @keyframes zm{to{transform:scale(1)}}
 .hero .vd::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dk) 0%,rgba(14,21,34,0) 14%)}
 @media(max-width:900px){.hero{grid-template-columns:1fr;position:relative}.hero .vd{position:absolute;inset:0;min-height:0}.hero .vd::after{background:linear-gradient(180deg,rgba(10,9,8,.88) 0%,rgba(10,9,8,.7) 50%,rgba(10,9,8,.35) 78%,rgba(10,9,8,.85) 100%)}.hero .tx{position:relative;z-index:1;padding:120px 22px 34px;min-height:100svh}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
@@ -166,7 +166,7 @@ footer .w{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}foo
       <div><b>Andar alto</b><span>vista aberta da cidade</span></div>
     </div>
   </div>
-  <div class="vd"><video autoplay muted loop playsinline preload="auto" poster="video/hero.jpg" aria-label="Ambientes decorados do apartamento"><source src="video/hero.mp4" type="video/mp4"></video></div>
+  <div class="vd" id="sl"><img src="img/dec-estar.webp" alt="Sala de estar com vista da cidade" style="animation-delay:0s" fetchpriority="high"><img src="img/dec-living.webp" alt="Living integrado ao jantar" style="animation-delay:3s"><img src="img/dec-jantar.webp" alt="Jantar" style="animation-delay:6s"><img src="img/dec-cozinha.webp" alt="Cozinha com bancada em pedra" style="animation-delay:9s"><img src="img/dec-banho.webp" alt="Banheiro com bancada dupla" style="animation-delay:12s"><img src="img/r-living.webp" alt="Living com terraço" style="animation-delay:15s"></div>
 </header>
 
 <section class="ap" id="apartamento"><div class="w">
@@ -293,7 +293,7 @@ const nav=document.getElementById('nav'),fab=document.getElementById('fab'),hero
 const onS=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('on',y>innerHeight*.8&&y<document.getElementById('contato').offsetTop-innerHeight*.6)};addEventListener('scroll',onS,{passive:true});onS();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -6% 0px'});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 // parallax abertura
-const hv=document.querySelector('.hero .vd video');if(!matchMedia('(prefers-reduced-motion:reduce)').matches){addEventListener('scroll',()=>{const y=scrollY;if(y>innerHeight)return;hv.style.transform=`translateY(${y*.25}px) scale(${1+y/innerHeight*.12})`},{passive:true})}
+const hv=document.getElementById('sl');if(!matchMedia('(prefers-reduced-motion:reduce)').matches){addEventListener('scroll',()=>{const y=scrollY;if(y>innerHeight)return;hv.style.transform=`translateY(${y*.25}px) scale(${1+y/innerHeight*.12})`},{passive:true})}
 // parallax
 const px=document.getElementById('px');if(!matchMedia('(prefers-reduced-motion:reduce)').matches){addEventListener('scroll',()=>{const r=px.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;px.style.transform=`translateY(${Math.max(-7,Math.min(7,(r.top/innerHeight)*-6))}%)`},{passive:true})}
 // menu
