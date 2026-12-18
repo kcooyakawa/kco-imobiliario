@@ -1,7 +1,7 @@
 {
-"atualizado": "2026-12-15T03:29-03:00",
+"atualizado": "2026-12-18T12:44-03:00",
 "fonte": "© colaboradores do OpenStreetMap · Foursquare",
-"total": 1954,
+"total": 1950,
 "locais": [
 {
 "id": "n4214261189",
@@ -185,23 +185,6 @@
 "nota": ""
 },
 {
-"id": "f4b508a3bf964a5208b2627e3",
-"nome": "Bárbaro",
-"cat": "churrascarias",
-"lat": -23.592263,
-"lon": -46.675055,
-"horario": "Mo-Sa 12:00-23:00",
-"h24": false,
-"end": "R. Dr. Sodré, 241",
-"tel": "(11) 3845-7743",
-"site": "https://chebarbaro.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site",
-"destaque": true,
-"nota": ""
-},
-{
 "id": "f51619fe0e4b067ab39bd4248",
 "nome": "Emporio San Martin",
 "cat": "churrascarias",
@@ -224,12 +207,13 @@
 "cat": "churrascarias",
 "lat": -23.589297,
 "lon": -46.677381,
-"horario": "",
+"horario": "Mo-Th 12:00-16:00; Sa 12:00-23:30; Mo-Th 12:00-15:30; Fr 12:00-16:00; Fr 12:00-15:30; Sa 12:00-23:00",
 "h24": false,
 "end": "Avenida Presidente Juscelino Kubitschek",
 "tel": "(11) 3078-0999",
 "site": "https://www.nbsteak.com.br",
 "insta": "",
+"fonte_horario": "site",
 "destaque": true,
 "nota": ""
 },
@@ -419,7 +403,7 @@
 "h24": false,
 "end": "Avenida Aratãs 791",
 "tel": "(11) 5041-6081",
-"site": "",
+"site": "https://sushinamisp.com.br",
 "insta": "",
 "destaque": true,
 "nota": ""
@@ -553,6 +537,23 @@
 "nota": ""
 },
 {
+"id": "f4b508a3bf964a5208b2627e3",
+"nome": "Bárbaro",
+"cat": "restaurantes",
+"lat": -23.592424,
+"lon": -46.675186,
+"horario": "Mo-Sa 12:00-23:00",
+"h24": false,
+"end": "Rua Doutor Sodré, 241 - Vila Olímpia",
+"tel": "(11) 3845-7743",
+"site": "https://chebarbaro.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site",
+"destaque": true,
+"nota": ""
+},
+{
 "id": "f55229ca3498e53cb58aed236",
 "nome": "DiBaco  - Carnes e Vinhos- Vila Nova Conceição",
 "cat": "restaurantes",
@@ -655,7 +656,7 @@
 "cat": "restaurantes",
 "lat": -23.602414,
 "lon": -46.666278,
-"horario": "Mo 12:00-15:00; Tu 12:00-15:00; Th 12:00-15:00; Fr 12:00-15:00; Sa 12:00-17:00; Su 12:00-17:00",
+"horario": "Mo-Th 12:00-15:00; Fr 12:00-15:00; Sa 12:00-17:00; Su 12:00-17:00",
 "h24": false,
 "end": "Rua Gaivota 689",
 "tel": "(11) 5051-6193",
@@ -1024,34 +1025,6 @@
 "insta": ""
 },
 {
-"id": "f511c3bc490e76a1ba8b108b6",
-"nome": "Moy Yat Ving Tsun",
-"cat": "academias",
-"lat": -23.60843,
-"lon": -46.678419,
-"horario": "",
-"h24": false,
-"end": "R. Nova York, 1277",
-"tel": "(11) 2615-9424",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4edf5522775bb52b6da81ce5",
-"nome": "Pitbull Clube de Jiujitsu",
-"cat": "academias",
-"lat": -23.603761,
-"lon": -46.649149,
-"horario": "",
-"h24": false,
-"end": "Rua Luís Goes",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w1095674759",
 "nome": "Selfit",
 "cat": "academias",
@@ -1322,20 +1295,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f5b8e5b5ec9a517002ccc5e75",
-"nome": "Atílio’s - Bar & Restaurante",
-"cat": "bares",
-"lat": -23.59108,
-"lon": -46.680073,
-"horario": "",
-"h24": false,
-"end": "R. Prof. Atílio Innocenti, 439",
-"tel": "(11) 3846-0498",
-"site": "https://linktr.ee/atiliosbar",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f50e88787e4b092492aa2a5fc",
 "nome": "Au Vin Wine Shop and Tasting Bar",
 "cat": "bares",
@@ -1401,6 +1360,34 @@
 "end": "R. Miriti, 1400",
 "tel": "(11) 3078-5022",
 "site": "https://www.barcharles.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f670bb9d023f05c16317b2714",
+"nome": "Bar Corona",
+"cat": "bares",
+"lat": -23.588143,
+"lon": -46.657114,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f593c747f6a59504d3239e60c",
+"nome": "Bar Do Piolho",
+"cat": "bares",
+"lat": -23.61715,
+"lon": -46.656902,
+"horario": "",
+"h24": false,
+"end": "Alameda dos Guainumbis, 1486",
+"tel": "",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -1619,8 +1606,22 @@
 "h24": false,
 "end": "Rua Clodomiro Amazonas 321",
 "tel": "",
-"site": "https://www.zegordo.com.br",
+"site": "",
 "insta": ""
+},
+{
+"id": "f555e7318498e69da43177816",
+"nome": "Bar e Lanchonete VL",
+"cat": "bares",
+"lat": -23.600938,
+"lon": -46.674394,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f5a8c4e54e1f2287787e6577e",
@@ -1664,20 +1665,6 @@
 "insta": ""
 },
 {
-"id": "f50705c9ee4b0fee14a21b59e",
-"nome": "Beer Experience",
-"cat": "bares",
-"lat": -23.588174,
-"lon": -46.655265,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(51) 3671-8044",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f5b61d1afd1a402002c5ce739",
 "nome": "Bonfim’s Bar e Restaurante",
 "cat": "bares",
@@ -1687,20 +1674,6 @@
 "h24": false,
 "end": "R. Alvorada, 1205",
 "tel": "(11) 2501-7465",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d5f21a51939a35dfdb111ee",
-"nome": "Boteco Brunechi",
-"cat": "bares",
-"lat": -23.602055,
-"lon": -46.660484,
-"horario": "",
-"h24": false,
-"end": "Av Chibaras 44",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -1717,20 +1690,6 @@
 "tel": "+55 11 3074-4389",
 "site": "http://botecosaobento.com.br",
 "insta": ""
-},
-{
-"id": "f50a7cf34e4b0bb7b5b22d669",
-"nome": "Boteco do Zumba",
-"cat": "bares",
-"lat": -23.597027,
-"lon": -46.674016,
-"horario": "",
-"h24": false,
-"end": "Rua Quatá, 700",
-"tel": "(11) 3044-3051",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "f5b5d1f9ede3bbf002bfd2710",
@@ -1816,6 +1775,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4c75af593adda143dd2608af",
+"nome": "Casa Do Giu",
+"cat": "bares",
+"lat": -23.602891,
+"lon": -46.681469,
+"horario": "",
+"h24": false,
+"end": "R. Guariúva, 1671",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4f0c8748e4b0f184bba1e00f",
 "nome": "Central Moema Cervejaria & Grill",
 "cat": "bares",
@@ -1868,6 +1841,20 @@
 "end": "Av. Jandira, 263",
 "tel": "(11) 5055-6000",
 "site": "https://www.ciadowhisky.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f56245018498e7f70126285b7",
+"nome": "Clementino",
+"cat": "bares",
+"lat": -23.591848,
+"lon": -46.644029,
+"horario": "",
+"h24": false,
+"end": "Rua Gandavo,457",
+"tel": "(11) 5579-7185",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -1938,6 +1925,20 @@
 "h24": false,
 "end": "",
 "tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f21bac0e4b0fd183508a2c9",
+"nome": "Elegance Vinhos .com.br",
+"cat": "bares",
+"lat": -23.618745,
+"lon": -46.664954,
+"horario": "",
+"h24": false,
+"end": "Rua Barão De Santa Branca,75",
+"tel": "(11) 2369-0828",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -2038,20 +2039,6 @@
 "insta": ""
 },
 {
-"id": "f5c01a8fa41b6c90025969727",
-"nome": "Gaiola Bar",
-"cat": "bares",
-"lat": -23.612861,
-"lon": -46.661964,
-"horario": "",
-"h24": false,
-"end": "Alameda Dos Aicas",
-"tel": "(11) 5096-6821",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4b43f087f964a52097ee25e3",
 "nome": "Genuíno",
 "cat": "bares",
@@ -2089,20 +2076,6 @@
 "end": "Al. Nhambiquaras, 614",
 "tel": "(11) 3624-5819",
 "site": "http://grandcrumoema.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d3232a08250f04d3a5cf1e0",
-"nome": "Grecia Antiga",
-"cat": "bares",
-"lat": -23.617378,
-"lon": -46.681529,
-"horario": "",
-"h24": false,
-"end": "Av. Santo Amaro, 3068",
-"tel": "",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -2340,20 +2313,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f50d5186ee4b0a7a64a44e392",
-"nome": "Mascote bar",
-"cat": "bares",
-"lat": -23.600506,
-"lon": -46.683019,
-"horario": "",
-"h24": false,
-"end": "Av. Cupece",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w1104689519",
 "nome": "Maverick Pub",
 "cat": "bares",
@@ -2391,20 +2350,6 @@
 "end": "",
 "tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5390eeaf498e26760204f924",
-"nome": "NB Market",
-"cat": "bares",
-"lat": -23.614833,
-"lon": -46.672715,
-"horario": "",
-"h24": false,
-"end": "Av. Ver. José Diniz, 3838",
-"tel": "(11) 5093-6006",
-"site": "https://www.nbsteak.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -2516,7 +2461,7 @@
 "h24": false,
 "end": "Parque Ibirapuera",
 "tel": "",
-"site": "",
+"site": "https://parqueibirapuera.org/as-pracas-do-parque-ibirapuera",
 "insta": "",
 "fonte": "fsq"
 },
@@ -2529,6 +2474,34 @@
 "horario": "",
 "h24": false,
 "end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f50023916e4b0d5040ec52be6",
+"nome": "Pub Da Vó",
+"cat": "bares",
+"lat": -23.605992,
+"lon": -46.645655,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4e5ac9dab61c4aaa3e0f8b2b",
+"nome": "Pub Ipe",
+"cat": "bares",
+"lat": -23.593886,
+"lon": -46.650901,
+"horario": "",
+"h24": false,
+"end": "Rua Ipe, 103",
 "tel": "",
 "site": "",
 "insta": "",
@@ -2549,6 +2522,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f538a56b5498eff328346c14f",
+"nome": "Requinte Bar",
+"cat": "bares",
+"lat": -23.61927,
+"lon": -46.666769,
+"horario": "",
+"h24": false,
+"end": "Rua Otávio Tarquínio De Souza 544",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "n4226133791",
 "nome": "Rey Castro",
 "cat": "bares",
@@ -2560,6 +2547,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f50d3a622e4b0f86a2d520b5a",
+"nome": "Rey Castro",
+"cat": "bares",
+"lat": -23.59282,
+"lon": -46.6772,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "n9470021817",
@@ -2584,20 +2585,6 @@
 "h24": false,
 "end": "R. Prof. Atílio Innocenti, 101",
 "tel": "(11) 4329-9336",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d38d89ef8e0a0933bda8067",
-"nome": "Santo Pako Snooker Bar",
-"cat": "bares",
-"lat": -23.610719,
-"lon": -46.664793,
-"horario": "",
-"h24": false,
-"end": "Av. Moaci, 326",
-"tel": "(11) 5093-1878",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -2682,20 +2669,6 @@
 "h24": false,
 "end": "Al. dos Jurupis, 1796",
 "tel": "(11) 3477-1070",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5b66317a04d1ae002cac393c",
-"nome": "Sukatão 648",
-"cat": "bares",
-"lat": -23.614834,
-"lon": -46.64413,
-"horario": "",
-"h24": false,
-"end": "Alamedas do Guatás, 648",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -2799,6 +2772,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f5b4b8294c9f907002ca9baaa",
+"nome": "Vks Beer House",
+"cat": "bares",
+"lat": -23.587345,
+"lon": -46.64456,
+"horario": "",
+"h24": false,
+"end": "Rua Joaquim Távora, 1266",
+"tel": "(11) 98901-4532",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4c9fd18d604c76b04b9a8f7b",
 "nome": "Vogue Club",
 "cat": "bares",
@@ -2827,15 +2814,29 @@
 "fonte": "fsq"
 },
 {
-"id": "f507f847be4b00e30b6c16fcd",
-"nome": "bar & snooker moema",
+"id": "f4d55388448ea6ea86284d2a3",
+"nome": "Zambon",
 "cat": "bares",
-"lat": -23.605987,
-"lon": -46.664161,
+"lat": -23.602919,
+"lon": -46.662224,
+"horario": "",
+"h24": false,
+"end": "Av. Ibirapuera, 2332",
+"tel": "(11) 3075-9300",
+"site": "http://www.zambon.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f50ddf13ae4b09e22e9a3e9e5",
+"nome": "bar do Paulao    -   Azulao",
+"cat": "bares",
+"lat": -23.604889,
+"lon": -46.651386,
 "horario": "",
 "h24": false,
 "end": "",
-"tel": "(11) 5055-2303",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -2849,20 +2850,6 @@
 "horario": "",
 "h24": false,
 "end": "Alameda Franca",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f9caaeee4b0ef2f71096169",
-"nome": "wilie wilie",
-"cat": "bares",
-"lat": -23.606792,
-"lon": -46.680609,
-"horario": "",
-"h24": false,
-"end": "",
 "tel": "",
 "site": "",
 "insta": "",
@@ -3014,6 +3001,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f50d22f58e4b007046642aac1",
+"nome": "Affari",
+"cat": "cafes",
+"lat": -23.586551,
+"lon": -46.681427,
+"horario": "",
+"h24": false,
+"end": "Avenida Brigadeiro Faria Lima,  3477",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f506ac9fbe4b0c2e9f74068e9",
 "nome": "Agua de Coco do Cesinha",
 "cat": "cafes",
@@ -3056,20 +3057,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4b0588c7f964a520b0d922e3",
-"nome": "Bar Skuantus",
-"cat": "cafes",
-"lat": -23.612105,
-"lon": -46.663217,
-"horario": "",
-"h24": false,
-"end": "Av. Moaci, 550 – cep 04083-001 – Moema",
-"tel": "(11) 5531-7794",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f5415e87d498e05f9628cb204",
 "nome": "Barraca de Coco Telma",
 "cat": "cafes",
@@ -3084,29 +3071,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4f3c0ae6e4b09bd6279dc724",
-"nome": "Bela Vista Bar",
+"id": "f5340279b498ef887d70982ca",
+"nome": "Barraca do Caldo de Cana",
 "cat": "cafes",
-"lat": -23.609705,
-"lon": -46.652603,
+"lat": -23.613796,
+"lon": -46.673575,
 "horario": "",
 "h24": false,
 "end": "",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4bb0f6e9f964a5205c6e3ce3",
-"nome": "Bis Bar Cafe",
-"cat": "cafes",
-"lat": -23.610693,
-"lon": -46.6649,
-"horario": "",
-"h24": false,
-"end": "Av. Moaci, 304",
-"tel": "(11) 5535-6423",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -3161,6 +3134,20 @@
 "horario": "",
 "h24": false,
 "end": "Cinemateca Brasileira",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f698e00eb6e92c711d09a573e",
+"nome": "Cafeteria Dulcíssimo",
+"cat": "cafes",
+"lat": -23.59723,
+"lon": -46.654037,
+"horario": "",
+"h24": false,
+"end": "IAMSPE",
 "tel": "",
 "site": "",
 "insta": "",
@@ -3260,7 +3247,7 @@
 "h24": false,
 "end": "Avenida Moema, 334",
 "tel": "(11) 3729-5507",
-"site": "",
+"site": "http://www.dancafe.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -3289,6 +3276,20 @@
 "end": "Pç. Pereira Coutinho 152",
 "tel": "(11) 3044-6000",
 "site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5220d7f511d2d57eeb6a296b",
+"nome": "Casa do Pão de Queijo",
+"cat": "cafes",
+"lat": -23.608208,
+"lon": -46.670811,
+"horario": "",
+"h24": false,
+"end": "R. Normandia, 75",
+"tel": "(11) 5077-6712",
+"site": "https://www.casadopaodequeijo.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -3666,25 +3667,25 @@
 "fonte": "fsq"
 },
 {
-"id": "f51cca217498e40d9058564ee",
-"nome": "La fruta",
+"id": "f5728cae1498e651d51b2a0c5",
+"nome": "LO Café Thé Ria",
 "cat": "cafes",
-"lat": -23.610734,
-"lon": -46.666108,
+"lat": -23.603565,
+"lon": -46.681509,
 "horario": "",
 "h24": false,
-"end": "Shopping Ibirapuera",
+"end": "Av. dos Bandeirantes, 1400",
 "tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
 },
 {
-"id": "f4f882f64e4b002b90a0ae5cc",
-"nome": "Lanchonete Hospital Edmundo Vasconcelos",
+"id": "f4da5cc994df024212d4fcf05",
+"nome": "Lanchonete Compostela",
 "cat": "cafes",
-"lat": -23.595514,
-"lon": -46.652003,
+"lat": -23.601179,
+"lon": -46.661565,
 "horario": "",
 "h24": false,
 "end": "",
@@ -3694,14 +3695,14 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e941b8777c82b6a71d045e2",
-"nome": "Lanchonete Santo Antônio",
+"id": "f4fd8c588e4b000c41759ec2f",
+"nome": "Lanchonete Hospital Edmundo Vasconcelos",
 "cat": "cafes",
-"lat": -23.61088,
-"lon": -46.677423,
+"lat": -23.595589,
+"lon": -46.651782,
 "horario": "",
 "h24": false,
-"end": "Av. Santo Amaro, 3005 - Itaim Bibi, São Paulo, 04556-200",
+"end": "Rua Borges Lagoa, 1450",
 "tel": "",
 "site": "",
 "insta": "",
@@ -3748,20 +3749,6 @@
 "tel": "(11) 5904-3056",
 "site": "",
 "insta": ""
-},
-{
-"id": "f58136d4b38fa8c73bf8909cc",
-"nome": "Maná Gastronomia e Café",
-"cat": "cafes",
-"lat": -23.603807,
-"lon": -46.66133,
-"horario": "",
-"h24": false,
-"end": "Praça Nossa Senhora Aparecida, 76",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "n10032284958",
@@ -3818,18 +3805,17 @@
 "fonte": "fsq"
 },
 {
-"id": "f4beed83d2c082d7fa8f73042",
-"nome": "Nostro Incontro",
+"id": "n9873034965",
+"nome": "Nostro Incontro Café & Eatery",
 "cat": "cafes",
-"lat": -23.593995,
-"lon": -46.677143,
+"lat": -23.594563,
+"lon": -46.677378,
 "horario": "",
 "h24": false,
-"end": "R. Clodomiro Amazonas, 1158",
-"tel": "(11) 3842-7823",
+"end": "Rua Silva Correia 51",
+"tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
+"insta": ""
 },
 {
 "id": "f65ad1a7dde97d44d7e5310f8",
@@ -3855,6 +3841,20 @@
 "h24": false,
 "end": "R. dos Otonis, 598",
 "tel": "(11) 2776-0599",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4c803f5d47cc224b4d95719f",
+"nome": "Pop Vídeo",
+"cat": "cafes",
+"lat": -23.61464,
+"lon": -46.643682,
+"horario": "",
+"h24": false,
+"end": "Al. dos Guatás, 564",
+"tel": "(11) 5599-4114",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -3963,20 +3963,6 @@
 "cat": "cafes",
 "lat": -23.591896,
 "lon": -46.65713,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f53e25e49498e78268d7b163e",
-"nome": "Select Shell Indianópolis",
-"cat": "cafes",
-"lat": -23.60679,
-"lon": -46.653224,
 "horario": "",
 "h24": false,
 "end": "",
@@ -4110,6 +4096,20 @@
 "insta": ""
 },
 {
+"id": "f513e5e83e4b0e1d8afba27ed",
+"nome": "cafe normandia",
+"cat": "cafes",
+"lat": -23.607693,
+"lon": -46.670772,
+"horario": "",
+"h24": false,
+"end": "Normandia",
+"tel": "(11) 5096-1821",
+"site": "https://www.arezzo.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f51111306e4b07d0a226af529",
 "nome": "koffie Cafeteria",
 "cat": "cafes",
@@ -4147,6 +4147,20 @@
 "end": "R. Quatá, 1001",
 "tel": "(11) 3384-6645",
 "site": "https://armazemnacionalsp.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f68aafce4b05e22657aa104",
+"nome": "BBQ Steaks",
+"cat": "churrascarias",
+"lat": -23.595754,
+"lon": -46.667356,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 3044-1394",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -4221,6 +4235,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4dc0c12ad4c07bbdf7664a11",
+"nome": "Chiquinho Espetinhos",
+"cat": "churrascarias",
+"lat": -23.604007,
+"lon": -46.66287,
+"horario": "",
+"h24": false,
+"end": "Av. Ibirapuera, 2173-2297 - Moema",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4fb70c3be4b0b4f0994448e6",
 "nome": "Churrascaria Moema",
 "cat": "churrascarias",
@@ -4277,14 +4305,14 @@
 "fonte": "fsq"
 },
 {
-"id": "f5e4025a9dca0ae0008650d03",
-"nome": "Doce Vida",
+"id": "f4fbc0d38e4b0d45a08fc5895",
+"nome": "Espetinho.com",
 "cat": "churrascarias",
-"lat": -23.610841,
-"lon": -46.680771,
+"lat": -23.603879,
+"lon": -46.649152,
 "horario": "",
 "h24": false,
-"end": "Rua Nova York",
+"end": "Rua Luís Goés",
 "tel": "",
 "site": "",
 "insta": "",
@@ -4348,21 +4376,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4bb52a9bf562ef3b9f992e97",
-"nome": "Jardineira Grill",
-"cat": "churrascarias",
-"lat": -23.600616,
-"lon": -46.683094,
-"horario": "Mo,Tu,We,Th,Fr,Sa 12:00-23:00; Su 12:00-22:00",
-"h24": false,
-"end": "Avenida dos Bandeirantes, 1001 - Vila Olímpia",
-"tel": "(11) 98152-7095",
-"site": "https://jardineiragrill.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
-},
-{
 "id": "f4bb13adaf964a52078853ce3",
 "nome": "Kispeto",
 "cat": "churrascarias",
@@ -4386,6 +4399,20 @@
 "h24": false,
 "end": "Rua Manuel Guedes 545",
 "tel": "(11) 3624-8124",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f57bf5099cd10835978e4a25a",
+"nome": "MUUUGLE",
+"cat": "churrascarias",
+"lat": -23.619117,
+"lon": -46.667771,
+"horario": "",
+"h24": false,
+"end": "R. Zacarias de Góis, 1761",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -4447,28 +4474,14 @@
 "fonte": "fsq"
 },
 {
-"id": "f5296299811d21f018e081811",
-"nome": "Mania de Churrasco Prime Steak House",
+"id": "f4ed108ee30f81894af0c2d62",
+"nome": "Morumbi Grill",
 "cat": "churrascarias",
-"lat": -23.610827,
-"lon": -46.6663,
+"lat": -23.603304,
+"lon": -46.663535,
 "horario": "",
 "h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5049-2584",
-"site": "https://www.maniadechurrasco.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f526465e4b07de37b81855d",
-"nome": "Montana Grill",
-"cat": "churrascarias",
-"lat": -23.609208,
-"lon": -46.66469,
-"horario": "",
-"h24": false,
-"end": "Al. dos Jurupis",
+"end": "",
 "tel": "",
 "site": "",
 "insta": "",
@@ -4480,13 +4493,14 @@
 "cat": "churrascarias",
 "lat": -23.614812,
 "lon": -46.67272,
-"horario": "",
+"horario": "Mo-Th 11:30-15:30; Fr 11:30-16:00; Sa 11:30-23:30; Mo-Th 12:00-15:30; Fr 12:00-16:00; Sa 12:00-23:30",
 "h24": false,
 "end": "Av. Ver. José Diniz, 3864",
 "tel": "(11) 5093-6006",
 "site": "https://www.nbsteak.com.br",
 "insta": "",
-"fonte": "fsq"
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "f60b02fedb521a70239fd9418",
@@ -4544,6 +4558,20 @@
 "insta": ""
 },
 {
+"id": "f4c9cca4b54c8a1cd6f617d4b",
+"nome": "Parilla Olimpia",
+"cat": "churrascarias",
+"lat": -23.603006,
+"lon": -46.677065,
+"horario": "",
+"h24": false,
+"end": "R. Vahia de Abreu, 244",
+"tel": "(11) 3842-3203",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4d4340d13be6a09379209836",
 "nome": "Quintal do Espeto",
 "cat": "churrascarias",
@@ -4554,20 +4582,6 @@
 "end": "Av. dos Carinás, 520",
 "tel": "(11) 5095-6565",
 "site": "https://www.quintaldoespeto.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5206775d11d2e01992d8a72f",
-"nome": "Quintal do Espeto",
-"cat": "churrascarias",
-"lat": -23.608869,
-"lon": -46.670287,
-"horario": "",
-"h24": false,
-"end": "Av. Pavão, 872",
-"tel": "(11) 3854-7218",
-"site": "https://quintaldoespeto.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -4621,20 +4635,6 @@
 "h24": false,
 "end": "Rua Grauna 87",
 "tel": "(11) 2307-0141",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d7f9d72ebc15481d417f7a6",
-"nome": "Villa Grill",
-"cat": "churrascarias",
-"lat": -23.602325,
-"lon": -46.677107,
-"horario": "",
-"h24": false,
-"end": "Av. Dr. Cardoso de Melo, 267",
-"tel": "(11) 3044-4944",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -4719,6 +4719,20 @@
 "insta": ""
 },
 {
+"id": "f511b937ce4b0b9ae16af4bf3",
+"nome": "Cercado Moto Peças",
+"cat": "concessionarias",
+"lat": -23.603571,
+"lon": -46.680454,
+"horario": "",
+"h24": false,
+"end": "Av. dos Bandeirantes,1600",
+"tel": "(11) 95096-1409",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "n12986580022",
 "nome": "Chevrolet",
 "cat": "concessionarias",
@@ -4757,20 +4771,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f4fc3856ae4b07c20ea85492a",
-"nome": "Grand Brasil",
-"cat": "concessionarias",
-"lat": -23.595512,
-"lon": -46.671555,
-"horario": "",
-"h24": false,
-"end": "Clodomiro Amazonas",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "w1101494400",
@@ -4908,21 +4908,6 @@
 "insta": ""
 },
 {
-"id": "f4bc8d4bf937ca593088aa492",
-"nome": "Nova Suzuki",
-"cat": "concessionarias",
-"lat": -23.610803,
-"lon": -46.664954,
-"horario": "Mo-Fr 09:00-18:00",
-"h24": false,
-"end": "Al. dos Jurupis, 1415",
-"tel": "(11) 5531-1455",
-"site": "https://www.novasuzuki.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
-},
-{
 "id": "w1104123603",
 "nome": "Oregon Blindados",
 "cat": "concessionarias",
@@ -4934,21 +4919,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f5d7beebe4b4ae000080e3271",
-"nome": "Paulinho Motos",
-"cat": "concessionarias",
-"lat": -23.617008,
-"lon": -46.66187,
-"horario": "Mo-Fr 08:00-17:00; Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 08:00-14:00",
-"h24": false,
-"end": "Av Moreira Guimarães, 1380",
-"tel": "(11) 4280-7355",
-"site": "https://paulinhomotos.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
 },
 {
 "id": "n4528145410",
@@ -5020,17 +4990,18 @@
 "fonte_horario": "site"
 },
 {
-"id": "w1095674770",
+"id": "f50a239eee4b04e11e7f76fa8",
 "nome": "Subaru",
 "cat": "concessionarias",
-"lat": -23.605006,
-"lon": -46.663938,
+"lat": -23.605214,
+"lon": -46.663951,
 "horario": "",
 "h24": false,
-"end": "Avenida Ibirapuera 2448",
-"tel": "",
+"end": "Av. Ibirapuera, 2448",
+"tel": "(11) 5056-9740",
 "site": "",
-"insta": ""
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4bf3e0df3f86c9b69d8eb21c",
@@ -5101,6 +5072,20 @@
 "insta": ""
 },
 {
+"id": "f58ad9e6a9168024bbb79a13c",
+"nome": "global scooters",
+"cat": "concessionarias",
+"lat": -23.593843,
+"lon": -46.674632,
+"horario": "",
+"h24": false,
+"end": "Rua João Cachoeira, 1551",
+"tel": "(11) 5054-8999",
+"site": "https://www.globalscooters.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w1099747235",
 "nome": "honda",
 "cat": "concessionarias",
@@ -5153,6 +5138,20 @@
 "insta": ""
 },
 {
+"id": "f4f73aed5e4b07d85be9abfb7",
+"nome": "A9 Audio",
+"cat": "cultura",
+"lat": -23.591721,
+"lon": -46.647036,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b0588c7f964a520c4d922e3",
 "nome": "All of Jazz",
 "cat": "cultura",
@@ -5163,6 +5162,20 @@
 "end": "R. João Cachoeira, 1366",
 "tel": "(11) 3849-1345",
 "site": "https://www.allofjazz.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4ea9ef07b8f7a50de89c5dba",
+"nome": "Alma Fuerte Estúdio - Gal Oppido",
+"cat": "cultura",
+"lat": -23.591602,
+"lon": -46.673894,
+"horario": "",
+"h24": false,
+"end": "Rua Desembargador Valim",
+"tel": "",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -5237,18 +5250,31 @@
 "fonte": "fsq"
 },
 {
-"id": "f5012f329e4b0c3d59112e762",
-"nome": "Biruta Filmes",
+"id": "f4f632a71e4b08383b0561341",
+"nome": "Biblioteca do Consa",
 "cat": "cultura",
-"lat": -23.607009,
-"lon": -46.654304,
+"lat": -23.603929,
+"lon": -46.663975,
 "horario": "",
 "h24": false,
-"end": "",
+"end": "Avenida Juriti",
 "tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
+},
+{
+"id": "w27030314",
+"nome": "Bienal - São Paulo",
+"cat": "cultura",
+"lat": -23.588464,
+"lon": -46.654591,
+"horario": "Tu-Su 10:00-21:00",
+"h24": false,
+"end": "",
+"tel": "+55 11 5573 9932",
+"site": "",
+"insta": ""
 },
 {
 "id": "n5857672085",
@@ -5291,6 +5317,20 @@
 "insta": ""
 },
 {
+"id": "f4f2920dae4b0a2a2c39d5efd",
+"nome": "Ciência em Cena",
+"cat": "cultura",
+"lat": -23.590526,
+"lon": -46.651745,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f523a321a11d20141d55a6d7b",
 "nome": "Curso História da Arte",
 "cat": "cultura",
@@ -5310,20 +5350,6 @@
 "cat": "cultura",
 "lat": -23.616783,
 "lon": -46.671368,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4ec707096da1d1092e13e5fe",
-"nome": "DOPE Records",
-"cat": "cultura",
-"lat": -23.612873,
-"lon": -46.65006,
 "horario": "",
 "h24": false,
 "end": "",
@@ -5360,20 +5386,6 @@
 "insta": ""
 },
 {
-"id": "f51ed9db0498ec6ba1a4ffc2a",
-"nome": "Espaço Leica-Schoeler",
-"cat": "cultura",
-"lat": -23.605167,
-"lon": -46.661397,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n12312542901",
 "nome": "Espaço TH Eventos",
 "cat": "cultura",
@@ -5385,6 +5397,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f51816067498e8b63c546e544",
+"nome": "Espaço Til Moema",
+"cat": "cultura",
+"lat": -23.606862,
+"lon": -46.670824,
+"horario": "",
+"h24": false,
+"end": "Rua Gaivota 1049",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4fb4ff2ee4b002d95063d487",
@@ -5410,20 +5436,6 @@
 "h24": false,
 "end": "Rua São Paulino, 195",
 "tel": "(11) 5573-7097",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e943b1c61afe52cf39480ee",
-"nome": "Estudio de Foto Periquito",
-"cat": "cultura",
-"lat": -23.599504,
-"lon": -46.671964,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -5469,6 +5481,20 @@
 "insta": ""
 },
 {
+"id": "f50e10099e4b0a78b02147601",
+"nome": "Guitarrista da Paulista",
+"cat": "cultura",
+"lat": -23.585154,
+"lon": -46.669933,
+"horario": "",
+"h24": false,
+"end": "Quase sempre em frente ao Center 3",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "n11980218968",
 "nome": "Hot Bar",
 "cat": "cultura",
@@ -5482,30 +5508,16 @@
 "insta": ""
 },
 {
-"id": "f4ee7cd4761af25fa29d000ce",
-"nome": "LaImagem Fotografia e Estúdio",
+"id": "f54540fc7498e603ae5cd9b55",
+"nome": "Karaokê Cowboy",
 "cat": "cultura",
-"lat": -23.593215,
-"lon": -46.652334,
+"lat": -23.611493,
+"lon": -46.67778,
 "horario": "",
 "h24": false,
-"end": "Av. Ibirapuera, 663",
-"tel": "(11) 3589-1470",
-"site": "http://www.laissantos.com",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5308939211d2601b7791ef4e",
-"nome": "LoCurioso Lab",
-"cat": "cultura",
-"lat": -23.588596,
-"lon": -46.669672,
-"horario": "",
-"h24": false,
-"end": "Rua Professor Filadelfo Azevedo, 566",
-"tel": "(11) 5506-0975",
-"site": "https://www.locurioso.rs",
+"end": "",
+"tel": "",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -5547,7 +5559,7 @@
 "h24": false,
 "end": "Av. Pedro Álvares Cabral, 1301",
 "tel": "(11) 2648-0254",
-"site": "https://www.mac.usp.br",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -5574,6 +5586,20 @@
 "h24": false,
 "end": "R. Dr. Amâncio de Carvalho, 546 - Moema",
 "tel": "(11) 2613-9500",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4eb6c2dd2c5b53141ae2ebc8",
+"nome": "Nonabia",
+"cat": "cultura",
+"lat": -23.586772,
+"lon": -46.6554,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -5672,48 +5698,6 @@
 "insta": ""
 },
 {
-"id": "f4fc4db97e4b0d9d21ed8e00e",
-"nome": "Porão Das Artes",
-"cat": "cultura",
-"lat": -23.587887,
-"lon": -46.653465,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4c222bc1497cb713d3e46cd8",
-"nome": "Ricardo de Vicq - estúdio de fotografia",
-"cat": "cultura",
-"lat": -23.603545,
-"lon": -46.678267,
-"horario": "",
-"h24": false,
-"end": "Rua Pedro Teixeira, 91",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f540a3a62498eb9ea5b4a2894",
-"nome": "Riotpalooza",
-"cat": "cultura",
-"lat": -23.587746,
-"lon": -46.651925,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4eaae80db6347a596a3eff06",
 "nome": "Sala BNDES",
 "cat": "cultura",
@@ -5728,29 +5712,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4f272807e4b006e5c4d728a7",
-"nome": "Sala NY - Cine TAM",
+"id": "f4d4bf57e9bbb721e20788da0",
+"nome": "Sete Belo Tattoo",
 "cat": "cultura",
-"lat": -23.609551,
-"lon": -46.675747,
+"lat": -23.596843,
+"lon": -46.670886,
 "horario": "",
 "h24": false,
-"end": "",
+"end": "Rua Marcos Lopes 149",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4eaae9074901584489b5e269",
-"nome": "Sala Petrobras",
-"cat": "cultura",
-"lat": -23.591809,
-"lon": -46.64644,
-"horario": "",
-"h24": false,
-"end": "Cinemateca Brasileira",
-"tel": "(11) 3512-6111",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -5770,6 +5740,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4ed50b33e3007ce6d7c118ea",
+"nome": "Studio Dj Bala",
+"cat": "cultura",
+"lat": -23.616323,
+"lon": -46.680501,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4eea1ec20e01a148bdc50a60",
 "nome": "Studio Gabriel Wickbold",
 "cat": "cultura",
@@ -5780,6 +5764,20 @@
 "end": "R. Lourenço De Almeida",
 "tel": "(11) 3051-4919",
 "site": "https://www.gabrielwickbold.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4d9a21ee0d5f224bc5949f4e",
+"nome": "Studio Robson Britto",
+"cat": "cultura",
+"lat": -23.606434,
+"lon": -46.672044,
+"horario": "",
+"h24": false,
+"end": "Rua Major Prado,24",
+"tel": "(11) 3061-1057",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -5810,20 +5808,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f4c103678f1b6a593539b7b27",
-"nome": "Tex Mix Studio",
-"cat": "cultura",
-"lat": -23.604679,
-"lon": -46.681058,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "w521403313",
@@ -5879,6 +5863,20 @@
 "insta": ""
 },
 {
+"id": "f5275418611d2508b337e4c70",
+"nome": "+ Ki Doces",
+"cat": "docerias",
+"lat": -23.597856,
+"lon": -46.6837,
+"horario": "",
+"h24": false,
+"end": "Rua Gomes De Carvalho 1082",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4ba557c8f964a520f2fc38e3",
 "nome": "Amor Aos Pedaços",
 "cat": "docerias",
@@ -5918,20 +5916,6 @@
 "end": "R. Bandeira Paulista, 847",
 "tel": "(11) 3887-2809",
 "site": "http://www.anushachocolates.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f532b27e6498ec8c7b7f782af",
-"nome": "Ateliê Giuliana Cupini",
-"cat": "docerias",
-"lat": -23.600621,
-"lon": -46.663223,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -6157,6 +6141,34 @@
 "fonte": "fsq"
 },
 {
+"id": "f648ddfdf8779c04a8a391707",
+"nome": "Dulche Alfajor",
+"cat": "docerias",
+"lat": -23.595613,
+"lon": -46.678579,
+"horario": "",
+"h24": false,
+"end": "961 Rua Professor Atílio Innocenti",
+"tel": "(11) 91300-6631",
+"site": "https://linktr.ee/dulchealfajor.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f65944798d333ab7732f0454e",
+"nome": "Dulche Cafeteria Argentina",
+"cat": "docerias",
+"lat": -23.611384,
+"lon": -46.661713,
+"horario": "",
+"h24": false,
+"end": "Alameda dos Anapurus, 1459",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f512ccefce4b01b48c79ef678",
 "nome": "Estação Dos Bolos",
 "cat": "docerias",
@@ -6166,7 +6178,7 @@
 "h24": false,
 "end": "Av. Jandira, 311",
 "tel": "(11) 94730-3837",
-"site": "",
+"site": "http://www.estacaodosbolos.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -6185,30 +6197,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f4c30e09409a99c74a02a0b2a",
-"nome": "Happy Donuts",
+"id": "f4fc0e76ae4b0fddecad4f41e",
+"nome": "Fôrma de Pudim",
 "cat": "docerias",
-"lat": -23.6102,
-"lon": -46.667411,
+"lat": -23.608142,
+"lon": -46.671277,
 "horario": "",
 "h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "",
+"end": "R. Normandia, 102",
+"tel": "(11) 2309-2030",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f50be218ae4b027c60bfd0816",
-"nome": "Havanna Café",
-"cat": "docerias",
-"lat": -23.609619,
-"lon": -46.667021,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 2059-2827",
-"site": "https://www.havanna.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -6541,8 +6539,8 @@
 "horario": "",
 "h24": false,
 "end": "Rua Gaivota 1409",
-"tel": "",
-"site": "",
+"tel": "(11) 5052-2002",
+"site": "https://www.mariabolo.com.br",
 "insta": ""
 },
 {
@@ -6560,6 +6558,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4c9519e8f244b1f7088f281d",
+"nome": "Munik Chocolates",
+"cat": "docerias",
+"lat": -23.610672,
+"lon": -46.666725,
+"horario": "",
+"h24": false,
+"end": "Shopping Ibirapuera",
+"tel": "(11) 5093-1663",
+"site": "https://munik.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4bb4c514a70595213fa51bce",
 "nome": "Munik Chocolates",
 "cat": "docerias",
@@ -6569,7 +6581,7 @@
 "h24": false,
 "end": "R. Áurea, 159",
 "tel": "(11) 5571-7427",
-"site": "http://munik.com.br",
+"site": "https://munik.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -6866,18 +6878,19 @@
 "fonte_horario": "site"
 },
 {
-"id": "f4e2d627752b1b8f19874b51a",
-"nome": "Autoescola Speedway",
+"id": "f4e8a28c46c25d8a288345cb9",
+"nome": "Auto Escola Estoril",
 "cat": "escolas",
-"lat": -23.611649,
-"lon": -46.681521,
-"horario": "",
+"lat": -23.602693,
+"lon": -46.659721,
+"horario": "Mo,Tu,We,Th,Fr 08:00-18:00; Sa 08:00-12:00",
 "h24": false,
-"end": "Rua Guararapes",
-"tel": "(11) 5041-8399",
-"site": "http://www.autoescolaspeedway.com.br",
+"end": "Alameda Iraé, 380",
+"tel": "(11) 5051-3438",
+"site": "https://www.autoescolaestoril.com.br",
 "insta": "",
-"fonte": "fsq"
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "w1099959955",
@@ -6893,6 +6906,20 @@
 "insta": ""
 },
 {
+"id": "f60379440ffd46134e2c6b890",
+"nome": "Bloop Kids Moema",
+"cat": "escolas",
+"lat": -23.598674,
+"lon": -46.67283,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4d9a53200d5f224b9212a44e",
 "nome": "CFC Campo Belo",
 "cat": "escolas",
@@ -6902,6 +6929,20 @@
 "h24": false,
 "end": "Rua Otávio Tarquínio de Sousa, 1099",
 "tel": "(11) 5094-0986",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4d08f800e554721ed9b3c4f8",
+"nome": "CNA",
+"cat": "escolas",
+"lat": -23.612086,
+"lon": -46.681768,
+"horario": "",
+"h24": false,
+"end": "R. Nova York, 743",
+"tel": "(11) 5561-4447",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -6931,20 +6972,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f4dd44c5222716ea3ce5ad15e",
-"nome": "Claves Cursos de Música",
-"cat": "escolas",
-"lat": -23.601606,
-"lon": -46.672839,
-"horario": "",
-"h24": false,
-"end": "Rua Rouxinol, 160",
-"tel": "(11) 5542-5185",
-"site": "https://www.clavescursosdemusica.com.br",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "w449913060",
@@ -7118,6 +7145,20 @@
 "insta": ""
 },
 {
+"id": "f51001b01e4b0d8c3ca4ba157",
+"nome": "E.E. Prof. João Carlos da Silva Borges",
+"cat": "escolas",
+"lat": -23.615784,
+"lon": -46.663,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5531-4093",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w684648372",
 "nome": "E.E. Professor Napoleão de Carvalho Freire",
 "cat": "escolas",
@@ -7140,21 +7181,7 @@
 "h24": false,
 "end": "Av. Itacira, 1425",
 "tel": "(11) 5599-4320",
-"site": "http://www.espacoelm.com",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f50719333e4b0db7c1645f516",
-"nome": "EMEF Prof. João Carlos Da Silva Borges",
-"cat": "escolas",
-"lat": -23.616491,
-"lon": -46.663426,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Tupiniquins, 1473",
-"tel": "(11) 5044-3772",
-"site": "",
+"site": "https://www.espacoelm.com",
 "insta": "",
 "fonte": "fsq"
 },
@@ -7250,34 +7277,6 @@
 "insta": ""
 },
 {
-"id": "f4ca887e7f47ea1437aca7521",
-"nome": "Escola Estadual Oswaldo Aranha",
-"cat": "escolas",
-"lat": -23.615718,
-"lon": -46.682133,
-"horario": "",
-"h24": false,
-"end": "Av. Portugal, 859",
-"tel": "(11) 5561-1673",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4de41cd1b0fb267148ad9456",
-"nome": "Escola Estadual Rui Bloem",
-"cat": "escolas",
-"lat": -23.610757,
-"lon": -46.644376,
-"horario": "",
-"h24": false,
-"end": "R. dos Bogaris, 244",
-"tel": "(11) 2275-4918",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w1466063808",
 "nome": "Escola Lourenço Castanho - Unidade Fundamental I",
 "cat": "escolas",
@@ -7344,6 +7343,20 @@
 "insta": ""
 },
 {
+"id": "f4ccd6bf9511b236add57f7c9",
+"nome": "Grupo Escolar Martim Francisco",
+"cat": "escolas",
+"lat": -23.592763,
+"lon": -46.670683,
+"horario": "",
+"h24": false,
+"end": "Rua Domingos Fernandes",
+"tel": "(11) 3842-4925",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w521403761",
 "nome": "HappyCode",
 "cat": "escolas",
@@ -7357,20 +7370,6 @@
 "insta": ""
 },
 {
-"id": "f58c1fb47126ae8310da40401",
-"nome": "JUMP! Swim Schools Moema",
-"cat": "escolas",
-"lat": -23.598638,
-"lon": -46.673269,
-"horario": "",
-"h24": false,
-"end": "R. Periquito, 108 - Vila Uberabinha",
-"tel": "(11) 5093-2926",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f520bec022fc6d49224c5eabd",
 "nome": "School of Rock",
 "cat": "escolas",
@@ -7381,6 +7380,20 @@
 "end": "R. dos Chanés, 263 - Indianópolis",
 "tel": "(11) 3569-3015",
 "site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4d6d71e1edc26dcb26cbc9a4",
+"nome": "Wise Up",
+"cat": "escolas",
+"lat": -23.604811,
+"lon": -46.670799,
+"horario": "",
+"h24": false,
+"end": "R. Pavão, 498",
+"tel": "(11) 3467-5232",
+"site": "http://www.wiseup.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -7440,20 +7453,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d55804de7f1a1cd1a42fba4",
-"nome": "Belliz Company",
-"cat": "estetica",
-"lat": -23.585049,
-"lon": -46.6706,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "0800 770 3200",
-"site": "http://www.belliz.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w521400640",
 "nome": "Camarot Concept",
 "cat": "estetica",
@@ -7509,6 +7508,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4bbdfd7ea0a0c9b6f3441c0f",
+"nome": "Drogaria Onofre",
+"cat": "estetica",
+"lat": -23.603547,
+"lon": -46.65593,
+"horario": "",
+"h24": false,
+"end": "Al. dos Nhambiquaras, 393 - Moema",
+"tel": "(11) 5052-4447",
+"site": "https://www.onofre.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4f562dc3e4b03dd8a52e9054",
 "nome": "ESPASO",
 "cat": "estetica",
@@ -7537,14 +7550,14 @@
 "fonte": "fsq"
 },
 {
-"id": "f5660ad03498e184c5352d9a6",
-"nome": "Espaço Mahalila",
+"id": "f50983892e4b055b34e7301a9",
+"nome": "Espaço Frei Gusmao",
 "cat": "estetica",
-"lat": -23.585863,
-"lon": -46.668575,
+"lat": -23.617905,
+"lon": -46.662071,
 "horario": "",
 "h24": false,
-"end": "Rua Teviot, 219",
+"end": "",
 "tel": "",
 "site": "",
 "insta": "",
@@ -7641,6 +7654,34 @@
 "end": "Av. Iraí, 614",
 "tel": "(11) 97959-2262",
 "site": "https://www.kimicosmeticos.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4cdef63b94c3b60c9ecb68ea",
+"nome": "L'Occitane en Provence",
+"cat": "estetica",
+"lat": -23.607499,
+"lon": -46.670651,
+"horario": "",
+"h24": false,
+"end": "R. Normandia, 18",
+"tel": "(11) 5093-8656",
+"site": "https://br.loccitane.com",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4d0d19697d28721eb6f1f620",
+"nome": "L'Occitane en Provence",
+"cat": "estetica",
+"lat": -23.611112,
+"lon": -46.666318,
+"horario": "",
+"h24": false,
+"end": "Shopping Ibirapuera",
+"tel": "(11) 5531-3617",
+"site": "https://br.loccitane.com",
 "insta": "",
 "fonte": "fsq"
 },
@@ -7779,34 +7820,6 @@
 "fonte_horario": "site"
 },
 {
-"id": "f4e2ee68ab61c88c3a79241d5",
-"nome": "O Boticário",
-"cat": "estetica",
-"lat": -23.603244,
-"lon": -46.660593,
-"horario": "",
-"h24": false,
-"end": "Av. Moema, 107",
-"tel": "(11) 5051-3903",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d483ddb564e224b0309dacd",
-"nome": "O Boticário",
-"cat": "estetica",
-"lat": -23.608499,
-"lon": -46.662015,
-"horario": "",
-"h24": false,
-"end": "Al. dos Maracatins, 907",
-"tel": "(11) 5051-1125",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4e428c5bfa7630be84013ebc",
 "nome": "O Boticário",
 "cat": "estetica",
@@ -7872,20 +7885,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f64dd83bcbcebf57325a8f6ca",
-"nome": "Sephora",
-"cat": "estetica",
-"lat": -23.610377,
-"lon": -46.66666,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5090-1220",
-"site": "https://www.sephora.com.br",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "f58b95db7f16bb5281a0a2801",
@@ -8022,20 +8021,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f5282589511d23138aa961c06",
-"nome": "quem disse, berenice?",
-"cat": "estetica",
-"lat": -23.609923,
-"lon": -46.667261,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5049-1604",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w1069532642",
 "nome": "DeRose Method Moema",
 "cat": "faculdades",
@@ -8123,7 +8108,7 @@
 "h24": false,
 "end": "Avenida Pedro Álvares Cabral 1301",
 "tel": "+55 11 2648-0254",
-"site": "https://www.mac.usp.br",
+"site": "",
 "insta": ""
 },
 {
@@ -8410,48 +8395,6 @@
 "end": "Avenida Santo Amaro, 417",
 "tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f515f2202498eedc7c5dcd62c",
-"nome": "Drogaria Farmais",
-"cat": "farmacias",
-"lat": -23.619514,
-"lon": -46.65026,
-"horario": "",
-"h24": false,
-"end": "Av. Ceci, 1157",
-"tel": "(11) 2276-0081",
-"site": "https://www.farmais.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f583c3724ce593d4164625751",
-"nome": "Drogaria Onofre",
-"cat": "farmacias",
-"lat": -23.617421,
-"lon": -46.672278,
-"horario": "",
-"h24": false,
-"end": "Rua Demóstenes",
-"tel": "(11) 3111-1611",
-"site": "https://onofre.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4bbdfd7ea0a0c9b6f3441c0f",
-"nome": "Drogaria Onofre",
-"cat": "farmacias",
-"lat": -23.603547,
-"lon": -46.65593,
-"horario": "",
-"h24": false,
-"end": "Al. dos Nhambiquaras, 393 - Moema",
-"tel": "(11) 5052-4447",
-"site": "https://www.onofre.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -8830,20 +8773,6 @@
 "insta": ""
 },
 {
-"id": "f4c360fe33849c9286761bbb1",
-"nome": "Farma D'Oro",
-"cat": "farmacias",
-"lat": -23.610554,
-"lon": -46.664,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Maracatins, 1253",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4d3398968c42a1cd3c9cf35d",
 "nome": "Farmacia Drogão Ibirapuera",
 "cat": "farmacias",
@@ -8884,20 +8813,6 @@
 "insta": ""
 },
 {
-"id": "f4dfcba42ae6033b2a4756c31",
-"nome": "Farmácia Bifórmula",
-"cat": "farmacias",
-"lat": -23.601164,
-"lon": -46.66057,
-"horario": "",
-"h24": false,
-"end": "Av ibirapuera, 1898",
-"tel": "(11) 5051-2601",
-"site": "https://www.biformula.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4c423627520fa593d2e4caac",
 "nome": "Farmácia Sensitiva",
 "cat": "farmacias",
@@ -8926,20 +8841,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f567b2e1c498eec44e5995781",
-"nome": "Farmácias Pague Menos: Tele Entrega Vila Nova Conceição São Paulo - SP (Farmácias Pague Menos Vila Nova Conceição)",
-"cat": "farmacias",
-"lat": -23.593843,
-"lon": -46.677172,
-"horario": "",
-"h24": false,
-"end": "Rua Clodomiro Amazona, 1102",
-"tel": "(11) 4002-8282",
-"site": "https://www.paguemenos.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4dc04eedf7b115b875ddc057",
 "nome": "Formula Medica Farmacia De Manipulacao",
 "cat": "farmacias",
@@ -8949,7 +8850,7 @@
 "h24": false,
 "end": "Av moema,678",
 "tel": "(11) 5055-7380",
-"site": "https://www.formulamedica.com.br",
+"site": "http://www.formulamedica.com.br",
 "insta": "",
 "fonte": "fsq",
 "fonte_horario": "site"
@@ -9066,6 +8967,20 @@
 "insta": ""
 },
 {
+"id": "f4dadb59a8154b108fec4707d",
+"nome": "Florexpressão",
+"cat": "floriculturas",
+"lat": -23.604167,
+"lon": -46.643772,
+"horario": "",
+"h24": false,
+"end": "R. das Violetas, 56-112 - Saúde",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w1106124651",
 "nome": "Floricultura Moema Gardem",
 "cat": "floriculturas",
@@ -9088,6 +9003,35 @@
 "h24": false,
 "end": "Rua Cabo Verde 521 Vila Olímpia",
 "tel": "(11) 3045-1132",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4ccc008b54f0b1f7cf1913ca",
+"nome": "Olímpia Flores",
+"cat": "floriculturas",
+"lat": -23.601797,
+"lon": -46.679161,
+"horario": "Mo,Tu,We,Th,Fr 08:00-19:30; Sa 09:00-18:00; Su 09:00-14:00",
+"h24": false,
+"end": "R. Ribeirão Claro, 605",
+"tel": "(11) 3842-9124",
+"site": "https://www.olimpiaflores.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
+},
+{
+"id": "f518fa6bd498e5714ae302404",
+"nome": "Pompom Flores",
+"cat": "floriculturas",
+"lat": -23.600601,
+"lon": -46.65982,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5051-1858",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -9159,20 +9103,6 @@
 "end": "Rua Canário, 745",
 "tel": "(11) 4801-6079",
 "site": "https://www.bl6.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f60f4a495e6d5b93439c57327",
-"nome": "Beco Hexagonal",
-"cat": "hamburguerias",
-"lat": -23.605231,
-"lon": -46.669635,
-"horario": "",
-"h24": false,
-"end": "Avenida Pavão, 577",
-"tel": "(11) 2667-2397",
-"site": "https://www.becohexagonal.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -9370,6 +9300,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f6a981dabb94d985b4301fb89",
+"nome": "Cabana Burger Campo Belo",
+"cat": "hamburguerias",
+"lat": -23.617743,
+"lon": -46.672271,
+"horario": "",
+"h24": false,
+"end": "R. Demóstenes, 806- Campo Belo, São Paulo - SP",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f583392cbe753566eaadcce09",
 "nome": "Castro Burger",
 "cat": "hamburguerias",
@@ -9387,8 +9331,8 @@
 "id": "f5b2fdb38ea1e44003972299d",
 "nome": "Cia 66",
 "cat": "hamburguerias",
-"lat": -23.59296,
-"lon": -46.651346,
+"lat": -23.612009,
+"lon": -46.659612,
 "horario": "",
 "h24": false,
 "end": "",
@@ -9521,6 +9465,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f66d0ede767fedb649b1dab9d",
+"nome": "McDonald's",
+"cat": "hamburguerias",
+"lat": -23.613786,
+"lon": -46.657761,
+"horario": "",
+"h24": false,
+"end": "Av. Moreira Guimarães, 827",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f5f63c37f638738533f4c490f",
 "nome": "Milk & Mellow",
 "cat": "hamburguerias",
@@ -9573,34 +9531,6 @@
 "h24": false,
 "end": "Rua Bráz Cardoso, 342",
 "tel": "(11) 3846-2258",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d5817d3de8f6dcb9f6c0791",
-"nome": "Pracinha Sanduíches e Café",
-"cat": "hamburguerias",
-"lat": -23.591416,
-"lon": -46.671404,
-"horario": "",
-"h24": false,
-"end": "Rua Brás Cardoso, 342",
-"tel": "(11) 3846-2258",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5c6dde616336be00390eae64",
-"nome": "Severo Garage",
-"cat": "hamburguerias",
-"lat": -23.609743,
-"lon": -46.663951,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Maracatins, 1144",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -9936,20 +9866,6 @@
 "insta": ""
 },
 {
-"id": "f4fd7ea15e4b016ce035c3850",
-"nome": "Adyama Restaurante japonês",
-"cat": "japoneses",
-"lat": -23.600258,
-"lon": -46.663587,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f65010f5553861b198c8afdeb",
 "nome": "Aoyama",
 "cat": "japoneses",
@@ -9960,20 +9876,6 @@
 "end": "Al. Jauaperi, 1494",
 "tel": "(11) 5052-7732",
 "site": "https://restauranteaoyama.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5cd5ffde58002c002c76abc5",
-"nome": "Ayko Sushi",
-"cat": "japoneses",
-"lat": -23.59954,
-"lon": -46.673471,
-"horario": "",
-"h24": false,
-"end": "65 Rua Graúna",
-"tel": "(11) 5049-1636",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -10043,6 +9945,20 @@
 "h24": false,
 "end": "Al. dos Nhambiquaras, 1147",
 "tel": "(11) 5052-0712",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f66a68320bb1ef05769d92e7a",
+"nome": "Hao Sushi",
+"cat": "japoneses",
+"lat": -23.614763,
+"lon": -46.68171,
+"horario": "",
+"h24": false,
+"end": "Av. Portugal, 694",
+"tel": "(11) 99021-7168",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -10440,20 +10356,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e4affda8877da63965fc774",
-"nome": "Peixaria & Sushi Bar",
-"cat": "japoneses",
-"lat": -23.600607,
-"lon": -46.645468,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f591349417b2e043546feb444",
 "nome": "Saijou",
 "cat": "japoneses",
@@ -10476,6 +10378,20 @@
 "horario": "",
 "h24": false,
 "end": "Av. Sto. Amaro, 1645",
+"tel": "",
+"site": "https://www.sukiya-brasil.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f558c8040498e6dc64ee36212",
+"nome": "Sushi Bar Goa",
+"cat": "japoneses",
+"lat": -23.610794,
+"lon": -46.681817,
+"horario": "",
+"h24": false,
+"end": "",
 "tel": "",
 "site": "",
 "insta": "",
@@ -10550,6 +10466,20 @@
 "insta": ""
 },
 {
+"id": "f6160cf793f223520f0292184",
+"nome": "Takeshi Sushi House",
+"cat": "japoneses",
+"lat": -23.618113,
+"lon": -46.669989,
+"horario": "",
+"h24": false,
+"end": "Rua Conde de Porto Alegre, 1808",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b603de4f964a52086db29e3",
 "nome": "Tanaka Sushi",
 "cat": "japoneses",
@@ -10620,20 +10550,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f517c6be9e4b0a6c18a6f79f3",
-"nome": "Temaki SP",
-"cat": "japoneses",
-"lat": -23.60984,
-"lon": -46.663897,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Maracatins, 1144",
-"tel": "(11) 2387-1632",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f5a73666a2347245a2ea21a9e",
 "nome": "Tessen Lounge",
 "cat": "japoneses",
@@ -10662,6 +10578,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4c19a2526a21c9b620f5ca97",
+"nome": "Wassabi Noku - Sado Sushi",
+"cat": "japoneses",
+"lat": -23.593331,
+"lon": -46.672913,
+"horario": "",
+"h24": false,
+"end": "Av Sto. Amaro, 900",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w521400055",
 "nome": "Wok Sushi",
 "cat": "japoneses",
@@ -10673,20 +10603,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f62d216766669d14f32c89263",
-"nome": "Yukui",
-"cat": "japoneses",
-"lat": -23.61682,
-"lon": -46.672914,
-"horario": "",
-"h24": false,
-"end": "479 Rua Constantino de Sousa",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "w521402163",
@@ -10806,20 +10722,6 @@
 "insta": ""
 },
 {
-"id": "f5663104238fa76efb9d44b2e",
-"nome": "A Menor Loja Do Mundo",
-"cat": "lojas",
-"lat": -23.585203,
-"lon": -46.665958,
-"horario": "",
-"h24": false,
-"end": "Rua Peixoto Gomide",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f51ad3fe6498ecc26716644a8",
 "nome": "A Panela de Pano",
 "cat": "lojas",
@@ -10932,34 +10834,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f501013fee4b010e961afbefa",
-"nome": "Alexandre Won",
-"cat": "lojas",
-"lat": -23.607849,
-"lon": -46.670775,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4df3c88d88772e1f81552499",
-"nome": "Aline's Place (English Teacher)",
-"cat": "lojas",
-"lat": -23.611523,
-"lon": -46.677067,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4e9346aa6c25b073b802c21c",
 "nome": "All Flags",
 "cat": "lojas",
@@ -10997,20 +10871,6 @@
 "end": "Av. Ibirapuera, 2726",
 "tel": "(11) 5055-7525",
 "site": "https://www.alobebe.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f54b7ba65498e09f40e023af4",
-"nome": "AmbientaH - Mobiliário Sob Medida",
-"cat": "lojas",
-"lat": -23.598846,
-"lon": -46.67165,
-"horario": "",
-"h24": false,
-"end": "Rua Itaiópolis, 1C",
-"tel": "(11) 4327-8931",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -11057,20 +10917,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4dc97269d4c0abe9b6300f5c",
-"nome": "Andre Lima",
-"cat": "lojas",
-"lat": -23.601063,
-"lon": -46.678691,
-"horario": "",
-"h24": false,
-"end": "Rua Cardoso de Mello 474",
-"tel": "(11) 3849-1064",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4d9b33215e52224b85453de3",
 "nome": "Anglo Americana Imóveis",
 "cat": "lojas",
@@ -11084,6 +10930,20 @@
 "insta": "",
 "fonte": "fsq",
 "fonte_horario": "site"
+},
+{
+"id": "f57e1666b498e63392712d8f1",
+"nome": "Ao Rei do Armarinho",
+"cat": "lojas",
+"lat": -23.611511,
+"lon": -46.68205,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5044-1767",
+"site": "https://aoreidoarmarinho.com.br",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f6477a6fd105db47476a1b7e7",
@@ -11100,15 +10960,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4cea641af8653704ff6ebcc4",
-"nome": "Armazem dos Baloes",
+"id": "f4eec8d5e2c5bafa617ed734b",
+"nome": "Armada Yachs",
 "cat": "lojas",
-"lat": -23.611065,
-"lon": -46.659193,
+"lat": -23.617598,
+"lon": -46.660678,
 "horario": "",
 "h24": false,
-"end": "Avenida Jurucê, 841",
-"tel": "(11) 2109-4800",
+"end": "Av. Bandeirantes",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -11138,20 +10998,6 @@
 "end": "",
 "tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4ec95bc5be7ba4fc70ad2450",
-"nome": "Artex",
-"cat": "lojas",
-"lat": -23.610059,
-"lon": -46.667402,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5096-1282",
-"site": "https://www.artex.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -11227,34 +11073,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f58614a01b6e67d6edd6c7af6",
-"nome": "Baby Rooms",
-"cat": "lojas",
-"lat": -23.595726,
-"lon": -46.678116,
-"horario": "",
-"h24": false,
-"end": "Rua Santa Justina, n• 530 - Vila Olímpia",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e7e03d85c5c9ea144a1502d",
-"nome": "Ballet Do Centro",
-"cat": "lojas",
-"lat": -23.609536,
-"lon": -46.666236,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 5543-9550",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f562272a1498efb1e8f1f7f79",
 "nome": "Bamberg Express - Moema",
 "cat": "lojas",
@@ -11264,20 +11082,6 @@
 "h24": false,
 "end": "Av Dos Carinás 448",
 "tel": "(11) 2924-7572",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e886338f7904371c931e25b",
-"nome": "Banca De Jornal",
-"cat": "lojas",
-"lat": -23.614063,
-"lon": -46.661047,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -11307,20 +11111,6 @@
 "end": "Pracinha",
 "tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e242244b61cdcf1ecd8cd30",
-"nome": "Bandgesso Drywall",
-"cat": "lojas",
-"lat": -23.603056,
-"lon": -46.680982,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 5536-0033",
-"site": "https://www.bandgesso.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -11451,30 +11241,30 @@
 "fonte": "fsq"
 },
 {
-"id": "f4fd902396d86b50503198955",
-"nome": "Brechó Degriffée",
+"id": "f502ab2abe4b0b8241e39a1ec",
+"nome": "Boutique dos Enxovais",
 "cat": "lojas",
-"lat": -23.596318,
-"lon": -46.655588,
+"lat": -23.614202,
+"lon": -46.681393,
 "horario": "",
 "h24": false,
-"end": "Avenida Ibirapuera, 1110",
-"tel": "",
-"site": "",
+"end": "Avenida Padre Antonio José dos Santos, 228",
+"tel": "(11) 5096-1603",
+"site": "https://www.boutiquedosenxovais.com.br",
 "insta": "",
 "fonte": "fsq"
 },
 {
-"id": "f4c79b9473badb1f77c3c5054",
-"nome": "Brooksfield",
+"id": "f552459fb498e793e0b814e14",
+"nome": "Cafelaria da Villa",
 "cat": "lojas",
-"lat": -23.609983,
-"lon": -46.666574,
+"lat": -23.601423,
+"lon": -46.646117,
 "horario": "",
 "h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5543-6454",
-"site": "https://www.brooksfield.com.br",
+"end": "Avenida 11 de Junho, 954",
+"tel": "(11) 2640-9693",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -11508,20 +11298,6 @@
 "fonte_horario": "site"
 },
 {
-"id": "f4cbb557f0180721e62fd9e61",
-"nome": "Camicado",
-"cat": "lojas",
-"lat": -23.610553,
-"lon": -46.665844,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5561-9512",
-"site": "https://www.camicado.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f525d8a14498e7174e69bd02f",
 "nome": "Cantinho Da Mamae",
 "cat": "lojas",
@@ -11531,6 +11307,20 @@
 "h24": false,
 "end": "",
 "tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4c51c515250dd13a05f9c77d",
+"nome": "Capovilla Foto e Banner",
+"cat": "lojas",
+"lat": -23.598455,
+"lon": -46.672842,
+"horario": "",
+"h24": false,
+"end": "Av. Helio Pellegrino, 770",
+"tel": "(11) 3825-7099",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -11546,20 +11336,6 @@
 "end": "Av. Santo Amaro, 3575",
 "tel": "(11) 5531-9877",
 "site": "https://www.carpetao.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d44656414aa8cfa8b2c663d",
-"nome": "Casa Cenário",
-"cat": "lojas",
-"lat": -23.614671,
-"lon": -46.649988,
-"horario": "",
-"h24": false,
-"end": "Av. Indianópolis, 1860",
-"tel": "(11) 2768-5280",
-"site": "https://www.casacenario.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -11592,20 +11368,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f5f585853983d9a5f809926b6",
-"nome": "Casa Riachuelo",
-"cat": "lojas",
-"lat": -23.610514,
-"lon": -46.66636,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 94503-1565",
-"site": "https://www.riachuelo.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4c1b9986b306c9289a6b62b7",
 "nome": "Casa da Arte",
 "cat": "lojas",
@@ -11634,20 +11396,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e99cfaf4901d3b0b6abb563",
-"nome": "Casa dos Convites",
-"cat": "lojas",
-"lat": -23.608589,
-"lon": -46.66073,
-"horario": "",
-"h24": false,
-"end": "Al. dos Nhambiquaras, 842",
-"tel": "(11) 5093-5354",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4d13d379b15cb1f70b599b21",
 "nome": "Cavalera",
 "cat": "lojas",
@@ -11662,47 +11410,32 @@
 "fonte": "fsq"
 },
 {
-"id": "f54da509b498e83c99a1f4c64",
-"nome": "Chamié Gastronomia",
+"id": "f4e9895ec6da1ff6171d705a8",
+"nome": "Centro Oftalmológico Ibirapuera",
 "cat": "lojas",
-"lat": -23.601454,
-"lon": -46.679515,
+"lat": -23.597313,
+"lon": -46.656435,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "(11) 3841-9181",
+"end": "Av. Ibirapuera, 1314",
+"tel": "(11) 5084-3636",
 "site": "",
 "insta": "",
 "fonte": "fsq"
 },
 {
-"id": "f4daa2a5c5da3ba8a478530b8",
-"nome": "Cherriez",
+"id": "f51069846e4b0f2b964e8567d",
+"nome": "Chaveiro Souza",
 "cat": "lojas",
-"lat": -23.614393,
-"lon": -46.681005,
+"lat": -23.601622,
+"lon": -46.674167,
 "horario": "",
 "h24": false,
-"end": "Av. Portugal, 624 Brooklin",
-"tel": "",
+"end": "Av Santo Amaro, 1921",
+"tel": "(11) 5543-6094",
 "site": "",
 "insta": "",
 "fonte": "fsq"
-},
-{
-"id": "f4ef09ea30aaf9ae283591b6e",
-"nome": "Cia Do Pijama",
-"cat": "lojas",
-"lat": -23.591821,
-"lon": -46.677605,
-"horario": "Mo-Fr 09:00-17:00",
-"h24": false,
-"end": "R. Clodomiro Amazonas, 855 - Itaim Bibi, São Paulo, 04537-012",
-"tel": "(11) 3846-5848",
-"site": "https://www.ciadopijama.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
 },
 {
 "id": "f4d723ef34ab5224bddf8bb97",
@@ -11733,34 +11466,6 @@
 "insta": ""
 },
 {
-"id": "f4da9dd226a2303012effe87d",
-"nome": "Cinerama",
-"cat": "lojas",
-"lat": -23.608292,
-"lon": -46.667011,
-"horario": "",
-"h24": false,
-"end": "Av. Ibirapuera, 2920",
-"tel": "(11) 5092-2979",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e6f9818ae604d1b45b1b015",
-"nome": "Clamore",
-"cat": "lojas",
-"lat": -23.590135,
-"lon": -46.673835,
-"horario": "",
-"h24": false,
-"end": "Rua Dr Alceu De Campos Rodrigues",
-"tel": "(11) 3846-7521",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4e0f25dad4c0f6d6b400c145",
 "nome": "Clinica De Olhos Indianópolis",
 "cat": "lojas",
@@ -11770,6 +11475,34 @@
 "h24": false,
 "end": "Avenida Indianópolis, 584",
 "tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5cb125e361e53b002c3444c5",
+"nome": "Club du Boteco",
+"cat": "lojas",
+"lat": -23.617862,
+"lon": -46.669885,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 96068-4990",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f517dd73819a9d8c7961015dd",
+"nome": "Clube Melissa",
+"cat": "lojas",
+"lat": -23.607255,
+"lon": -46.671016,
+"horario": "",
+"h24": false,
+"end": "R. Gaivota, 1415",
+"tel": "(11) 5042-1193",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -11804,15 +11537,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e774199a809582dd6b934b6",
-"nome": "Collins",
+"id": "f4ebae16bcc21586855c6a207",
+"nome": "Costurarte - Oficina de Costura",
 "cat": "lojas",
-"lat": -23.613461,
-"lon": -46.682496,
+"lat": -23.611977,
+"lon": -46.68102,
 "horario": "",
 "h24": false,
-"end": "Rua Padre Antonio Jose dos Santos",
-"tel": "(11) 5532-0874",
+"end": "Avenida Vieira de Moraes, 99",
+"tel": "(11) 5543-5485",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -11856,6 +11589,34 @@
 "end": "",
 "tel": "",
 "site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f59319204da5e561057cfe1d2",
+"nome": "Cucina Della Pasta",
+"cat": "lojas",
+"lat": -23.60382,
+"lon": -46.649004,
+"horario": "",
+"h24": false,
+"end": "2176 Rua Luís Góis",
+"tel": "(11) 2578-0022",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f515edc91e4b009da76bb7718",
+"nome": "Cyber Sebo",
+"cat": "lojas",
+"lat": -23.600984,
+"lon": -46.674092,
+"horario": "",
+"h24": false,
+"end": "Av. Santo Amaro, 1966",
+"tel": "(11) 3845-2760",
+"site": "https://www.cybersebo.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -11958,16 +11719,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e46889f62845e1d3c923463",
-"nome": "Divino Espaço",
+"id": "f4e1302bf22713f7d7bde7f16",
+"nome": "Digital Graph",
 "cat": "lojas",
-"lat": -23.598751,
-"lon": -46.661511,
+"lat": -23.617209,
+"lon": -46.664555,
 "horario": "",
 "h24": false,
 "end": "",
 "tel": "",
-"site": "",
+"site": "https://www.digitalgraph.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -12014,20 +11775,6 @@
 "insta": "",
 "fonte": "fsq",
 "fonte_horario": "site"
-},
-{
-"id": "f4ec7a6f30e017e2f9a129558",
-"nome": "Doriartes Papelaria",
-"cat": "lojas",
-"lat": -23.619698,
-"lon": -46.650326,
-"horario": "",
-"h24": false,
-"end": "Av. Ceci, 1060 - Saúde, São Paulo, 04065-001",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "f570944dc498ee10e8118c5dc",
@@ -12105,13 +11852,14 @@
 "cat": "lojas",
 "lat": -23.610396,
 "lon": -46.66621,
-"horario": "",
+"horario": "Mo-Fr 09:00-17:00",
 "h24": false,
 "end": "Shopping Ibirapuera",
 "tel": "(11) 5041-6228",
 "site": "https://www.durvalcalcados.com.br",
 "insta": "",
-"fonte": "fsq"
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "n4876103210",
@@ -12163,6 +11911,20 @@
 "horario": "",
 "h24": false,
 "end": "Bienal",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4dd564ec18505a50d99a5258",
+"nome": "Elgin - Mobili & Design",
+"cat": "lojas",
+"lat": -23.597983,
+"lon": -46.661863,
+"horario": "",
+"h24": false,
+"end": "Avenida República do Líbano, 2070",
 "tel": "",
 "site": "",
 "insta": "",
@@ -12239,6 +12001,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f58a6697453f5bb4b6b4e4084",
+"nome": "Espaço Ztrends",
+"cat": "lojas",
+"lat": -23.600841,
+"lon": -46.67367,
+"horario": "",
+"h24": false,
+"end": "Avenida Rouxinol, 55",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f50819565e4b0607ce84184ff",
 "nome": "Estoque",
 "cat": "lojas",
@@ -12281,15 +12057,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f574648eacd1049f9fb571233",
-"nome": "Feira da Gestante, Bebê e Criança",
+"id": "f51a26499e4b016c444e11a0b",
+"nome": "Feira Do Circuito Das Malhas",
 "cat": "lojas",
-"lat": -23.588851,
-"lon": -46.654847,
+"lat": -23.588509,
+"lon": -46.655462,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "(11) 93145-5407",
+"end": "Bienal Ibirapuera",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -12337,6 +12113,34 @@
 "fonte": "fsq"
 },
 {
+"id": "f4e25934a14956d36077d9fd2",
+"nome": "Fixatudo Adesivos",
+"cat": "lojas",
+"lat": -23.608187,
+"lon": -46.677497,
+"horario": "",
+"h24": false,
+"end": "Rua Pensilvânia, 485",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4d56dc6d48ea6ea84202e6a3",
+"nome": "Florense",
+"cat": "lojas",
+"lat": -23.598514,
+"lon": -46.660955,
+"horario": "",
+"h24": false,
+"end": "Av. República do Líbano, 2153",
+"tel": "(11) 5053-3999",
+"site": "https://www.florense.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4eb40aa09adf1152730cd6b3",
 "nome": "Fralema Materiais para Construção",
 "cat": "lojas",
@@ -12351,6 +12155,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f5410bb38498ed72a19d4c51e",
+"nome": "Gabriella Vestidos",
+"cat": "lojas",
+"lat": -23.615826,
+"lon": -46.662681,
+"horario": "",
+"h24": false,
+"end": "Av Imarés 830",
+"tel": "(11) 5096-1863",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4cfa379bd7206ea84e8c3769",
 "nome": "Galeria Do Relogio Antigo",
 "cat": "lojas",
@@ -12360,34 +12178,6 @@
 "h24": false,
 "end": "Rua Afonso Bras, 619",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d77e5e83915721ed3830783",
-"nome": "General Bike",
-"cat": "lojas",
-"lat": -23.606491,
-"lon": -46.65537,
-"horario": "",
-"h24": false,
-"end": "Av. Moema 736",
-"tel": "(11) 5051-7397",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4c702522df6b8cfa0355b74d",
-"nome": "Gets Brinquedos",
-"cat": "lojas",
-"lat": -23.595423,
-"lon": -46.667943,
-"horario": "",
-"h24": false,
-"end": "Rua Afonso Bras 418",
-"tel": "(11) 3045-1560",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -12491,15 +12281,29 @@
 "fonte": "fsq"
 },
 {
-"id": "f4b998ae3f964a5202d8235e3",
-"nome": "Hering Store",
+"id": "f4e1c7ca9e4cdf4c87bddba4f",
+"nome": "Home & Cook Outlet",
 "cat": "lojas",
-"lat": -23.610715,
-"lon": -46.666755,
+"lat": -23.591281,
+"lon": -46.675474,
 "horario": "",
 "h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5041-9517",
+"end": "R. João Cachoeira, 1262",
+"tel": "(11) 3045-6594",
+"site": "https://homeandcook.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f9c1ee6e4b0a3d1dc155836",
+"nome": "Império do Banho",
+"cat": "lojas",
+"lat": -23.596254,
+"lon": -46.673531,
+"horario": "",
+"h24": false,
+"end": "R. Dr. Fadlo Haidar, 147 - Itaim Bibi, São Paulo, 04545-050",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -12548,6 +12352,21 @@
 "fonte": "fsq"
 },
 {
+"id": "f51d17705498e45e362b416d0",
+"nome": "Jetco Yamaha",
+"cat": "lojas",
+"lat": -23.616603,
+"lon": -46.663395,
+"horario": "Mo-Fr 09:00-18:00; Sa 09:00-13:00",
+"h24": false,
+"end": "Av. dos Bandeirantes, 3730",
+"tel": "(11) 5042-9977",
+"site": "https://www.jetcobrasil.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
+},
+{
 "id": "f507d8444e4b0fae525c75fb5",
 "nome": "John John",
 "cat": "lojas",
@@ -12562,16 +12381,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f60c5f7913008915c3af4f30d",
-"nome": "Johnnie Wash Bike Shop & Bar",
+"id": "f4c4c8ad4c668e21ee187aafb",
+"nome": "Jorge Alex",
 "cat": "lojas",
-"lat": -23.600625,
-"lon": -46.679853,
+"lat": -23.605358,
+"lon": -46.670924,
 "horario": "",
 "h24": false,
-"end": "Av. Dr. Cardoso de Melo, 586",
-"tel": "",
-"site": "",
+"end": "R. Canário, 1270",
+"tel": "(11) 2827-7000",
+"site": "https://www.jorgealex.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -12585,20 +12404,6 @@
 "h24": false,
 "end": "",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f53617713498e0c32d14eaecb",
-"nome": "Just Adjust",
-"cat": "lojas",
-"lat": -23.60007,
-"lon": -46.672852,
-"horario": "",
-"h24": false,
-"end": "Rua Graúna, 168",
-"tel": "(11) 5041-6450",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -12632,6 +12437,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4d2f61bd236aa14362d249eb",
+"nome": "KTM",
+"cat": "lojas",
+"lat": -23.610975,
+"lon": -46.674548,
+"horario": "",
+"h24": false,
+"end": "Av. Dos Bandeirantes, 2040",
+"tel": "(11) 5090-1700",
+"site": "https://www.ktm.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f529103f711d216c8e7bccce7",
 "nome": "KVRA Store",
 "cat": "lojas",
@@ -12656,48 +12475,6 @@
 "end": "Av. dos Imarés, 266",
 "tel": "(11) 3346-9966",
 "site": "https://www.kalunga.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4dca8f50e4cde9e42f88b0e6",
-"nome": "Kazuo Alta Costura",
-"cat": "lojas",
-"lat": -23.584511,
-"lon": -46.668773,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 3887-8865",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4cb8a7c023a4199c65eaec89",
-"nome": "Khelf",
-"cat": "lojas",
-"lat": -23.609947,
-"lon": -46.666615,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5561-9583",
-"site": "http://www.khelf.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4cb208ca75ebb60ce9d8d1ad",
-"nome": "King Star Colchões",
-"cat": "lojas",
-"lat": -23.610856,
-"lon": -46.669109,
-"horario": "",
-"h24": false,
-"end": "Av. Ibirapuera, 3292",
-"tel": "(11) 5093-1190",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -12735,14 +12512,13 @@
 "cat": "lojas",
 "lat": -23.607995,
 "lon": -46.66477,
-"horario": "Mo-Th 08:00-18:00; Fr 08:00-17:00",
+"horario": "",
 "h24": false,
 "end": "Av. Aratãs, 132",
 "tel": "(11) 3641-0259",
 "site": "https://www.koral.com.br",
 "insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
+"fonte": "fsq"
 },
 {
 "id": "f508f0ef816483687d3e284d5",
@@ -12759,15 +12535,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f5712b9d6498edfcdc25fecd5",
-"nome": "LYGIA & NANNY",
+"id": "f4c2e3705e307d13aab290fda",
+"nome": "La Bella Donna",
 "cat": "lojas",
-"lat": -23.603293,
-"lon": -46.679634,
+"lat": -23.609857,
+"lon": -46.661969,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "",
+"end": "Al. dos Nhambiquaras, 1315",
+"tel": "(11) 5532-0382",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -12815,6 +12591,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4cdd71b5a1bba35d7c5ba0e5",
+"nome": "Lenny Niemeyer",
+"cat": "lojas",
+"lat": -23.592615,
+"lon": -46.667066,
+"horario": "",
+"h24": false,
+"end": "R. Escobar Ortiz, 480",
+"tel": "(11) 3846-6594",
+"site": "https://lennyniemeyer.com/br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4bf2edd86991c9b6bdab29e9",
 "nome": "Lepok",
 "cat": "lojas",
@@ -12853,20 +12643,6 @@
 "end": "Av. Sto. Amaro, 387",
 "tel": "(11) 4020-5376",
 "site": "https://www.leroymerlin.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4fc7e993e4b0896b9f031341",
-"nome": "Light Center",
-"cat": "lojas",
-"lat": -23.592503,
-"lon": -46.679793,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(21) 2253-5052",
-"site": "https://www.celight.org.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -12995,16 +12771,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f4f5b6871e4b0090c097f03bb",
-"nome": "Los Ninos",
+"id": "f4ec1254b77c885a64f0438fa",
+"nome": "Lorsa Jeans",
 "cat": "lojas",
-"lat": -23.590817,
-"lon": -46.674518,
+"lat": -23.609413,
+"lon": -46.66312,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "",
-"site": "",
+"end": "Av. Aratãs, 344",
+"tel": "(11) 3262-4551",
+"site": "https://www.lorsa.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -13048,20 +12824,6 @@
 "end": "R. Dr. Sodré, 39",
 "tel": "(11) 3846-8782",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e03b8d562e1b12875a698e4",
-"nome": "M.Officer",
-"cat": "lojas",
-"lat": -23.610515,
-"lon": -46.665934,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 3587-9374",
-"site": "https://www.mofficer.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -13164,6 +12926,34 @@
 "fonte": "fsq"
 },
 {
+"id": "f4df3a63c6284fefe8fc3153b",
+"nome": "Meiamania",
+"cat": "lojas",
+"lat": -23.60096,
+"lon": -46.663464,
+"horario": "",
+"h24": false,
+"end": "R. Pavao, 480",
+"tel": "(11) 5535-4354",
+"site": "https://www.meiamania.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5cf28f793fcee8002ba32e36",
+"nome": "Mi Store",
+"cat": "lojas",
+"lat": -23.610731,
+"lon": -46.66636,
+"horario": "",
+"h24": false,
+"end": "Shopping Ibirapuera",
+"tel": "(11) 4440-1372",
+"site": "https://www.mi.com/br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4d41e8cdb0c35481dcb0daf1",
 "nome": "Millenium Livraria & Cafe",
 "cat": "lojas",
@@ -13187,49 +12977,6 @@
 "h24": false,
 "end": "Av. Rep. do Líbano, 1695",
 "tel": "(11) 2574-2644",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4c506bd71886c9b69a4bb228",
-"nome": "Mixed",
-"cat": "lojas",
-"lat": -23.593383,
-"lon": -46.667041,
-"horario": "Mo-Fr 10:00-20:00",
-"h24": false,
-"end": "R. Escobar Ortiz, 508",
-"tel": "(11) 3849-3189",
-"site": "https://www.mixed.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
-},
-{
-"id": "f4d0d3631f393224b07251bee",
-"nome": "Morana",
-"cat": "lojas",
-"lat": -23.610447,
-"lon": -46.666139,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5535-5343",
-"site": "https://www.morana.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f3faaa3e4b028ca59149247",
-"nome": "Multi Coisas",
-"cat": "lojas",
-"lat": -23.616854,
-"lon": -46.661421,
-"horario": "",
-"h24": false,
-"end": "Av. Moreira Guimarães",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -13337,6 +13084,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4df51ed388772e1f81597dfa",
+"nome": "Norah",
+"cat": "lojas",
+"lat": -23.604562,
+"lon": -46.672243,
+"horario": "",
+"h24": false,
+"end": "av. cotovia",
+"tel": "(11) 5071-4047",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4dade7b18154d1d4885ba4f8",
 "nome": "Nova Noiva",
 "cat": "lojas",
@@ -13390,6 +13151,20 @@
 "h24": false,
 "end": "Av Ibirapuera 2670",
 "tel": "(11) 5055-3898",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4cfbdeff20fe3704ef8956f8",
+"nome": "Palacio dos Enfeites",
+"cat": "lojas",
+"lat": -23.610619,
+"lon": -46.665721,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5095-7500",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -13492,6 +13267,20 @@
 "insta": ""
 },
 {
+"id": "f5070253ae4b0997e4bb14338",
+"nome": "Peça Única Mobília",
+"cat": "lojas",
+"lat": -23.598768,
+"lon": -46.670815,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5042-0020",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4f1d63784fc6083d3a6a9337",
 "nome": "Planet Girls",
 "cat": "lojas",
@@ -13506,15 +13295,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f52816e2711d2c7ff5f249623",
-"nome": "Plug'n'play Estudios",
+"id": "f4f952235e4b04d6ccce3efce",
+"nome": "Ponto Certo - Oficina De Costura",
 "cat": "lojas",
-"lat": -23.609838,
-"lon": -46.651476,
+"lat": -23.587343,
+"lon": -46.681511,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "",
+"end": "Av. Horácio Láfer, 225 - Itaim Bibi, São Paulo, 04538-080",
+"tel": "(11) 3071-2127",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -13646,16 +13435,58 @@
 "fonte": "fsq"
 },
 {
-"id": "f4ec16b238231b62f4313c4e1",
-"nome": "Recesa",
+"id": "f4deeb74681dcfb51be403ce2",
+"nome": "Reciclamundo Moema",
 "cat": "lojas",
-"lat": -23.598729,
-"lon": -46.66106,
+"lat": -23.605654,
+"lon": -46.670965,
 "horario": "",
 "h24": false,
-"end": "Av Republica Do Libano 2136",
+"end": "Rua Canário, 1.291",
+"tel": "(11) 5093-4326",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f4690c0e4b00ed04a7787a8",
+"nome": "Regatta tecidos",
+"cat": "lojas",
+"lat": -23.605894,
+"lon": -46.671529,
+"horario": "",
+"h24": false,
+"end": "Rua Canário, 1316, Moema",
 "tel": "",
 "site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f51efd978498ebbe35fa51eed",
+"nome": "Relojoeiro Jan Josef Drabek",
+"cat": "lojas",
+"lat": -23.600218,
+"lon": -46.673734,
+"horario": "",
+"h24": false,
+"end": "Av. Sto. Amaro, 1817 - Loja 16",
+"tel": "(11) 5542-7424",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4e2fff0d1838f1c552ca89a2",
+"nome": "Rental Festa (Estilo Em Locação)",
+"cat": "lojas",
+"lat": -23.602652,
+"lon": -46.672734,
+"horario": "",
+"h24": false,
+"end": "Av. Pavão, 204",
+"tel": "(11) 5094-3111",
+"site": "https://www.rentalfesta.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -13674,29 +13505,14 @@
 "fonte": "fsq"
 },
 {
-"id": "f4cc8afcc7151721e456f6237",
-"nome": "Richards",
+"id": "f67268f76273d0e2a2124b2eb",
+"nome": "Rota 99",
 "cat": "lojas",
-"lat": -23.609339,
-"lon": -46.667286,
-"horario": "Mo-Th 08:30-18:00; Fr 08:30-17:00; Sa 09:00-12:00",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5561-9771",
-"site": "https://www.richards.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
-},
-{
-"id": "f56e4434a498e5021b5ca568b",
-"nome": "Rubinella Outlet",
-"cat": "lojas",
-"lat": -23.613325,
-"lon": -46.682742,
+"lat": -23.611656,
+"lon": -46.673141,
 "horario": "",
 "h24": false,
-"end": "Avenida Padre Antônio José dos Santos, 379",
+"end": "Avenida dos Bandeirantes 2829",
 "tel": "",
 "site": "",
 "insta": "",
@@ -13817,19 +13633,18 @@
 "fonte_horario": "site"
 },
 {
-"id": "f4c15380da9c220a1e8cb589d",
-"nome": "Shopping de Móveis Moema",
+"id": "f4e0f5728d22d8582bdc8181f",
+"nome": "Shoptennis",
 "cat": "lojas",
-"lat": -23.611309,
-"lon": -46.669231,
-"horario": "Mo-Fr 10:00-21:00; Sa 10:00-20:00",
+"lat": -23.603774,
+"lon": -46.671527,
+"horario": "",
 "h24": false,
-"end": "Av. Ibirapuera 3303",
-"tel": "(11) 5041-7733",
-"site": "https://www.shoppingmoveismoema.com.br",
+"end": "",
+"tel": "(11) 5533-7826",
+"site": "",
 "insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
+"fonte": "fsq"
 },
 {
 "id": "f4f4fd9cb4fc6504b6ef1dfb1",
@@ -13841,7 +13656,7 @@
 "h24": false,
 "end": "Avenida Indianópolis, 888",
 "tel": "(11) 5051-1813",
-"site": "",
+"site": "https://www.sonhobianco.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -13860,6 +13675,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f514363e3e4b0309a62b971f9",
+"nome": "Sta. Victoria",
+"cat": "lojas",
+"lat": -23.60747,
+"lon": -46.671281,
+"horario": "",
+"h24": false,
+"end": "R. Gaivota, 1461",
+"tel": "(11) 4324-7219",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4bf1b0e93fa220a135981820",
 "nome": "Star Point",
 "cat": "lojas",
@@ -13870,20 +13699,6 @@
 "end": "Av. Iraí, 224",
 "tel": "(11) 5561-1504",
 "site": "https://www.starpointonline.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f52c7025b11d2d9e685e6e5d1",
-"nome": "Swarovski",
-"cat": "lojas",
-"lat": -23.610563,
-"lon": -46.666331,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5041-7495",
-"site": "https://www.swarovski.com",
 "insta": "",
 "fonte": "fsq"
 },
@@ -13925,20 +13740,6 @@
 "h24": false,
 "end": "Rua Escobar Ortiz, 687",
 "tel": "(11) 3044-1510",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f50aeab20e4b0211a312472d0",
-"nome": "Tess Concept",
-"cat": "lojas",
-"lat": -23.610991,
-"lon": -46.68072,
-"horario": "",
-"h24": false,
-"end": "R. Nova York, 930",
-"tel": "(11) 3539-6294",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -14001,16 +13802,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f5294baf411d2e189f6aa5f3e",
-"nome": "Totem Music",
+"id": "f5058791fe4b00293c3ff8512",
+"nome": "Trousseau",
 "cat": "lojas",
-"lat": -23.615096,
-"lon": -46.650063,
+"lat": -23.593265,
+"lon": -46.667047,
 "horario": "",
 "h24": false,
-"end": "Avenida Indianópolis, 1922",
-"tel": "",
-"site": "",
+"end": "R. Escobar Ortiz, 482",
+"tel": "(11) 3044-3582",
+"site": "https://www.trousseau.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -14029,6 +13830,21 @@
 "fonte": "fsq"
 },
 {
+"id": "f589dec020bc55b3d8276f6f7",
+"nome": "Twenty Four Seven",
+"cat": "lojas",
+"lat": -23.605998,
+"lon": -46.671459,
+"horario": "Mo-Fr 09:00-16:00; Sa 10:00-14:00",
+"h24": false,
+"end": "R. Canário, 1354",
+"tel": "(11) 5049-1554",
+"site": "https://www.tfseven.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
+},
+{
 "id": "f4ea6a3fc823194acfbc56616",
 "nome": "U.S. Army",
 "cat": "lojas",
@@ -14039,20 +13855,6 @@
 "end": "Av. dos Imarés, 487",
 "tel": "(11) 5533-5019",
 "site": "https://www.usarmy.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5be76df7340a58002cab8431",
-"nome": "Uniso",
-"cat": "lojas",
-"lat": -23.609787,
-"lon": -46.666381,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5049-0255",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -14157,20 +13959,6 @@
 "fonte_horario": "site"
 },
 {
-"id": "f516de538e4b067d57656102c",
-"nome": "Vintage World",
-"cat": "lojas",
-"lat": -23.608338,
-"lon": -46.668449,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Arapanes 1325",
-"tel": "(11) 5051-1950",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4b808675f964a520fb7930e3",
 "nome": "Vintage World - Loja Matriz",
 "cat": "lojas",
@@ -14179,6 +13967,20 @@
 "horario": "",
 "h24": false,
 "end": "Al. Jauaperi, 196",
+"tel": "(11) 5051-1950",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f516de538e4b067d57656102c",
+"nome": "Vintage World - Moema",
+"cat": "lojas",
+"lat": -23.608338,
+"lon": -46.668449,
+"horario": "",
+"h24": false,
+"end": "Alameda dos Arapanes 1325",
 "tel": "(11) 5051-1950",
 "site": "",
 "insta": "",
@@ -14199,6 +14001,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f559179bf498e7fe2f763a5df",
+"nome": "Você Chef",
+"cat": "lojas",
+"lat": -23.611627,
+"lon": -46.663591,
+"horario": "",
+"h24": false,
+"end": "Alameda dos Nhambiquaras, 1539 - Moema",
+"tel": "(11) 4305-5556",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4e330c6a1838df3b5f697e11",
 "nome": "Voltage Modas",
 "cat": "lojas",
@@ -14208,9 +14024,24 @@
 "h24": false,
 "end": "Av. Rouxinol, 681",
 "tel": "(11) 5051-4009",
-"site": "http://www.voltagemodafeminina.com.br",
+"site": "",
 "insta": "",
 "fonte": "fsq"
+},
+{
+"id": "f4c1177b417002d7fb84ae609",
+"nome": "Wanny Optical Sunglasses",
+"cat": "lojas",
+"lat": -23.610602,
+"lon": -46.666045,
+"horario": "Mo-Fr 09:00-18:00",
+"h24": false,
+"end": "Shopping Ibirapuera",
+"tel": "(11) 5093-5116",
+"site": "https://www.wannyoptical.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "f588e2a0fcf4451586154c381",
@@ -14223,6 +14054,20 @@
 "end": "R. Jacques Félix, 626",
 "tel": "(11) 3791-9025",
 "site": "https://www.worldwine.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f043c8c823162ada67a3da0",
+"nome": "X Bom Doceria",
+"cat": "lojas",
+"lat": -23.595036,
+"lon": -46.67309,
+"horario": "",
+"h24": false,
+"end": "Av. Santo Amaro 1240",
+"tel": "(11) 3045-1071",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -14265,20 +14110,6 @@
 "end": "Av. Juriti, 433",
 "tel": "(11) 3846-6511",
 "site": "https://www.zazou.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4ecfcae7490168f8cf0f356f",
-"nome": "iroiro Doces",
-"cat": "lojas",
-"lat": -23.610308,
-"lon": -46.664164,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Maracatins",
-"tel": "",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -14361,7 +14192,7 @@
 "h24": false,
 "end": "Av. dos Bandeirantes, 3600",
 "tel": "",
-"site": "https://ampm.com.br",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -14414,10 +14245,24 @@
 "lon": -46.650709,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "",
-"site": "",
+"end": "R. João de Castilho, 54",
+"tel": "(11) 5549-5588",
+"site": "https://www.br.com.br/momentobrmania",
 "insta": ""
+},
+{
+"id": "f4d8949f9401a224b1e2f8a18",
+"nome": "BR Mania",
+"cat": "mercados",
+"lat": -23.598734,
+"lon": -46.66089,
+"horario": "",
+"h24": false,
+"end": "Av. Indianooilis",
+"tel": "(11) 5571-6643",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4d0e0f9ebe6d6ea8146408b5",
@@ -14613,16 +14458,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f572cee66498eb9a06683360b",
+"id": "f61bf54d3a56f0554f1ddca05",
 "nome": "DIA Supermercado",
 "cat": "mercados",
-"lat": -23.610428,
-"lon": -46.664145,
+"lat": -23.605167,
+"lon": -46.663321,
 "horario": "",
 "h24": false,
-"end": "Al. dos Maracatins, 1232",
+"end": "Av. Ibirapuera, 2407",
 "tel": "",
-"site": "https://www.dia.com.br",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -14852,20 +14697,6 @@
 "horario": "",
 "h24": false,
 "end": "Av. Aratãs",
-"tel": "(11) 3313-3365",
-"site": "https://www.prefeitura.sp.gov.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4dc2c8ddd22dd7df9ab0c3c5",
-"nome": "Feira Livre",
-"cat": "mercados",
-"lat": -23.610777,
-"lon": -46.654058,
-"horario": "",
-"h24": false,
-"end": "Av. Ceci",
 "tel": "(11) 3313-3365",
 "site": "https://www.prefeitura.sp.gov.br",
 "insta": "",
@@ -15148,6 +14979,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f62bf3de04cba5d51f99941ae",
+"nome": "Mercado OXXO",
+"cat": "mercados",
+"lat": -23.591053,
+"lon": -46.675328,
+"horario": "",
+"h24": false,
+"end": "R. Dr. Alceu de Campos Rodrigues, 329",
+"tel": "0800 747 6996",
+"site": "https://www.oxxo.com.br",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f5c1b91afc876c8002cd1de34",
@@ -15592,20 +15437,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e0a6cacfa7650d668b48ef1",
-"nome": "Select  Rubem Berta",
-"cat": "mercados",
-"lat": -23.602461,
-"lon": -46.651751,
-"horario": "",
-"h24": false,
-"end": "Av Rubem Berta",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n14443152116",
 "nome": "Shell Select",
 "cat": "mercados",
@@ -15714,6 +15545,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f61e2d28c8009267bf343ad59",
+"nome": "Swift",
+"cat": "mercados",
+"lat": -23.594878,
+"lon": -46.676624,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "r17551477",
 "nome": "Viva Empório",
 "cat": "mercados",
@@ -15806,6 +15651,20 @@
 "insta": ""
 },
 {
+"id": "f4eed061c5c5c794ad1acbdcb",
+"nome": "Balada Do Cassio",
+"cat": "noite",
+"lat": -23.611244,
+"lon": -46.655629,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4f490a55e4b0e7e90f49f5d5",
 "nome": "Balada Eden",
 "cat": "noite",
@@ -15829,6 +15688,20 @@
 "h24": false,
 "end": "",
 "tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f517352d6e4b04fc8bd198e57",
+"nome": "Beale Street Memphis",
+"cat": "noite",
+"lat": -23.586191,
+"lon": -46.672446,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 3045-2451",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -15885,6 +15758,20 @@
 "end": "R. Tuim, 1041",
 "tel": "(11) 5042-0200",
 "site": "http://www.buffetdellorso.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4d863e9be83fa143a2c18ba1",
+"nome": "Buffet Wood",
+"cat": "noite",
+"lat": -23.605537,
+"lon": -46.670535,
+"horario": "",
+"h24": false,
+"end": "R. Canário, 1227",
+"tel": "(11) 2387-8925",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -16014,25 +15901,11 @@
 "fonte": "fsq"
 },
 {
-"id": "f50ec9c7839501f28c626e76c",
-"nome": "Libertá Club",
+"id": "f514d221be4b031491072ffaa",
+"nome": "Lions",
 "cat": "noite",
-"lat": -23.60147,
-"lon": -46.659987,
-"horario": "",
-"h24": false,
-"end": "Av. Ibirapuera, 1891",
-"tel": "(11) 2366-0940",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5125303de4b0d33c41fd082e",
-"nome": "Loducci",
-"cat": "noite",
-"lat": -23.59942,
-"lon": -46.680199,
+"lat": -23.619053,
+"lon": -46.649118,
 "horario": "",
 "h24": false,
 "end": "",
@@ -16070,6 +15943,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4ce884a4678aa093a448e9ea",
+"nome": "Lounge Malandrino",
+"cat": "noite",
+"lat": -23.602422,
+"lon": -46.662846,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b0588c7f964a520c0d922e3",
 "nome": "Manifesto Bar",
 "cat": "noite",
@@ -16080,20 +15967,6 @@
 "end": "R. Iguatemi, 36C",
 "tel": "(11) 3168-9595",
 "site": "https://www.manifestobar.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d62e61c2d15236aed48b389",
-"nome": "No Escuro",
-"cat": "noite",
-"lat": -23.595858,
-"lon": -46.659357,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -16117,6 +15990,20 @@
 "cat": "noite",
 "lat": -23.586079,
 "lon": -46.664278,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4fca8475e4b044ecbfca01f7",
+"nome": "Picnic Lounge",
+"cat": "noite",
+"lat": -23.584669,
+"lon": -46.657222,
 "horario": "",
 "h24": false,
 "end": "",
@@ -16165,6 +16052,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4ffda279e4b05e80cc079e6f",
+"nome": "Sunset Lounge!",
+"cat": "noite",
+"lat": -23.604855,
+"lon": -46.681993,
+"horario": "",
+"h24": false,
+"end": "Rua Texas, 676",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f5008b4a5e4b06f74a8d6d97e",
@@ -16232,20 +16133,6 @@
 "end": "Rua Professor Atílio Innocenti, 43 - Vila Nova Conceição",
 "tel": "(11) 3168-1565",
 "site": "https://yellowk.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f50ca4ec6e4b0ed4354639667",
-"nome": "african house",
-"cat": "noite",
-"lat": -23.588041,
-"lon": -46.65248,
-"horario": "",
-"h24": false,
-"end": "Rua Dr Rubens Gomes Bueno, 577",
-"tel": "",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -16528,6 +16415,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f68a3b08e0effa15aec8bae2a",
+"nome": "Bread King",
+"cat": "padarias",
+"lat": -23.603897,
+"lon": -46.671181,
+"horario": "",
+"h24": false,
+"end": "Rua Inhambu, 1120",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b752cb5f964a52024002ee3",
 "nome": "Ceci Panificadora",
 "cat": "padarias",
@@ -16736,20 +16637,6 @@
 "fonte_horario": "site"
 },
 {
-"id": "f4e31364ab61c03a1e7d995f8",
-"nome": "La Rochelle Pães e Doces",
-"cat": "padarias",
-"lat": -23.602399,
-"lon": -46.673352,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w521400269",
 "nome": "Maria Philó",
 "cat": "padarias",
@@ -16758,7 +16645,7 @@
 "horario": "",
 "h24": false,
 "end": "Avenida dos Eucaliptos 683",
-"tel": "(11) 5535-1200",
+"tel": "",
 "site": "",
 "insta": ""
 },
@@ -16873,6 +16760,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4c7bdd2a97028cfa2c1ae2fe",
+"nome": "Padaria Fiorina",
+"cat": "padarias",
+"lat": -23.607071,
+"lon": -46.670815,
+"horario": "",
+"h24": false,
+"end": "R Gaivota",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b73f54ef964a52099c12de3",
 "nome": "Padaria Jesbell",
 "cat": "padarias",
@@ -16914,6 +16815,20 @@
 "insta": ""
 },
 {
+"id": "f4de66855ae607cf3447445b2",
+"nome": "Padaria Mirella",
+"cat": "padarias",
+"lat": -23.615509,
+"lon": -46.676509,
+"horario": "",
+"h24": false,
+"end": "R. Prca. Izabel, 1336",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f53121953498edb7e1031799b",
 "nome": "Padaria Nova Colonial",
 "cat": "padarias",
@@ -16924,6 +16839,20 @@
 "end": "",
 "tel": "(11) 5072-9762",
 "site": "https://www.padarianovacolonial.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f099aefe4b09d21f7bd813d",
+"nome": "Padaria Rainha da Industrial",
+"cat": "padarias",
+"lat": -23.599336,
+"lon": -46.644279,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(98) 3381-4114",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -16997,6 +16926,34 @@
 "fonte": "fsq"
 },
 {
+"id": "f5e6bf0ad44ee2d000701285b",
+"nome": "Petit Blés D'or",
+"cat": "padarias",
+"lat": -23.601131,
+"lon": -46.681584,
+"horario": "",
+"h24": false,
+"end": "R. Prof. Vahia de Abreu, 741",
+"tel": "(11) 5093-6401",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4bd4c0725631c9b6b112a330",
+"nome": "Pingo Doce - Pães e Doces",
+"cat": "padarias",
+"lat": -23.604408,
+"lon": -46.670719,
+"horario": "",
+"h24": false,
+"end": "Av. Pavão, 465",
+"tel": "(11) 5533-7574",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4bb7b2201261d13a1db9e798",
 "nome": "Pães e Doces Sol",
 "cat": "padarias",
@@ -17007,6 +16964,20 @@
 "end": "Al. Guainumbis, 50",
 "tel": "(11) 2577-7130",
 "site": "https://www.paesedocessol.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5b50eca1b5cb76003a06cf4e",
+"nome": "Pão To Go",
+"cat": "padarias",
+"lat": -23.61831,
+"lon": -46.6685,
+"horario": "",
+"h24": false,
+"end": "Rua Otávio Tarquino",
+"tel": "(11) 94596-6413",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -17120,47 +17091,6 @@
 "insta": ""
 },
 {
-"id": "w27030314",
-"nome": "Bienal - São Paulo",
-"cat": "parques",
-"lat": -23.588464,
-"lon": -46.654591,
-"horario": "Tu-Su 10:00-21:00",
-"h24": false,
-"end": "",
-"tel": "+55 11 5573 9932",
-"site": "",
-"insta": ""
-},
-{
-"id": "f4dcf43adfa7664b7c6be3776",
-"nome": "Bonus Place",
-"cat": "parques",
-"lat": -23.594173,
-"lon": -46.656728,
-"horario": "",
-"h24": false,
-"end": "R. D. Henrique",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5308e032498ee197225759a6",
-"nome": "Bosque Ibirapuera",
-"cat": "parques",
-"lat": -23.586707,
-"lon": -46.656473,
-"horario": "",
-"h24": false,
-"end": "Pq. Ibirapuera",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w681465396",
 "nome": "Bosque Paulistânia",
 "cat": "parques",
@@ -17202,20 +17132,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f52ed6460498ead6b65c8005c",
-"nome": "Bosque dos Cachorros - PBR",
-"cat": "parques",
-"lat": -23.615989,
-"lon": -46.681151,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4f0a1233e4b0ca3a5df3b1ad",
 "nome": "Bowlhouse",
 "cat": "parques",
@@ -17226,20 +17142,6 @@
 "end": "R. Morgado de Mateus, 652",
 "tel": "(11) 2096-7404",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5c1e5384f193c0002c67df67",
-"nome": "Buffet Engenho Moema",
-"cat": "parques",
-"lat": -23.606873,
-"lon": -46.671401,
-"horario": "",
-"h24": false,
-"end": "Av. Cotovia 474",
-"tel": "",
-"site": "https://buffetengenho.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -17272,28 +17174,27 @@
 "fonte": "fsq"
 },
 {
-"id": "f4fb95634e4b0f73e4478150d",
-"nome": "Carrefor",
+"id": "w439430913",
+"nome": "Café Indianopolis",
 "cat": "parques",
-"lat": -23.617716,
-"lon": -46.666323,
+"lat": -23.607751,
+"lon": -46.652521,
 "horario": "",
 "h24": false,
 "end": "",
 "tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
+"insta": ""
 },
 {
-"id": "f57e7e198498efe862e548d03",
-"nome": "Cercado dos Cachorros",
+"id": "f4d692024b8d5cbff3b5488a2",
+"nome": "Dogcaffé - Eventos",
 "cat": "parques",
-"lat": -23.59341,
-"lon": -46.669286,
+"lat": -23.605356,
+"lon": -46.681558,
 "horario": "",
 "h24": false,
-"end": "Praça Pereira Coutinho s/n",
+"end": "R. Texas, 605 - Brooklin",
 "tel": "",
 "site": "",
 "insta": "",
@@ -17337,7 +17238,7 @@
 "h24": false,
 "end": "Av. Pedro Álvares Cabral, s/n",
 "tel": "(11) 5574-5045",
-"site": "",
+"site": "https://www.parqueibirapuera.org",
 "insta": "",
 "fonte": "fsq"
 },
@@ -17506,6 +17407,19 @@
 "fonte": "fsq"
 },
 {
+"id": "w126052338",
+"nome": "Moreira Cabral",
+"cat": "parques",
+"lat": -23.587321,
+"lon": -46.667132,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": ""
+},
+{
 "id": "f4c3d06b87d002d7f3b4daf18",
 "nome": "No País Das Maravilhas",
 "cat": "parques",
@@ -17588,6 +17502,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4ffa42eae4b0cc077f4c33f3",
+"nome": "Passeio do Gordo",
+"cat": "parques",
+"lat": -23.5944,
+"lon": -46.673932,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4ed10f04b8f7971d6b6075cc",
 "nome": "PiiP",
 "cat": "parques",
@@ -17610,20 +17538,6 @@
 "horario": "",
 "h24": false,
 "end": "Avenida Republica Do Libano",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d61db4929105941848f0447",
-"nome": "Playground",
-"cat": "parques",
-"lat": -23.594001,
-"lon": -46.669366,
-"horario": "",
-"h24": false,
-"end": "Praça Pereira Coutinho",
 "tel": "",
 "site": "",
 "insta": "",
@@ -17913,20 +17827,6 @@
 "insta": ""
 },
 {
-"id": "f54b5b683498ef4363f135de7",
-"nome": "Praça Dr.  Roger Patti",
-"cat": "parques",
-"lat": -23.602097,
-"lon": -46.679892,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4f6a5515e4b0a4e00df8229d",
 "nome": "Praça Edgar Hermelino Leite",
 "cat": "parques",
@@ -17985,19 +17885,6 @@
 "cat": "parques",
 "lat": -23.618251,
 "lon": -46.661314,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": ""
-},
-{
-"id": "w126052338",
-"nome": "Praça Jacintho Moreira Cabral",
-"cat": "parques",
-"lat": -23.587321,
-"lon": -46.667132,
 "horario": "",
 "h24": false,
 "end": "",
@@ -18080,7 +17967,7 @@
 "lon": -46.665092,
 "horario": "",
 "h24": false,
-"end": "",
+"end": "Av. Inhambu X Hélio Pelegrino",
 "tel": "",
 "site": "",
 "insta": ""
@@ -18126,17 +18013,18 @@
 "insta": ""
 },
 {
-"id": "w439430913",
+"id": "f4f8eb211e4b082e6d4107230",
 "nome": "Praça Lions Clube",
 "cat": "parques",
-"lat": -23.607751,
-"lon": -46.652521,
+"lat": -23.609004,
+"lon": -46.653776,
 "horario": "",
 "h24": false,
 "end": "",
 "tel": "",
 "site": "",
-"insta": ""
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "w125451030",
@@ -18241,6 +18129,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4c4b2135c668e21ea1f0a5f9",
+"nome": "Praça Mokiti Okada",
+"cat": "parques",
+"lat": -23.593526,
+"lon": -46.647577,
+"horario": "",
+"h24": false,
+"end": "Praça Mokiti Okada",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "w518613981",
@@ -18477,20 +18379,6 @@
 "insta": ""
 },
 {
-"id": "f50f96818e4b0c24385670cef",
-"nome": "Praça da Alegria",
-"cat": "parques",
-"lat": -23.591864,
-"lon": -46.681893,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(33) 99912-1193",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w126139359",
 "nome": "Praça do Pombo",
 "cat": "parques",
@@ -18559,20 +18447,6 @@
 "insta": ""
 },
 {
-"id": "f4f0f72fde4b073e2246e9778",
-"nome": "Pátio dos Cachorros no Prédio - Urbano Duplex",
-"cat": "parques",
-"lat": -23.589145,
-"lon": -46.672519,
-"horario": "",
-"h24": false,
-"end": "Rua Dr. Eduardo De Souza Aranha 67",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f54e8db42498e871837fe8598",
 "nome": "Shopping Garden",
 "cat": "parques",
@@ -18607,14 +18481,13 @@
 "cat": "parques",
 "lat": -23.59198,
 "lon": -46.663054,
-"horario": "Fr 07:00-17:00",
+"horario": "",
 "h24": false,
 "end": "Parque Ibirapuera",
 "tel": "(11) 5574-5045",
 "site": "https://parqueibirapuera.org/equipamentos-parque-ibirapuera/viveiro-manequinho-lopes",
 "insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
+"fonte": "fsq"
 },
 {
 "id": "f5015c146e4b034c3e0cae15d",
@@ -18670,6 +18543,20 @@
 "tel": "(11) 5055-9111",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4e49149f1f6e29f10dc772ef",
+"nome": "Clínica Veterinária Indiánopolis",
+"cat": "pet",
+"lat": -23.613426,
+"lon": -46.65026,
+"horario": "",
+"h24": false,
+"end": "Av. Indianópolis, 1735",
+"tel": "(11) 2577-0593",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4e0ca4e0ae60909ff14c7684",
@@ -18728,6 +18615,20 @@
 "fonte_horario": "site"
 },
 {
+"id": "f4da656ad43a1a8b3179a702d",
+"nome": "DentistaVet - Odontologia Veterinaria",
+"cat": "pet",
+"lat": -23.595053,
+"lon": -46.650005,
+"horario": "",
+"h24": false,
+"end": "Rua Diogo de Faria 1368",
+"tel": "(11) 2894-2472",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4fb22853e4b0216f689f6c5c",
 "nome": "Depave-3 Fauna Silvestre",
 "cat": "pet",
@@ -18783,6 +18684,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f574976a3498e3974b4b6a729",
+"nome": "FisioCare Pet",
+"cat": "pet",
+"lat": -23.618693,
+"lon": -46.658587,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w1279485033",
 "nome": "Foxvet",
 "cat": "pet",
@@ -18805,6 +18720,20 @@
 "h24": false,
 "end": "",
 "tel": "(11) 5533-3642",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f52ff6f8a11d2f6ae010a65f4",
+"nome": "Golden Horse",
+"cat": "pet",
+"lat": -23.587863,
+"lon": -46.672058,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -18847,8 +18776,36 @@
 "h24": false,
 "end": "Alameda dos Nhambiquaras 1077",
 "tel": "(11) 5055-8294",
-"site": "",
+"site": "http://www.ibirapueradogs.com.br",
 "insta": ""
+},
+{
+"id": "f4cf2a068c9af6dcba64ea17f",
+"nome": "Joy Pet Spa",
+"cat": "pet",
+"lat": -23.617446,
+"lon": -46.672493,
+"horario": "",
+"h24": false,
+"end": "R. Demóstenes 761",
+"tel": "(11) 5531-0356",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4c702b8db5a5236a456e4f52",
+"nome": "Kaomilao",
+"cat": "pet",
+"lat": -23.600871,
+"lon": -46.681845,
+"horario": "",
+"h24": false,
+"end": "Rua Nova cidade, 574",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4c123a0d7f7f2d7f94dadc68",
@@ -18860,20 +18817,6 @@
 "h24": false,
 "end": "",
 "tel": "(11) 5071-1792",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5b53137fde3bbf002cdcd7a6",
-"nome": "Live Diagnóstico Veterinário",
-"cat": "pet",
-"lat": -23.612027,
-"lon": -46.650727,
-"horario": "",
-"h24": false,
-"end": "Av. Indianópolis, 1571",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -18902,6 +18845,20 @@
 "end": "Av Helio Pellegrino, 770",
 "tel": "(11) 3842-4258",
 "site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f516ef032e4b092569a609f23",
+"nome": "Onco Cane Veterinária",
+"cat": "pet",
+"lat": -23.61438,
+"lon": -46.661617,
+"horario": "",
+"h24": false,
+"end": "Av. Miruna 591",
+"tel": "",
+"site": "https://www.oncocane.com",
 "insta": "",
 "fonte": "fsq"
 },
@@ -19155,6 +19112,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4dac4b6e43a1128197228962",
+"nome": "Toca da Matilha",
+"cat": "pet",
+"lat": -23.599926,
+"lon": -46.681346,
+"horario": "",
+"h24": false,
+"end": "Rua Dr. Cardoso de Melo, 768",
+"tel": "(11) 3849-3855",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4f149971e4b0725feedc18fd",
 "nome": "VetSP",
 "cat": "pet",
@@ -19164,34 +19135,6 @@
 "h24": false,
 "end": "Av. José Maria Whitaker, 821",
 "tel": "(11) 2389-3031",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f0c3a9ce4b0dec024e158ef",
-"nome": "VetUnity Especialidades Veterinárias",
-"cat": "pet",
-"lat": -23.618357,
-"lon": -46.670148,
-"horario": "",
-"h24": false,
-"end": "Rua Conde de Porto Alegre, 1761",
-"tel": "(11) 5093-6456",
-"site": "https://www.nayaespecialidades.com",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d8df746fa9437049dc2f5c5",
-"nome": "Veterinaria Planalto Paulista",
-"cat": "pet",
-"lat": -23.611953,
-"lon": -46.656362,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 5054-3620",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -19235,6 +19178,20 @@
 "tel": "",
 "site": "https://www.zampe.com.br",
 "insta": ""
+},
+{
+"id": "f562b66b4498ec03dad990cef",
+"nome": "alvorada pet shop",
+"cat": "pet",
+"lat": -23.609168,
+"lon": -46.654314,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5056-1227",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "w1106918129",
@@ -19428,6 +19385,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4be60f75cf200f47702c143c",
+"nome": "Forno Bella",
+"cat": "pizzarias",
+"lat": -23.611507,
+"lon": -46.661875,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 95093-0302",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4c4b21f446240f476745e9f2",
 "nome": "Forno da Vila Pizzaria",
 "cat": "pizzarias",
@@ -19453,34 +19424,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f513fc01ee4b0acc1eeddcfbb",
-"nome": "Gran amore pizzaria",
-"cat": "pizzarias",
-"lat": -23.610283,
-"lon": -46.657972,
-"horario": "",
-"h24": false,
-"end": "Av. Jandira 793",
-"tel": "(11) 5054-3940",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f68cde02024b4427db0adc699",
-"nome": "La Braciera Pizzaria",
-"cat": "pizzarias",
-"lat": -23.606761,
-"lon": -46.655951,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "f4b92f88bf964a5206d2b34e3",
@@ -19864,6 +19807,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f50c27ba9e4b0fac7b135f6d0",
+"nome": "Sabor Tropical Pizzaria",
+"cat": "pizzarias",
+"lat": -23.615381,
+"lon": -46.660376,
+"horario": "",
+"h24": false,
+"end": "R. Miruna, 570",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b8b0973f964a520878f32e3",
 "nome": "Sabor e Cor Disk Pizza",
 "cat": "pizzarias",
@@ -19874,20 +19831,6 @@
 "end": "Rua João Cachoeira",
 "tel": "(11) 3045-5045",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4cdc8f4b99026dcb49241481",
-"nome": "Sala Vip Moema",
-"cat": "pizzarias",
-"lat": -23.609763,
-"lon": -46.657027,
-"horario": "",
-"h24": false,
-"end": "Av. Jurema, 601",
-"tel": "(11) 5055-9911",
-"site": "https://salavippizzaria.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -20123,12 +20066,13 @@
 "cat": "restaurantes",
 "lat": -23.60605,
 "lon": -46.672123,
-"horario": "",
+"horario": "Mo-Sa 11:00-23:00; Mo-Sa 11:00-22:00",
 "h24": false,
 "end": "Avenida Cotovia 345",
 "tel": "(11) 5542-4529",
 "site": "https://agaleteriaassados.com.br",
-"insta": ""
+"insta": "",
+"fonte_horario": "site"
 },
 {
 "id": "n13073077760",
@@ -20167,6 +20111,20 @@
 "end": "Otávio Tarquinio De Sousa 544",
 "tel": "(11) 97967-1131",
 "site": "https://www.afeijoada.com",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4b5c89e7f964a5203f3529e3",
+"nome": "Abruzzo Trattoria",
+"cat": "restaurantes",
+"lat": -23.602296,
+"lon": -46.666486,
+"horario": "",
+"h24": false,
+"end": "R. Gaivota, 678",
+"tel": "(11) 5051-7195",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -20419,20 +20377,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4c423bb73735be9a29ba19a4",
-"nome": "Bac's",
-"cat": "restaurantes",
-"lat": -23.610155,
-"lon": -46.667433,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5561-2875",
-"site": "http://www.bacs.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n5283668423",
 "nome": "Badejo",
 "cat": "restaurantes",
@@ -20587,20 +20531,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4dcaad54e4cde9e42f8bbb03",
-"nome": "Barraca do Hiro (Pastel)",
-"cat": "restaurantes",
-"lat": -23.600251,
-"lon": -46.647074,
-"horario": "",
-"h24": false,
-"end": "R. Agostinho Rodrigues Filho",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n11425954072",
 "nome": "Beiju",
 "cat": "restaurantes",
@@ -20642,18 +20572,33 @@
 "fonte": "fsq"
 },
 {
+"id": "f55f21ab5498e5286119f5a1f",
+"nome": "Bigorna Food Truck - Moema",
+"cat": "restaurantes",
+"lat": -23.611066,
+"lon": -46.662,
+"horario": "",
+"h24": false,
+"end": "Alameda dos Anapurus",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4b71f9bff964a520ce672de3",
 "nome": "Bistro Faria Lima",
 "cat": "restaurantes",
 "lat": -23.592479,
 "lon": -46.681023,
-"horario": "",
+"horario": "Sa 11:30-23:30",
 "h24": false,
 "end": "Av. Brg. Faria Lima, 4150",
 "tel": "(11) 3045-4040",
 "site": "https://www.bistrofarialima.com.br",
 "insta": "",
-"fonte": "fsq"
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "f5450f5a6498e1940a5f5387f",
@@ -20670,15 +20615,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f54f0e685498e47d67362c2b3",
-"nome": "Bistrô Express",
+"id": "f562c0a84498e54d25772bb4d",
+"nome": "Bistrô Utopia",
 "cat": "restaurantes",
-"lat": -23.602832,
-"lon": -46.650513,
+"lat": -23.607056,
+"lon": -46.671096,
 "horario": "",
 "h24": false,
-"end": "Rua Santa Generosa, 80",
-"tel": "(11) 94776-4148",
+"end": "Av Cotovia, 514",
+"tel": "(11) 4564-9100",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -20711,20 +20656,6 @@
 "insta": ""
 },
 {
-"id": "f5a95d2bb829b0c6343cd8de6",
-"nome": "Boali",
-"cat": "restaurantes",
-"lat": -23.61078,
-"lon": -46.666824,
-"horario": "",
-"h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 5533-5205",
-"site": "https://www.boali.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n4719397438",
 "nome": "Bocas Burguer Lanchonete e Restaurante",
 "cat": "restaurantes",
@@ -20736,6 +20667,34 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4e11f0b9483bee47ff360a75",
+"nome": "Bom Te Ver",
+"cat": "restaurantes",
+"lat": -23.595538,
+"lon": -46.648424,
+"horario": "",
+"h24": false,
+"end": "Diogo de Faria",
+"tel": "(11) 5579-4676",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4db837a75da3b5fa68baa872",
+"nome": "Borellas Restaurante",
+"cat": "restaurantes",
+"lat": -23.617977,
+"lon": -46.672443,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "(11) 5543-2558",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "w732230694",
@@ -20762,6 +20721,20 @@
 "tel": "+551125013811",
 "site": "https://linktr.ee/botecomacaxeira",
 "insta": ""
+},
+{
+"id": "f68053deaa820d72fc8b8aea0",
+"nome": "Botequim São Paulo",
+"cat": "restaurantes",
+"lat": -23.603357,
+"lon": -46.660255,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f677832bc0b0d12794a5a6441",
@@ -20801,20 +20774,6 @@
 "end": "Av. Pres. Juscelino Kubitschek, 545",
 "tel": "(11) 3040-8897",
 "site": "https://brasserievictoria.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e6d3f02ae60394c60b91521",
-"nome": "Buffet Safari",
-"cat": "restaurantes",
-"lat": -23.619104,
-"lon": -46.668405,
-"horario": "",
-"h24": false,
-"end": "Rua vieira de morais, 1118",
-"tel": "",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -20887,17 +20846,32 @@
 "insta": ""
 },
 {
+"id": "f5965018f0d8a0f7f81fba68c",
+"nome": "Cajarana",
+"cat": "restaurantes",
+"lat": -23.591602,
+"lon": -46.672894,
+"horario": "",
+"h24": false,
+"end": "Av. Santo Amaro, 852",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "n4527197091",
 "nome": "Camarões",
 "cat": "restaurantes",
 "lat": -23.588706,
 "lon": -46.675571,
-"horario": "",
+"horario": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
 "h24": false,
 "end": "Avenida Presidente Juscelino Kubitschek 627",
 "tel": "",
 "site": "https://www.camaroes.com.br",
-"insta": ""
+"insta": "",
+"fonte_horario": "site"
 },
 {
 "id": "f4c4076f3ce54e21e5a84091a",
@@ -20982,20 +20956,6 @@
 "insta": ""
 },
 {
-"id": "f5f89db889ab4fe0578bc8ce9",
-"nome": "Casa Manzano",
-"cat": "restaurantes",
-"lat": -23.600297,
-"lon": -46.672258,
-"horario": "",
-"h24": false,
-"end": "189 Rua Graúna",
-"tel": "(11) 94527-4991",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f52bef70a11d21c6e65245bf0",
 "nome": "Casinha Paulista",
 "cat": "restaurantes",
@@ -21066,19 +21026,6 @@
 "fonte": "fsq"
 },
 {
-"id": "w1104123600",
-"nome": "China in Box",
-"cat": "restaurantes",
-"lat": -23.610038,
-"lon": -46.66543,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Jurupis 1424",
-"tel": "(11) 5543-3355",
-"site": "https://www.chinainbox.com.br",
-"insta": ""
-},
-{
 "id": "f4b6df90af964a5202ba02ce3",
 "nome": "China in Box",
 "cat": "restaurantes",
@@ -21107,28 +21054,27 @@
 "fonte": "fsq"
 },
 {
-"id": "f4f995703e4b070c6853c835d",
-"nome": "Cia Dos Lanches",
+"id": "w1104123600",
+"nome": "China in Box",
 "cat": "restaurantes",
-"lat": -23.610471,
-"lon": -46.681584,
+"lat": -23.610038,
+"lon": -46.66543,
 "horario": "",
 "h24": false,
-"end": "L. S. Smidth S.A. (6° Andar)",
+"end": "Alameda dos Jurupis 1424",
 "tel": "",
 "site": "",
-"insta": "",
-"fonte": "fsq"
+"insta": ""
 },
 {
-"id": "f63273b17db3d3106bae9812f",
-"nome": "Ciriguela",
+"id": "f4e8dcc4a8b81f047f1998c4a",
+"nome": "Cia Da Bandeija",
 "cat": "restaurantes",
-"lat": -23.597687,
-"lon": -46.668226,
+"lat": -23.603161,
+"lon": -46.677067,
 "horario": "",
 "h24": false,
-"end": "Diogo Jácome, 613",
+"end": "",
 "tel": "",
 "site": "",
 "insta": "",
@@ -21204,20 +21150,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f50ed5389e4b0addb75f2497d",
-"nome": "Conforto Medico S L Itaim",
-"cat": "restaurantes",
-"lat": -23.591369,
-"lon": -46.672902,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n2421036947",
 "nome": "Consulado de Moema",
 "cat": "restaurantes",
@@ -21231,15 +21163,15 @@
 "insta": ""
 },
 {
-"id": "f4d779f6d9ee9a35dbc7cb5f8",
-"nome": "Cozinha & Companhia",
+"id": "f51f93c2c498ef1a6708533e9",
+"nome": "Cordeiros Restaurante Bar",
 "cat": "restaurantes",
-"lat": -23.606591,
-"lon": -46.655908,
+"lat": -23.601368,
+"lon": -46.647384,
 "horario": "",
 "h24": false,
-"end": "Av. Moema, 589",
-"tel": "(11) 5052-3808",
+"end": "Av Onze de Junho, 1080",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -21270,20 +21202,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f696d0724df5b8b028a2f59ca",
-"nome": "DaSelva",
-"cat": "restaurantes",
-"lat": -23.597379,
-"lon": -46.668116,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "f53936c16498e574c69bb2c90",
@@ -21342,20 +21260,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4c7ede33e4b06dcb757b45d7",
-"nome": "Diaccuí",
-"cat": "restaurantes",
-"lat": -23.612843,
-"lon": -46.662898,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 5093-4994",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4b7fffdaf964a520d34930e3",
 "nome": "Dib Especialidades Árabes",
 "cat": "restaurantes",
@@ -21370,16 +21274,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f542ad59e498e05dee6033e45",
-"nome": "Divino Fogão",
+"id": "f5ae0a42b029a55022a869163",
+"nome": "Divino Paladar Grill",
 "cat": "restaurantes",
-"lat": -23.610828,
-"lon": -46.666428,
+"lat": -23.606993,
+"lon": -46.661934,
 "horario": "",
 "h24": false,
-"end": "Shopping Ibirapuera",
-"tel": "(11) 95969-6584",
-"site": "https://divinofogao.com.br",
+"end": "Alameda dos Jurupis,937",
+"tel": "(11) 3854-9959",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -21537,6 +21441,20 @@
 "insta": ""
 },
 {
+"id": "f4f92e21fe4b04c0b8c94e002",
+"nome": "Empório Ravioli",
+"cat": "restaurantes",
+"lat": -23.597604,
+"lon": -46.667919,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w1108570079",
 "nome": "Empório da Carne",
 "cat": "restaurantes",
@@ -21577,15 +21495,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e9bfd996d86e2007a1d0151",
-"nome": "Espaço Tre",
+"id": "f5391d933498e2185a928e6dc",
+"nome": "Espaço Gourmet Mazinho",
 "cat": "restaurantes",
-"lat": -23.603964,
-"lon": -46.659568,
+"lat": -23.610661,
+"lon": -46.681647,
 "horario": "",
 "h24": false,
-"end": "Av. Moema, 87",
-"tel": "(11) 5052-0302",
+"end": "Rua Nebraska, 443",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -21668,20 +21586,6 @@
 "h24": false,
 "end": "4199 Avenida Brigadeiro Faria Lima",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4ba641f1f964a520d53f39e3",
-"nome": "Faggi - Café & Bisyrot",
-"cat": "restaurantes",
-"lat": -23.591065,
-"lon": -46.671291,
-"horario": "",
-"h24": false,
-"end": "Rua Jacques Felix, 381",
-"tel": "(11) 3672-0089",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -21824,6 +21728,34 @@
 "insta": ""
 },
 {
+"id": "f5526e8cb498e4130b0fb74b2",
+"nome": "Garagem 190",
+"cat": "restaurantes",
+"lat": -23.600415,
+"lon": -46.675606,
+"horario": "",
+"h24": false,
+"end": "Rua Casa Do ator 190",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5dbe0548c7fc6e0008f19cc4",
+"nome": "Garotinha de Moema II",
+"cat": "restaurantes",
+"lat": -23.600605,
+"lon": -46.672325,
+"horario": "",
+"h24": false,
+"end": "Rua Araguari, 520",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f53c55c2c498e1db2714e6366",
 "nome": "Gatti Restaurante",
 "cat": "restaurantes",
@@ -21847,6 +21779,20 @@
 "h24": false,
 "end": "Av. Tuim, 709",
 "tel": "(11) 5561-2453",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4cc746d8303476b0ec18e16b",
+"nome": "Gengibre Express",
+"cat": "restaurantes",
+"lat": -23.599313,
+"lon": -46.683031,
+"horario": "",
+"h24": false,
+"end": "Av. Dr. Cardoso de Melo, 958",
+"tel": "(11) 3045-9088",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -21886,20 +21832,6 @@
 "cat": "restaurantes",
 "lat": -23.605587,
 "lon": -46.664506,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4c5aec8567ac0f4706e1074c",
-"nome": "Girassol",
-"cat": "restaurantes",
-"lat": -23.602349,
-"lon": -46.65687,
 "horario": "",
 "h24": false,
 "end": "",
@@ -22048,6 +21980,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4f8b1307e4b0af04c207facd",
+"nome": "Hipinshan",
+"cat": "restaurantes",
+"lat": -23.597893,
+"lon": -46.673629,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w521401509",
 "nome": "Hocca Bar",
 "cat": "restaurantes",
@@ -22098,34 +22044,6 @@
 "h24": false,
 "end": "",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f6b9ec6e4b01cb02eab5142",
-"nome": "Itarema Bar",
-"cat": "restaurantes",
-"lat": -23.597272,
-"lon": -46.67404,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f50eed44be4b0f3795ab227c7",
-"nome": "Itarema Bar & Restaurante",
-"cat": "restaurantes",
-"lat": -23.601008,
-"lon": -46.681529,
-"horario": "",
-"h24": false,
-"end": "R. Prof. Vahia de Abreu, 746",
-"tel": "(11) 3845-7195",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -22297,6 +22215,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f52bf8f50498ecad1aceeb964",
+"nome": "Kombi Do Gordao",
+"cat": "restaurantes",
+"lat": -23.613134,
+"lon": -46.650505,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w521402981",
 "nome": "Kotay Sushi",
 "cat": "restaurantes",
@@ -22335,6 +22267,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4eaabb3261af01ea2a7855d2",
+"nome": "La Em Kaza",
+"cat": "restaurantes",
+"lat": -23.592891,
+"lon": -46.682747,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4f6a1011e4b0ab6b69d37dfa",
@@ -22433,6 +22379,20 @@
 "insta": ""
 },
 {
+"id": "f4b083ad2f964a520de0623e3",
+"nome": "Ladrillo",
+"cat": "restaurantes",
+"lat": -23.604306,
+"lon": -46.671027,
+"horario": "",
+"h24": false,
+"end": "Av. Pavão, 454",
+"tel": "(11) 3562-6499",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4c5d85dc857ca5936304cdcb",
 "nome": "Lanchonete 720",
 "cat": "restaurantes",
@@ -22503,20 +22463,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d3a06dc1fc36dcb5a8561f5",
-"nome": "Lanchonete Minha Prenda",
-"cat": "restaurantes",
-"lat": -23.614769,
-"lon": -46.672611,
-"horario": "",
-"h24": false,
-"end": "Rua Otávio Tarquínio, 1323",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f57278bcb498efe726cb12ee4",
 "nome": "Lanchonete Nova Quatá",
 "cat": "restaurantes",
@@ -22540,20 +22486,6 @@
 "h24": false,
 "end": "Al. dos Jurupis, 896",
 "tel": "(11) 5051-4948",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f52e66383498e2f58a6435499",
-"nome": "Lanchonete Pista de Cooper",
-"cat": "restaurantes",
-"lat": -23.591902,
-"lon": -46.657156,
-"horario": "",
-"h24": false,
-"end": "Pq. Ibirapuera",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -22584,6 +22516,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4d67d50c7579224b36eb049a",
+"nome": "Laurita Café",
+"cat": "restaurantes",
+"lat": -23.590496,
+"lon": -46.645907,
+"horario": "",
+"h24": false,
+"end": "R. Tangará, 345",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f53905ada498e4609d3be077c",
@@ -22635,6 +22581,20 @@
 "h24": false,
 "end": "",
 "tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4e21cf9262e1964dbb6b0a25",
+"nome": "L´Aziz Gastronomia",
+"cat": "restaurantes",
+"lat": -23.600701,
+"lon": -46.659369,
+"horario": "",
+"h24": false,
+"end": "Av Ibirapuera, 1777",
+"tel": "(11) 5055-5313",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -22774,20 +22734,6 @@
 "tel": "",
 "site": "",
 "insta": ""
-},
-{
-"id": "f668695c3a4efe75ba9df4421",
-"nome": "Mercearia do Francês",
-"cat": "restaurantes",
-"lat": -23.595758,
-"lon": -46.665743,
-"horario": "",
-"h24": false,
-"end": "Rua Afonso Braz, 200",
-"tel": "(11) 3045-8332",
-"site": "",
-"insta": "",
-"fonte": "fsq"
 },
 {
 "id": "f5d050391c03635003836f21d",
@@ -22943,34 +22889,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4fb65306e4b0b2d0a831c083",
-"nome": "Na Feira",
-"cat": "restaurantes",
-"lat": -23.602512,
-"lon": -46.676238,
-"horario": "",
-"h24": false,
-"end": "Rua Baluarde",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f58f644ec35f98323f632b19d",
-"nome": "Natturale",
-"cat": "restaurantes",
-"lat": -23.593317,
-"lon": -46.679482,
-"horario": "",
-"h24": false,
-"end": "Rua Professor Atilio Innocenti, 681",
-"tel": "(11) 3926-8881",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f60a003d5da0dfb3d9f17f9d1",
 "nome": "Nena Cocina",
 "cat": "restaurantes",
@@ -23008,20 +22926,6 @@
 "h24": false,
 "end": "Av. Chibarás, 269",
 "tel": "(11) 5051-7464",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5c3c9994d0a149002cdfd02f",
-"nome": "Nova Holiday - Lanchonete E Restaurante",
-"cat": "restaurantes",
-"lat": -23.602054,
-"lon": -46.673976,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23098,20 +23002,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f5cbdf3c0a5a315002d712a95",
-"nome": "Oakberry",
-"cat": "restaurantes",
-"lat": -23.595608,
-"lon": -46.667246,
-"horario": "",
-"h24": false,
-"end": "Rua Afonso Braz, 369",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "n9048685452",
 "nome": "Oakberry Açaí bowls",
 "cat": "restaurantes",
@@ -23166,6 +23056,20 @@
 "insta": ""
 },
 {
+"id": "f64ffc6a2a31dac7ca1bf5387",
+"nome": "Osteria Zucco",
+"cat": "restaurantes",
+"lat": -23.599474,
+"lon": -46.673366,
+"horario": "",
+"h24": false,
+"end": "Rua Grauna, 65",
+"tel": "(11) 4040-1340",
+"site": "https://zucco.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f5143ab36e4b0dfd2c6914b7b",
 "nome": "PF Bistrô",
 "cat": "restaurantes",
@@ -23194,6 +23098,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f61a1036a9af14927903520f6",
+"nome": "Padríssimo Gastronomia",
+"cat": "restaurantes",
+"lat": -23.595722,
+"lon": -46.64844,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f52d9c05511d2095c0fafd563",
 "nome": "Papis 760 - Lanchonete e Restaurante",
 "cat": "restaurantes",
@@ -23203,6 +23121,20 @@
 "h24": false,
 "end": "Rua João Cachoeira, 1346",
 "tel": "(11) 3845-8369",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5a242807e679bc15e57dcacc",
+"nome": "Pasta Factory",
+"cat": "restaurantes",
+"lat": -23.606344,
+"lon": -46.671964,
+"horario": "",
+"h24": false,
+"end": "Av. Cotovia, 392",
+"tel": "(11) 5561-6065",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23221,14 +23153,14 @@
 "insta": ""
 },
 {
-"id": "f5262b3e1498e998015787a43",
-"nome": "Pasteis Oishi",
+"id": "f52877a70498e428730d4c86d",
+"nome": "Pastel E.E.",
 "cat": "restaurantes",
-"lat": -23.603625,
-"lon": -46.650981,
+"lat": -23.614851,
+"lon": -46.643671,
 "horario": "",
 "h24": false,
-"end": "",
+"end": "Rua José Maria Witacker",
 "tel": "",
 "site": "",
 "insta": "",
@@ -23277,6 +23209,34 @@
 "fonte": "fsq"
 },
 {
+"id": "f4c6d5d2fe13db60c697ed8b1",
+"nome": "Pastelaria Shimamoto",
+"cat": "restaurantes",
+"lat": -23.613217,
+"lon": -46.64402,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5346a136498e0d676d54772c",
+"nome": "Pastis Bistro",
+"cat": "restaurantes",
+"lat": -23.601165,
+"lon": -46.681321,
+"horario": "",
+"h24": false,
+"end": "Rua Vahia de Abreu, 714",
+"tel": "(11) 3476-7078",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f51bc68b4498e8e4e62dc7480",
 "nome": "Pastéis Nakamura",
 "cat": "restaurantes",
@@ -23286,20 +23246,6 @@
 "h24": false,
 "end": "Rua Otavio Tarquinio de Sousa",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f58c810ff6cda1c3831ebc0fa",
-"nome": "Patroni Expresso",
-"cat": "restaurantes",
-"lat": -23.591809,
-"lon": -46.676482,
-"horario": "",
-"h24": false,
-"end": "Rua Joao Cachoeira 899 - LUC 10",
-"tel": "(11) 3073-0522",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23333,17 +23279,18 @@
 "fonte": "fsq"
 },
 {
-"id": "w521400657",
+"id": "f4b7740b3f964a520f68b2ee3",
 "nome": "Philippe",
 "cat": "restaurantes",
-"lat": -23.608357,
-"lon": -46.670992,
+"lat": -23.608278,
+"lon": -46.67114,
 "horario": "",
 "h24": false,
-"end": "Rua Normandia 103",
-"tel": "",
+"end": "R. Normandia, 103",
+"tel": "(11) 5532-0807",
 "site": "",
-"insta": ""
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f50ec2e76e4b0510138c06811",
@@ -23355,34 +23302,6 @@
 "h24": false,
 "end": "",
 "tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5571e006498e200dff9015fe",
-"nome": "Picolo Bambino Café e  Ristorante",
-"cat": "restaurantes",
-"lat": -23.589893,
-"lon": -46.646571,
-"horario": "",
-"h24": false,
-"end": "Rua Tangara, 213",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4dbb66fdcda109aa6c8155be",
-"nome": "Pierre Verger",
-"cat": "restaurantes",
-"lat": -23.592563,
-"lon": -46.649252,
-"horario": "",
-"h24": false,
-"end": "Grand Mercure São Paulo Ibirapuera",
-"tel": "(11) 3201-0800",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23457,15 +23376,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4c7e64eb10916dcb5e222c96",
-"nome": "Prato Frio",
+"id": "f50f41ebee4b029f6ba51ae60",
+"nome": "Prato Pronto",
 "cat": "restaurantes",
-"lat": -23.601329,
-"lon": -46.645097,
+"lat": -23.603763,
+"lon": -46.670716,
 "horario": "",
 "h24": false,
-"end": "Av. Onze de Junho, 854",
-"tel": "(11) 5572-8080",
+"end": "",
+"tel": "(11) 5055-2672",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23538,6 +23457,20 @@
 "insta": ""
 },
 {
+"id": "f5be6a654c0f1630039419341",
+"nome": "Rainha Do Itaim",
+"cat": "restaurantes",
+"lat": -23.592942,
+"lon": -46.675121,
+"horario": "",
+"h24": false,
+"end": "Rua João Cachoeira, 1448",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f52e7a970498ecd851cc60699",
 "nome": "Rainha da JK",
 "cat": "restaurantes",
@@ -23580,6 +23513,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f5e4827613a3346000831929f",
+"nome": "Raízes Brasilis",
+"cat": "restaurantes",
+"lat": -23.601694,
+"lon": -46.64682,
+"horario": "",
+"h24": false,
+"end": "Rua Leandro Dupret, 865",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4bc1f9e94cdfc9b6ca4a9521",
 "nome": "Raízes de Minas",
 "cat": "restaurantes",
@@ -23608,16 +23555,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f64822d1f9ddce77b97d98d9f",
-"nome": "Reet Namaste",
+"id": "f50acf21fe4b02f61d4da4542",
+"nome": "Refeitorio IAMSPE",
 "cat": "restaurantes",
-"lat": -23.606548,
-"lon": -46.648217,
+"lat": -23.596398,
+"lon": -46.654158,
 "horario": "",
 "h24": false,
-"end": "R. Joaquim de Almeida, 524",
+"end": "",
 "tel": "",
-"site": "https://reetnamaste.com.br",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -23707,15 +23654,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d53d9782e336a3173a732eb",
-"nome": "Restaurante Iraeacê",
+"id": "f4faec25ce4b03b805517806f",
+"nome": "Restaurante La Madoninna",
 "cat": "restaurantes",
-"lat": -23.60446,
-"lon": -46.661305,
+"lat": -23.597321,
+"lon": -46.668018,
 "horario": "",
 "h24": false,
-"end": "Alameda Iraé, 646",
-"tel": "(11) 5052-0486",
+"end": "",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23749,15 +23696,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d0240930dae3704d7cac842",
-"nome": "Restaurante Natural Verde Oliva",
+"id": "f4d6529b11d6b2d437f9e5317",
+"nome": "Restaurante Mercatto Café",
 "cat": "restaurantes",
-"lat": -23.601855,
-"lon": -46.679592,
+"lat": -23.597443,
+"lon": -46.667505,
 "horario": "",
 "h24": false,
-"end": "Rua Ribeirao Claro, 581",
-"tel": "(11) 3045-1591",
+"end": "Rua Diogo Jacome, 554",
+"tel": "(11) 2875-5377",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -23813,6 +23760,20 @@
 "horario": "",
 "h24": false,
 "end": "Al do aicas",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f56543310498eb5b69493c409",
+"nome": "Restaurante Victoriano",
+"cat": "restaurantes",
+"lat": -23.598075,
+"lon": -46.683415,
+"horario": "",
+"h24": false,
+"end": "Hotel Travel Inn The World",
 "tel": "",
 "site": "",
 "insta": "",
@@ -24096,7 +24057,7 @@
 },
 {
 "id": "f54c80895498e778efd55ef16",
-"nome": "Shakeria",
+"nome": "Shakeria Nutrindo",
 "cat": "restaurantes",
 "lat": -23.615072,
 "lon": -46.664055,
@@ -24343,6 +24304,34 @@
 "fonte": "fsq"
 },
 {
+"id": "f5c2e18eb9be522002cda84bb",
+"nome": "Taco Bell",
+"cat": "restaurantes",
+"lat": -23.610831,
+"lon": -46.666347,
+"horario": "",
+"h24": false,
+"end": "Shopping Ibirapuera",
+"tel": "(11) 97193-3052",
+"site": "https://tacobellbrasil.com.br",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f500d7d2fe4b03e9237c079d3",
+"nome": "Tapioca/ Cafezinho - Hot Dog do Zé",
+"cat": "restaurantes",
+"lat": -23.601736,
+"lon": -46.660583,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4cbef71a8db3b60ca0697578",
 "nome": "Tchan Moema",
 "cat": "restaurantes",
@@ -24352,6 +24341,34 @@
 "h24": false,
 "end": "Av. Jurucê, 456",
 "tel": "(11) 5044-5512",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4fab0a52e4b06a597705333e",
+"nome": "Temaki Navan",
+"cat": "restaurantes",
+"lat": -23.5895,
+"lon": -46.682656,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4c62d0b1edd320a18acaad29",
+"nome": "Tentação Doces",
+"cat": "restaurantes",
+"lat": -23.603303,
+"lon": -46.660797,
+"horario": "",
+"h24": false,
+"end": "Pca Nossa Senhora da Aparecida",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -24380,34 +24397,6 @@
 "h24": false,
 "end": "R. Com. Miguel Calfat, 308",
 "tel": "(11) 3842-5214",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f54c66460498e78ed1692c74b",
-"nome": "Theo's Restaurante",
-"cat": "restaurantes",
-"lat": -23.592921,
-"lon": -46.67508,
-"horario": "",
-"h24": false,
-"end": "Rua Miguel Calfat",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f55ccf897498e6d87bd13b36c",
-"nome": "Tia Armênia",
-"cat": "restaurantes",
-"lat": -23.596256,
-"lon": -46.670088,
-"horario": "",
-"h24": false,
-"end": "Rua Coronel Artur de Paula Ferreira, 104 B",
-"tel": "(11) 3842-4185",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -24492,20 +24481,6 @@
 "h24": false,
 "end": "Al. dos Maracatins, 843",
 "tel": "(11) 2384-5358",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5571de81498ed29efa11354a",
-"nome": "Tá na Geladeira",
-"cat": "restaurantes",
-"lat": -23.608115,
-"lon": -46.668221,
-"horario": "",
-"h24": false,
-"end": "Alameda dos Arapanés, 1252",
-"tel": "(11) 3564-8792",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -24671,7 +24646,7 @@
 "horario": "",
 "h24": false,
 "end": "Avenida Cotovia",
-"tel": "(11) 5041-0276",
+"tel": "",
 "site": "",
 "insta": ""
 },
@@ -24825,20 +24800,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d272f39ebacb1f742fee44f",
-"nome": "erva doce",
-"cat": "restaurantes",
-"lat": -23.594266,
-"lon": -46.647254,
-"horario": "",
-"h24": false,
-"end": "rua estado de israel - vila clementino - são paulo",
-"tel": "(11) 5084-2464",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w521402011",
 "nome": "khadije comida arabe",
 "cat": "restaurantes",
@@ -24857,20 +24818,6 @@
 "cat": "restaurantes",
 "lat": -23.603301,
 "lon": -46.680883,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f571f9d3e498eeca6fe501af3",
-"nome": "AACD Diagnostico",
-"cat": "saude",
-"lat": -23.596584,
-"lon": -46.651238,
 "horario": "",
 "h24": false,
 "end": "",
@@ -24915,20 +24862,6 @@
 "horario": "",
 "h24": false,
 "end": "Alameda Apetupás, 259 - Saúde",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f26b573e4b047657beb58c2",
-"nome": "Alamedas",
-"cat": "saude",
-"lat": -23.605179,
-"lon": -46.652015,
-"horario": "",
-"h24": false,
-"end": "Alameda Canuri 97",
 "tel": "",
 "site": "",
 "insta": "",
@@ -25018,6 +24951,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4da3382963b5a35d0c7e0d1a",
+"nome": "CATG Centro de Genomas",
+"cat": "saude",
+"lat": -23.603144,
+"lon": -46.646958,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4db9aa546e818f67a9c40f80",
 "nome": "CEO - Centro Especializado Em Olhos",
 "cat": "saude",
@@ -25028,20 +24975,6 @@
 "end": "Av. Santo Amaro, 3651",
 "tel": "(11) 95044-0766",
 "site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e7a33b1636589872cd4387f",
-"nome": "CERMAF",
-"cat": "saude",
-"lat": -23.610936,
-"lon": -46.660747,
-"horario": "",
-"h24": false,
-"end": "Av. ARATAS 657",
-"tel": "(11) 5535-2318",
-"site": "https://www.cermaf.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -25088,6 +25021,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f52f636fa498e23d66f61a541",
+"nome": "Casa de Amparo Maternal",
+"cat": "saude",
+"lat": -23.606058,
+"lon": -46.651905,
+"horario": "",
+"h24": false,
+"end": "R. Napoleão de Barros, 1035",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f527a44c8498e01f4d1cd7a7c",
 "nome": "Centro Cirúrgico - Hospital Abreu Sodré",
 "cat": "saude",
@@ -25121,10 +25068,25 @@
 "cat": "saude",
 "lat": -23.599581,
 "lon": -46.661161,
-"horario": "",
+"horario": "Mo-Fr 08:00-12:00",
 "h24": false,
 "end": "",
 "tel": "(11) 5051-7181",
+"site": "https://www.agamiodontologia.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
+},
+{
+"id": "f4db2d3ac4df05e5aaabc5edc",
+"nome": "Centro de Estudos São Luiz",
+"cat": "saude",
+"lat": -23.590681,
+"lon": -46.674077,
+"horario": "",
+"h24": false,
+"end": "R. Dr. Alceu de Campos Rodrigues, 211",
+"tel": "(11) 3040-1584",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -25144,46 +25106,19 @@
 "fonte": "fsq"
 },
 {
-"id": "f5044bf27e4b00fd0901e159b",
-"nome": "Centro de terapias - Hospital Abreu Sodré",
-"cat": "saude",
-"lat": -23.596197,
-"lon": -46.652052,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f583f24a74886997096895da5",
-"nome": "Centrodex",
-"cat": "saude",
-"lat": -23.612911,
-"lon": -46.650497,
-"horario": "",
-"h24": false,
-"end": "Avenida Indianópolis, 1675 - Indianópolis",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4d93369cf10ea093b8c6231e",
 "nome": "Clinica Dente De Leite",
 "cat": "saude",
 "lat": -23.612588,
 "lon": -46.678121,
-"horario": "",
+"horario": "Tu-Th 06:00-19:00; Su 06:00-22:00",
 "h24": false,
 "end": "Av. Santo Amaro, 3231",
 "tel": "(11) 5044-7477",
-"site": "http://www.clinicadentedeleite.com.br",
+"site": "https://www.clinicadentedeleite.com.br",
 "insta": "",
-"fonte": "fsq"
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "w1105076392",
@@ -25199,14 +25134,14 @@
 "insta": ""
 },
 {
-"id": "f4de02827d4c040523e9db0d1",
-"nome": "Clinica Sante",
+"id": "f4dc153b41838710f437a6982",
+"nome": "Clinica Sao Germano",
 "cat": "saude",
-"lat": -23.601449,
-"lon": -46.661164,
+"lat": -23.592826,
+"lon": -46.674759,
 "horario": "",
 "h24": false,
-"end": "Avenida ministro gabriel de rezende passos, 500",
+"end": "Comendador  Miguel calfat 217",
 "tel": "",
 "site": "",
 "insta": "",
@@ -25232,7 +25167,7 @@
 "cat": "saude",
 "lat": -23.590615,
 "lon": -46.674775,
-"horario": "Mo-Fr 08:00-19:00; Sa 09:00-15:00; Mo-Fr 07:00-19:00; Sa 07:00-16:00; Mo-Fr 08:00-17:00; Sa 08:00-12:00",
+"horario": "Mo-Fr 07:00-19:00; Sa 07:00-16:00; Mo-Fr 08:00-17:00",
 "h24": false,
 "end": "R. Dr. Alceu de Campos Rodrigues, 258",
 "tel": "(11) 2093-6880",
@@ -25270,15 +25205,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4c75133a2db5236ad5e2bb79",
-"nome": "Clínica Campo Belo",
+"id": "f4c63e45458810f470bb40a1e",
+"nome": "Clínica Chaim",
 "cat": "saude",
-"lat": -23.615902,
-"lon": -46.673908,
+"lat": -23.601353,
+"lon": -46.675579,
 "horario": "",
 "h24": false,
-"end": "rua demóstenes, 511",
-"tel": "",
+"end": "",
+"tel": "(11) 3846-3713",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -25298,6 +25233,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f4d24d93738d0236aa8dee6b6",
+"nome": "Clínica Magna Vita",
+"cat": "saude",
+"lat": -23.603248,
+"lon": -46.663525,
+"horario": "",
+"h24": false,
+"end": "Av. Lavandisca, 741 - Moema",
+"tel": "(11) 5051-5046",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4d91dc905f33b1f7ec86767e",
 "nome": "Clínica Odontológica Dra. Patrícia Vênus Veríssimo",
 "cat": "saude",
@@ -25307,20 +25256,6 @@
 "h24": false,
 "end": "Av. Jandira, 257 Cj. 125/126 - Moema",
 "tel": "5051-0983",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4f50bc57e4b0d0be8f958434",
-"nome": "Clínica Odontológica Monteiro Buelau",
-"cat": "saude",
-"lat": -23.615096,
-"lon": -46.674299,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -25348,6 +25283,20 @@
 "h24": false,
 "end": "Av. Vereador José Diniz, 3457",
 "tel": "(11) 5099-1911",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f5375fd3b498e54e1f9abb0ee",
+"nome": "Clínica Santa Maria",
+"cat": "saude",
+"lat": -23.60165,
+"lon": -46.661625,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -25393,20 +25342,6 @@
 "insta": ""
 },
 {
-"id": "f51a0cae8498eab4b3c0eb7b2",
-"nome": "Consultorio Dr. Fabio - Dentista",
-"cat": "saude",
-"lat": -23.606429,
-"lon": -46.645872,
-"horario": "",
-"h24": false,
-"end": "Rua Joaquim de Almeida",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f5932bf6562420b0806ff274a",
 "nome": "Consultorio Dr. Marcos Menegon Fais",
 "cat": "saude",
@@ -25421,29 +25356,14 @@
 "fonte": "fsq"
 },
 {
-"id": "f4cf62ca5eb096ea863cec348",
-"nome": "Consultório Dr Rodrigo Maaz",
+"id": "f4db850a51e7206c23d057af7",
+"nome": "Consultório Médico",
 "cat": "saude",
-"lat": -23.595822,
-"lon": -46.668568,
-"horario": "Mo-Fr 08:00-18:00",
-"h24": false,
-"end": "Rua Afonso Brás, 525 Conj. 101",
-"tel": "(11) 3845-7262",
-"site": "https://www.mazaodontologia.com.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
-},
-{
-"id": "f56bdfa85498e32b767e137d8",
-"nome": "Ctao Oftalmologia",
-"cat": "saude",
-"lat": -23.597655,
-"lon": -46.683043,
+"lat": -23.606947,
+"lon": -46.673168,
 "horario": "",
 "h24": false,
-"end": "Rua Alvorada, 1289 - Sala 714",
+"end": "Av. Eucaliptos, 300",
 "tel": "",
 "site": "",
 "insta": "",
@@ -25460,34 +25380,6 @@
 "end": "R. Dr. Diogo de Faria, 1.379",
 "tel": "(11) 3049-6999",
 "site": "https://www.delboniauriemo.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d640608dbeb224b343fa645",
-"nome": "Dental Clinica",
-"cat": "saude",
-"lat": -23.601292,
-"lon": -46.673516,
-"horario": "",
-"h24": false,
-"end": "Av. Rouxinol, 109",
-"tel": "(11) 5093-5095",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4d4ad027a0ef5481721500f7",
-"nome": "DentistaVet",
-"cat": "saude",
-"lat": -23.595065,
-"lon": -46.650123,
-"horario": "",
-"h24": false,
-"end": "R. Diogo de Faria, 1368",
-"tel": "(11) 2894-2472",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -25518,34 +25410,6 @@
 "insta": ""
 },
 {
-"id": "f512fa251e4b008bf03c37e90",
-"nome": "Dr. Fabio Trombini Acupuntura",
-"cat": "saude",
-"lat": -23.592294,
-"lon": -46.644898,
-"horario": "",
-"h24": false,
-"end": "R. dos Otonis, 162",
-"tel": "(11) 96572-0065",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5127e360e4b092950ee7eb73",
-"nome": "Dra. Andrea Brucoli, Odontopediatra",
-"cat": "saude",
-"lat": -23.597929,
-"lon": -46.646725,
-"horario": "",
-"h24": false,
-"end": "Rua Pedro De Toledo 980 Cj 42",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w1099631232",
 "nome": "Emporio da Papinha",
 "cat": "saude",
@@ -25573,15 +25437,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d81156f6bd8b60cd690557c",
-"nome": "Espaço Primordial",
+"id": "f51dd8f00501988a4832e4201",
+"nome": "Estética a Laser",
 "cat": "saude",
-"lat": -23.60529,
-"lon": -46.654896,
+"lat": -23.600628,
+"lon": -46.660192,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "(11) 5051-1356",
+"end": "Av Agami, 364 - Moema",
+"tel": "(11) 4116-1705",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -25599,6 +25463,21 @@
 "site": "",
 "insta": "",
 "fonte": "fsq"
+},
+{
+"id": "f4c08e9a57e3fc928a2fdf082",
+"nome": "FertiVitro - Centro de Reprodução Humana",
+"cat": "saude",
+"lat": -23.605741,
+"lon": -46.653285,
+"horario": "Mo-Fr 07:00-19:00; Sa 08:00-12:00; Mo-Fr 14:00-18:00; Mo-Fr 14:00-19:00",
+"h24": false,
+"end": "Av. Indianópolis, 843",
+"tel": "(11) 5081-2031",
+"site": "https://www.fertivitro.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
 },
 {
 "id": "f55d607d9498e4f6405dce661",
@@ -25643,15 +25522,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d6fc037b73bb1f7584aaf72",
-"nome": "Fundação Pró-Sangue - Posto Dante Pazzanese",
+"id": "f4ed9fdbd0aaf49e0290ec211",
+"nome": "Fênix Nefrologia",
 "cat": "saude",
-"lat": -23.585214,
-"lon": -46.652353,
+"lat": -23.588177,
+"lon": -46.670006,
 "horario": "",
 "h24": false,
-"end": "Instituto Dante Pazzanese de Cardiologia",
-"tel": "(11) 5085-6000",
+"end": "Rua Prof. Filadelfo Azevedo, 614, Vila Nova Conceição",
+"tel": "(11) 3051-8053",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -25666,7 +25545,7 @@
 "h24": false,
 "end": "Rua Borges Lagoa 960",
 "tel": "+55 11 5087-8000",
-"site": "",
+"site": "https://www.hrim.com.br",
 "insta": ""
 },
 {
@@ -25712,6 +25591,35 @@
 "fonte": "fsq"
 },
 {
+"id": "f519df2ce498ec65cd594cfaf",
+"nome": "Hemocentro de São Paulo",
+"cat": "saude",
+"lat": -23.596152,
+"lon": -46.651608,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f44b8f7e4b0e16ae53e3be5",
+"nome": "Home Doctor",
+"cat": "saude",
+"lat": -23.597686,
+"lon": -46.6696,
+"horario": "Sa 08:00-20:00; Su 08:00-14:00; Mo-Fr 08:00-18:00",
+"h24": false,
+"end": "Av Hélio Pelegrino, 454",
+"tel": "(11) 3897-2300",
+"site": "https://www.homedoctor.com.br",
+"insta": "",
+"fonte": "fsq",
+"fonte_horario": "site"
+},
+{
 "id": "f51d5657e498e990570f1088d",
 "nome": "Hortifruti",
 "cat": "saude",
@@ -25737,6 +25645,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4ffc4362e4b04f2b012161e1",
+"nome": "Hospital Dia Psiquiatria IAMSPE",
+"cat": "saude",
+"lat": -23.596406,
+"lon": -46.652636,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "w1072912608",
@@ -25792,20 +25714,6 @@
 "insta": ""
 },
 {
-"id": "f5140b86ce4b0f8e5f0e9d99a",
-"nome": "Hospital São Luís",
-"cat": "saude",
-"lat": -23.590464,
-"lon": -46.672504,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4d0f3b9659606dcb6e576d3e",
 "nome": "Hospital Sírio-Libanês",
 "cat": "saude",
@@ -25816,21 +25724,6 @@
 "end": "R. Joaquim Floriano, 533",
 "tel": "(11) 3155-0200",
 "site": "https://www.hospitalsiriolibanes.org.br",
-"insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
-},
-{
-"id": "f671a38e3ce15522b2171f55a",
-"nome": "Hospital Vila Nova Star II",
-"cat": "saude",
-"lat": -23.590621,
-"lon": -46.674071,
-"horario": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-23:59",
-"h24": false,
-"end": "R. Dr. Alceu de Campos Rodrigues, 165",
-"tel": "(11) 3457-1000",
-"site": "https://www.rededorsaoluiz.com.br/star/vilanovastar",
 "insta": "",
 "fonte": "fsq",
 "fonte_horario": "site"
@@ -25932,19 +25825,18 @@
 "fonte": "fsq"
 },
 {
-"id": "f55a67350498e4921f210b32c",
-"nome": "IBOP - Instituto Braga de Odontologia e Pesquisa",
+"id": "f52738963498ec8e008f49716",
+"nome": "IMREA - Instituto de Medicina Física e Reabilitação Lucy Montoro",
 "cat": "saude",
-"lat": -23.597537,
-"lon": -46.672754,
-"horario": "Mo-Fr 08:00-18:00",
+"lat": -23.592726,
+"lon": -46.670515,
+"horario": "",
 "h24": false,
-"end": "Rua Silvania, 141",
-"tel": "(11) 5041-5049",
-"site": "https://institutoibop.com.br",
+"end": "",
+"tel": "",
+"site": "",
 "insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
+"fonte": "fsq"
 },
 {
 "id": "f4dadaac5043718a63e36fb55",
@@ -25989,28 +25881,42 @@
 "fonte": "fsq"
 },
 {
-"id": "f54955653498e3c926e7a8042",
-"nome": "Instituto RV - Nutrição Funcional",
+"id": "f4e7778198998ed82a5a54835",
+"nome": "In Sight Oftalmologia",
 "cat": "saude",
-"lat": -23.598827,
-"lon": -46.652009,
+"lat": -23.592504,
+"lon": -46.666481,
 "horario": "",
 "h24": false,
-"end": "Av. Macuco, 726",
-"tel": "(11) 2091-1267",
-"site": "https://www.institutorv.com.br",
+"end": "R. Domingues Fernandes, 144",
+"tel": "(11) 3160-1800",
+"site": "",
 "insta": "",
 "fonte": "fsq"
 },
 {
-"id": "f515ee3fae4b0b04662f01660",
-"nome": "International Office",
+"id": "f4e6f67272271c30fff5f688d",
+"nome": "Integral - Sistema de Saude",
 "cat": "saude",
-"lat": -23.605107,
-"lon": -46.66487,
+"lat": -23.610814,
+"lon": -46.651248,
 "horario": "",
 "h24": false,
-"end": "Av. Macuco, 726",
+"end": "Av. Indianopolis, 1455",
+"tel": "(11) 3052-1174",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4f3270c8e4b09c2f107ca4af",
+"nome": "Laboratorio de Biologia Molecular - IDPC",
+"cat": "saude",
+"lat": -23.584987,
+"lon": -46.651302,
+"horario": "",
+"h24": false,
+"end": "Av dr dante pazzanese 500",
 "tel": "",
 "site": "",
 "insta": "",
@@ -26045,15 +25951,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e184e66483b5cfa49c8bc59",
-"nome": "Luiz e Matheus",
+"id": "f4c3cdc0d15cb1b8df62f7bdc",
+"nome": "Marcelo Ferro Nutrição",
 "cat": "saude",
-"lat": -23.619282,
-"lon": -46.650017,
+"lat": -23.616383,
+"lon": -46.683062,
 "horario": "",
 "h24": false,
 "end": "",
-"tel": "",
+"tel": "(11) 95049-0434",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -26070,6 +25976,20 @@
 "tel": "+55 11 4872-3555;+55 11 5044-1000",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4e6b5f461f6e1e74e4a0955e",
+"nome": "Medical Laser",
+"cat": "saude",
+"lat": -23.600532,
+"lon": -46.660065,
+"horario": "",
+"h24": false,
+"end": "Av. Agami - Moema",
+"tel": "(11) 5051-4300",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "n4897138330",
@@ -26169,20 +26089,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f67af683a9b95f32f5930a812",
-"nome": "Nectar Natural Fast Food",
-"cat": "saude",
-"lat": -23.597619,
-"lon": -46.66811,
-"horario": "",
-"h24": false,
-"end": "Diogo Jacome 120",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "f4cd2f9e025ee6dcb266f470f",
 "nome": "Nova Medicina Diagnostica",
 "cat": "saude",
@@ -26198,14 +26104,14 @@
 "fonte_horario": "site"
 },
 {
-"id": "f595a4da3a9fe12131d4b82d2",
-"nome": "Nucleo Paulista De Especialidades Medicas",
+"id": "f4eb04d5ab8f7116f210b1243",
+"nome": "Odonto Oliveira Neves",
 "cat": "saude",
-"lat": -23.60932,
-"lon": -46.655969,
+"lat": -23.595787,
+"lon": -46.668669,
 "horario": "",
 "h24": false,
-"end": "Av Jamaris 889",
+"end": "Rua Afonso Bras 525",
 "tel": "",
 "site": "",
 "insta": "",
@@ -26253,42 +26159,28 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e4d8636483b7f119cc9eb3e",
-"nome": "Olímpia Odontologia",
+"id": "f4c87d3874b25b713479a10bf",
+"nome": "Oftalmovet",
 "cat": "saude",
-"lat": -23.602587,
-"lon": -46.680362,
+"lat": -23.609483,
+"lon": -46.657144,
 "horario": "",
 "h24": false,
-"end": "",
-"tel": "(11) 3846-4925",
+"end": "Alameda dos Tupiniquins, 565",
+"tel": "(11) 5052-5909",
 "site": "",
 "insta": "",
 "fonte": "fsq"
 },
 {
-"id": "f5076b580e4b01d8fda663ea6",
-"nome": "Opthal",
+"id": "f4fedb347e4b079e14e413e8f",
+"nome": "PS HSPE",
 "cat": "saude",
-"lat": -23.601219,
-"lon": -46.660715,
+"lat": -23.596926,
+"lon": -46.654274,
 "horario": "",
 "h24": false,
 "end": "",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4fae47b6e4b01c0fe983b7ac",
-"nome": "PS Clínica Médica HSPE",
-"cat": "saude",
-"lat": -23.596317,
-"lon": -46.653838,
-"horario": "",
-"h24": false,
-"end": "Rua Pedro De Toledo 1800",
 "tel": "",
 "site": "",
 "insta": "",
@@ -26309,16 +26201,16 @@
 "fonte": "fsq"
 },
 {
-"id": "f4bd039aa9854d13ab744f74d",
-"nome": "Posto de Saúde - Indianópolis",
+"id": "f50a9030ce4b0a916abb32d33",
+"nome": "Premium Care",
 "cat": "saude",
-"lat": -23.604434,
-"lon": -46.65435,
+"lat": -23.602531,
+"lon": -46.67594,
 "horario": "",
 "h24": false,
-"end": "Av. Indianópolis, 650",
-"tel": "",
-"site": "",
+"end": "",
+"tel": "(11) 3021-9419",
+"site": "https://premiumcare.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -26338,14 +26230,14 @@
 "fonte_horario": "site"
 },
 {
-"id": "f50390107e4b0b4924c82ec47",
-"nome": "Pronto Socorro (IAMSPE) HSPE",
+"id": "f4d0cf3b595c1a1cd3e5dfffe",
+"nome": "Pronto Socorro Oftalmológico",
 "cat": "saude",
-"lat": -23.616958,
-"lon": -46.660112,
+"lat": -23.591047,
+"lon": -46.672277,
 "horario": "",
 "h24": false,
-"end": "Rua Pedro De Toledo",
+"end": "Rua Napoleão de Barros, 771",
 "tel": "",
 "site": "",
 "insta": "",
@@ -26379,20 +26271,6 @@
 "fonte": "fsq"
 },
 {
-"id": "f4dc019775da386e218bfd449",
-"nome": "RG Nutri",
-"cat": "saude",
-"lat": -23.596881,
-"lon": -46.666562,
-"horario": "",
-"h24": false,
-"end": "R. Sampaio Góis 131",
-"tel": "(11) 3044-4047",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w1104689527",
 "nome": "Razuk",
 "cat": "saude",
@@ -26406,6 +26284,34 @@
 "insta": ""
 },
 {
+"id": "f5634afc7498ededd42cc59a4",
+"nome": "Residencial Geriátrico Brooklin",
+"cat": "saude",
+"lat": -23.604815,
+"lon": -46.683038,
+"horario": "",
+"h24": false,
+"end": "Rua Guaraiuva, 1416",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f52595e6811d26ccaff7a5575",
+"nome": "Sala de Visitas do 4º. andar (Hospital E.V.)",
+"cat": "saude",
+"lat": -23.595684,
+"lon": -46.651099,
+"horario": "",
+"h24": false,
+"end": "Rua Borges Lagoa, 1450",
+"tel": "(11) 5080-4000",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "w1098637741",
 "nome": "Salomão Zoppi Diagnóstico",
 "cat": "saude",
@@ -26417,6 +26323,20 @@
 "tel": "",
 "site": "",
 "insta": ""
+},
+{
+"id": "f4f16a9efe4b00420598c3876",
+"nome": "Scope",
+"cat": "saude",
+"lat": -23.596105,
+"lon": -46.668778,
+"horario": "",
+"h24": false,
+"end": "",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "f4d63e65161dda1436d4e2318",
@@ -26433,29 +26353,15 @@
 "fonte": "fsq"
 },
 {
-"id": "f4e2d615ca809f1b164235380",
-"nome": "Soci Serviços Odontológicos",
+"id": "f4eb1afdb2c5b5915cda2cdf0",
+"nome": "Spazio Orale",
 "cat": "saude",
-"lat": -23.613586,
-"lon": -46.683095,
+"lat": -23.610462,
+"lon": -46.662856,
 "horario": "",
 "h24": false,
-"end": "Rua Nova York, 498",
-"tel": "(11) 5542-0691",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f50d1ec40e4b029fc67112252",
-"nome": "Spirale",
-"cat": "saude",
-"lat": -23.593476,
-"lon": -46.66782,
-"horario": "",
-"h24": false,
-"end": "Rua Bras Cardoso, 223",
-"tel": "(11) 3849-9301",
+"end": "Iraí, 438 Cj 22",
+"tel": "2533-1215",
 "site": "",
 "insta": "",
 "fonte": "fsq"
@@ -26501,6 +26407,20 @@
 "insta": ""
 },
 {
+"id": "f4feba0bfe4b0f4961b9f48fa",
+"nome": "UCO HSPE",
+"cat": "saude",
+"lat": -23.597137,
+"lon": -46.653927,
+"horario": "",
+"h24": false,
+"end": "Pedro De Toledo",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "f4f7c4473e4b07f26b77d517f",
 "nome": "UTI - Hospital Abreu Sodré (AACD)",
 "cat": "saude",
@@ -26543,19 +26463,18 @@
 "fonte": "fsq"
 },
 {
-"id": "f4d66605259afa090f234943a",
-"nome": "Umani Oftalmologia",
+"id": "f55f2f3bb498e0ceb6390b4f6",
+"nome": "UTI Neonatal - Hospital São Luiz",
 "cat": "saude",
-"lat": -23.590847,
-"lon": -46.674946,
-"horario": "Mo-Fr 08:00-19:00; Fr 08:00-18:00",
+"lat": -23.590666,
+"lon": -46.673655,
+"horario": "",
 "h24": false,
-"end": "R. Dr. Alceu de Campos Rodrigues, 275",
-"tel": "(11) 3045-1300",
-"site": "https://www.umani.com.br",
+"end": "Rua Doutor Alceu De Campos Rodrigues",
+"tel": "",
+"site": "",
 "insta": "",
-"fonte": "fsq",
-"fonte_horario": "site"
+"fonte": "fsq"
 },
 {
 "id": "f4e9715cfb634527c679f8025",
@@ -26580,6 +26499,34 @@
 "horario": "",
 "h24": false,
 "end": "Avenida Republica Do libano 874",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4ff31848e4b0cd045cf2b1be",
+"nome": "Union Clinic",
+"cat": "saude",
+"lat": -23.618305,
+"lon": -46.648422,
+"horario": "",
+"h24": false,
+"end": "Av.",
+"tel": "(11) 3071-2220",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
+"id": "f4fad6859e4b0bb0ada78541b",
+"nome": "VistaMed",
+"cat": "saude",
+"lat": -23.594556,
+"lon": -46.653998,
+"horario": "",
+"h24": false,
+"end": "Av. Ibirapuera, 888",
 "tel": "",
 "site": "",
 "insta": "",
@@ -26613,16 +26560,29 @@
 "insta": ""
 },
 {
-"id": "f4e41aeca1838ada3db548967",
+"id": "w1101348502",
 "nome": "Zawicor",
 "cat": "saude",
-"lat": -23.613916,
-"lon": -46.659659,
+"lat": -23.613746,
+"lon": -46.659864,
 "horario": "",
 "h24": false,
-"end": "Alameda dos Guaramomis, 1038",
-"tel": "(11) 5055-7464",
+"end": "Alameda dos Guaramomis 1038",
+"tel": "",
 "site": "",
+"insta": ""
+},
+{
+"id": "f4bd8a80911dcc928eb36f733",
+"nome": "a+ Medicina Diagnóstica",
+"cat": "saude",
+"lat": -23.606941,
+"lon": -46.653222,
+"horario": "",
+"h24": false,
+"end": "Av. Indianópolis, 922",
+"tel": "(11) 3139-8000",
+"site": "https://www.amaissaude.com.br",
 "insta": "",
 "fonte": "fsq"
 },
@@ -26651,20 +26611,6 @@
 "end": "Av. República do Líbano, 635",
 "tel": "(11) 3179-0822",
 "site": "https://www.fleury.com.br",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f4e5660481f6ecd24d0124ac6",
-"nome": "lipomed",
-"cat": "saude",
-"lat": -23.603529,
-"lon": -46.654419,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 3596-2002",
-"site": "",
 "insta": "",
 "fonte": "fsq"
 },
@@ -26849,6 +26795,20 @@
 "fonte": "fsq"
 },
 {
+"id": "f65108f44569b004c59ec356e",
+"nome": "Diblu Gelateria",
+"cat": "sorveterias",
+"lat": -23.594382,
+"lon": -46.668781,
+"horario": "",
+"h24": false,
+"end": "Rua Baltazar Da Veiga 250",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
+},
+{
 "id": "n2577768703",
 "nome": "Fredisimo",
 "cat": "sorveterias",
@@ -26890,17 +26850,18 @@
 "fonte": "fsq"
 },
 {
-"id": "w439318729",
+"id": "f66787c8c5e879a79e00b5e01",
 "nome": "Gelato Borelli",
 "cat": "sorveterias",
-"lat": -23.602885,
-"lon": -46.646836,
+"lat": -23.602776,
+"lon": -46.646877,
 "horario": "",
 "h24": false,
-"end": "",
+"end": "Av. Dr. Altino Arantes 1121",
 "tel": "",
 "site": "",
-"insta": ""
+"insta": "",
+"fonte": "fsq"
 },
 {
 "id": "n4150329893",
@@ -26996,34 +26957,6 @@
 "insta": ""
 },
 {
-"id": "f645d11e2bff75b2db7235cec",
-"nome": "San Lorenzo",
-"cat": "sorveterias",
-"lat": -23.59213,
-"lon": -46.675244,
-"horario": "",
-"h24": false,
-"end": "Rua Joao Cachoeira",
-"tel": "",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
-"id": "f5cb3a299475abd0039f2dc11",
-"nome": "Sr. Sorvete",
-"cat": "sorveterias",
-"lat": -23.592679,
-"lon": -46.675422,
-"horario": "",
-"h24": false,
-"end": "",
-"tel": "(11) 3846-5668",
-"site": "",
-"insta": "",
-"fonte": "fsq"
-},
-{
 "id": "w521403100",
 "nome": "Stuppendo",
 "cat": "sorveterias",
@@ -27035,6 +26968,20 @@
 "tel": "(11) 5093-2967",
 "site": "https://www.stuppendo.com.br",
 "insta": ""
+},
+{
+"id": "f5e306f8eeef7dd00082fa80e",
+"nome": "Tayti Gelateria",
+"cat": "sorveterias",
+"lat": -23.609213,
+"lon": -46.664074,
+"horario": "",
+"h24": false,
+"end": "alameda dos maracatins, 1133",
+"tel": "",
+"site": "",
+"insta": "",
+"fonte": "fsq"
 }
 ]
 }
