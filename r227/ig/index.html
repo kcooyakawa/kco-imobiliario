@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>227 m² · Prévia do Instagram da campanha</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="227 m² · Prévia do Instagram da campanha">
+<meta property="og:description" content="Como os anúncios vão aparecer no feed: filme, vídeos, carrosséis e posts.">
+<meta property="og:image" content="https://kcooyakawa.github.io/kco-imobiliario/r227/ig/og.jpg">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;color:#f5f5f5;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.app{max-width:470px;margin:0 auto;min-height:100vh;border-left:1px solid #1a1a1a;border-right:1px solid #1a1a1a}
+.aviso{background:#14120f;color:#c9b48a;font-size:11.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+.top b{font-size:17px}
+.perfil{display:flex;align-items:center;gap:26px;padding:6px 16px 12px}
+.av{width:86px;height:86px;border-radius:50%;padding:3px;background:conic-gradient(#b8915a,#e8d3a8,#8a6a3d,#b8915a);flex:none}
+.av div{width:100%;height:100%;border-radius:50%;background:#0d1626;border:3px solid #000;display:flex;align-items:center;justify-content:center;font-weight:200;font-size:26px;letter-spacing:-.02em}
+.av span{color:#c9a46a}
+.nums{display:flex;flex:1;justify-content:space-around;text-align:center}
+.nums b{display:block;font-size:16px}
+.nums small{font-size:13px;color:#ddd}
+.bio{padding:0 16px 12px;font-size:13.5px}
+.bio a{color:#e0f1ff}
+.acoes{display:flex;gap:6px;padding:0 16px 16px}
+.acoes a{flex:1;text-align:center;background:#262626;border-radius:8px;padding:7px 0;font-weight:600;font-size:13.5px}
+.dest{display:flex;gap:16px;padding:0 16px 14px;overflow-x:auto;scrollbar-width:none}
+.dest::-webkit-scrollbar{display:none}
+.dest button{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;flex:none}
+.dest i{width:62px;height:62px;border-radius:50%;border:1px solid #333;padding:3px;display:block}
+.dest img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.abas{display:flex;border-top:1px solid #262626}
+.abas button{flex:1;padding:11px 0;font-size:12.5px;color:#8e8e8e;border-top:1px solid transparent;margin-top:-1px}
+.abas button.on{color:#fff;border-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grid button{position:relative;aspect-ratio:4/5;overflow:hidden;background:#111}
+.grid img{width:100%;height:100%;object-fit:cover;display:block}
+.grid .ico{position:absolute;top:7px;right:7px;width:18px;height:18px;filter:drop-shadow(0 0 2px #0008)}
+.grid .views{position:absolute;left:7px;bottom:6px;font-size:12px;font-weight:600;display:flex;gap:4px;align-items:center;text-shadow:0 0 3px #000}
+.feed{display:none}
+.post{border-bottom:1px solid #1a1a1a;padding-bottom:14px}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.mini{width:32px;height:32px;border-radius:50%;background:#0d1626;border:1px solid #333;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:300}
+.mini span{color:#c9a46a}
+.ph b{font-size:13.5px;display:block}
+.ph small{font-size:11.5px;color:#a8a8a8}
+.media{position:relative;background:#000;overflow:hidden}
+.media.r{aspect-ratio:4/5}
+.media.v{aspect-ratio:9/16;max-height:78vh;margin:0 auto}
+.media video{width:100%;height:100%;object-fit:cover;display:block}
+.trilho{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.cont{position:absolute;top:12px;right:12px;background:#000a;border-radius:12px;padding:3px 9px;font-size:12px}
+.seta{position:absolute;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#fffd;color:#000;font-size:16px;display:flex;align-items:center;justify-content:center}
+.seta.e{left:10px}.seta.d{right:10px}
+.som{position:absolute;right:12px;bottom:12px;width:30px;height:30px;border-radius:50%;background:#000a;display:flex;align-items:center;justify-content:center}
+.cta{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#0d1626;font-weight:600;font-size:14px}
+.cta:active{opacity:.8}
+.pontos{display:flex;justify-content:center;gap:4px;padding:10px 0 0}
+.pontos i{width:6px;height:6px;border-radius:50%;background:#555}
+.pontos i.on{background:#3897f0}
+.barra{display:flex;gap:16px;padding:10px 14px 6px}
+.barra svg{width:24px;height:24px}
+.leg{padding:0 14px;font-size:13.5px;white-space:pre-line}
+.leg.fechada{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mais{color:#a8a8a8;padding:2px 14px;font-size:13.5px}
+.tags{color:#e0f1ff}
+/* formulário instantâneo */
+.form{position:absolute;inset:0;background:linear-gradient(#0d1626f2,#0b1220fa);display:none;flex-direction:column;justify-content:center;padding:28px 24px;gap:12px;text-align:center}
+.form.on{display:flex;animation:sobe .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.form h3{text-wrap:balance;font-weight:300;font-size:30px;letter-spacing:-.01em}
+.form h3 span{background:linear-gradient(90deg,#c9a46a,#f0dcb2,#a8824b);-webkit-background-clip:text;color:transparent;font-weight:400}
+.form p{font-size:13.5px;color:#cfd6e2;text-wrap:balance}
+.form input{width:100%;background:#ffffff10;border:1px solid #ffffff2a;border-radius:10px;padding:13px 14px;color:#fff;font-size:15px}
+.form .env{background:linear-gradient(90deg,#b8915a,#e2c58f);color:#141009;font-weight:700;border-radius:10px;padding:14px;font-size:15px}
+.form small{font-size:11px;color:#8c97a8}
+.form .rever{font-size:12.5px;color:#cfd6e2;text-decoration:underline}
+.sobre{padding:22px 18px 40px;color:#9a9a9a;font-size:12.5px;text-align:center;text-wrap:balance}
+/* visualizador */
+.vis{position:fixed;inset:0;background:#000;z-index:10;overflow-y:auto;display:none}
+.vis.on{display:block}
+.vis .fechar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:12px 14px;background:#000;font-weight:600;max-width:470px;margin:0 auto}
+.vis .in{max-width:470px;margin:0 auto}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="aviso">Simulação para apresentação · ainda não publicado</div>
+  <div class="top"><b>w3w.imoveis ✓</b><span>☰</span></div>
+
+  <div class="perfil">
+    <div class="av"><div>22<span>7</span></div></div>
+    <div class="nums">
+      <div><b id="nPosts">0</b><small>posts</small></div>
+      <div><b>1.284</b><small>seguidores</small></div>
+      <div><b>312</b><small>seguindo</small></div>
+    </div>
+  </div>
+  <div class="bio">
+    <b>W3W Imóveis</b><br>
+    Curadoria imobiliária de alto padrão em São Paulo.<br>
+    227 m² ao lado do parque · visita privada<br>
+    <a href="https://kcooyakawa.github.io/kco-imobiliario/r227/" target="_blank">kcooyakawa.github.io/kco-imobiliario/r227</a>
+  </div>
+  <div class="acoes">
+    <a href="https://kcooyakawa.github.io/kco-imobiliario/r227/" target="_blank">Ver apartamento</a>
+    <a href="https://wa.me/5511978786777?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20apartamento%20de%20227%20m%C2%B2." target="_blank">WhatsApp</a>
+  </div>
+  <div class="dest" id="dest"></div>
+
+  <div class="abas">
+    <button class="on" data-aba="grid">Grade</button>
+    <button data-aba="feed">Como anúncio no feed</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="feed" id="feed"></div>
+  <div class="sobre">Filme, vídeos e carrosséis com as legendas que vão no ar. Os vídeos terminam no formulário, e os carrosséis e posts levam para a landing page.</div>
+</div>
+
+<div class="vis" id="vis">
+  <div class="fechar"><button id="fechar">←</button>Publicação</div>
+  <div class="in" id="visIn"></div>
+</div>
+
+<script>
+const LP="https://kcooyakawa.github.io/kco-imobiliario/r227/";
+const TAGS="\n\n#altopadrao #apartamentodeluxo #imoveissp #zonasulsp #morarbem #prontoparamorar";
+const posts=[
+ {id:"filme",tipo:"video",src:"f.mp4",capa:"capa.jpg",views:"18,4 mil",cta:"Agendar visita privada",
+  leg:"Descubra um apartamento de 227 m², pronto para morar, ao lado do parque.\n\nTrês suítes, quatro vagas, hall privativo e serviços de hotel quando você quiser. Tudo a poucos minutos das maiores empresas de São Paulo.\n\nÉ uma unidade única, e a visita é privada, com hora marcada.\nToque em Agendar visita e receba a planta e o tour completo."},
+ {id:"decorado",tipo:"video",src:"d.mp4",capa:"d.jpg",views:"9.870",cta:"Receber o tour completo",
+  leg:"Conheça o decorado e imagine a sua vida aqui.\n\nLiving amplo com luz natural o dia todo, cozinha integrada e suítes com closet. O apartamento à venda tem 227 m² e está pronto para receber o seu projeto.\n\nImagens do apartamento decorado.\nPeça a planta e agende sua visita privada."},
+ {id:"tour",tipo:"video",src:"t.mp4",capa:"t.jpg",views:"7.215",cta:"Quero ver pessoalmente",
+  leg:"Hoje ele está assim. Olha como pode ficar.\n\nO 227 m² está pronto para morar e esperando a sua assinatura: três suítes, living integrado à varanda e espaço de sobra para a família.\n\nAs imagens mobiliadas são uma sugestão de decoração.\nAgende sua visita privada."},
+ {id:"apto",tipo:"car",fotos:"abcdefg".split("").map(l=>"c/carrossel-apartamento-"+l+".jpg"),cta:"Saiba mais",
+  leg:"227 m² ao lado do parque. Arraste e conheça cada ambiente.\n\n→ Living com luz natural o dia todo\n→ Cozinha integrada, pronta para o dia a dia\n→ Três suítes, cada uma com o seu espaço\n→ Kit conforto: persianas automatizadas, tomadas USB e infraestrutura para ar e toalheiro aquecido\n→ Piscina coberta e espaço gourmet\n\nUnidade única, pronta para morar. Toque em Saiba mais e veja o apartamento completo."},
+ {id:"dia",tipo:"car",fotos:"abcdefg".split("").map(l=>"c/carrossel-um-dia-"+l+".jpg"),cta:"Saiba mais",
+  leg:"Um dia no 227 m².\n\nO dia começa com vista para o verde. O café sai sem pressa. O escritório fica a minutos, e no fim da tarde dá tempo de chegar em casa e aproveitar quem importa. À noite, a casa cheia de amigos.\n\nMorar perto de tudo muda a sua rotina.\nToque em Saiba mais e agende sua visita privada."},
+ {id:"pay",tipo:"img",fotos:["c/post-pay-per-use-a.jpg"],cta:"Saiba mais",
+  leg:"Serviços de hotel dentro de casa.\n\nServiços pay per use para quando você quiser: você usa e paga só pelo que usar. Praticidade de hotel no seu apartamento de 227 m².\n\nToque em Saiba mais e conheça o apartamento."},
+ {id:"vacuo",tipo:"img",fotos:["c/post-coleta-a-vacuo-a.jpg"],cta:"Saiba mais",
+  leg:"Sem lixo no corredor. Nunca.\n\nO lixo sai do seu andar por uma rede de tubulações a vácuo. Sem acúmulo, sem cheiro e sem carrinho. É o tipo de detalhe que faz diferença todos os dias.\n\nToque em Saiba mais e veja o que mais o 227 m² oferece."},
+ {id:"local",tipo:"img",fotos:["c/post-localizacao-a.jpg"],cta:"Saiba mais",
+  leg:"Parque, shopping e escritórios a poucos minutos.\n\nUma das regiões que mais crescem na Zona Sul, com o verde ao lado e o melhor da cidade por perto. Menos trânsito, mais tempo para você.\n\nO endereço é informado no atendimento. Toque em Saiba mais e agende sua visita privada."}
+];
+const ord=["filme","apto","pay","decorado","dia","vacuo","tour","local"].map(i=>posts.find(p=>p.id===i));
+document.getElementById("nPosts").textContent=posts.length;
+
+const ico={
+ video:'<svg class="ico" viewBox="0 0 24 24" fill="#fff"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm6 6v6l5-3-5-3Z"/></svg>',
+ car:'<svg class="ico" viewBox="0 0 24 24" fill="#fff"><path d="M7 3h13a1 1 0 0 1 1 1v13h-2V5H7V3Zm-3 4h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/></svg>'
+};
+const grid=document.getElementById("grid");
+ord.forEach(p=>{
+  const b=document.createElement("button");
+  b.innerHTML=`<img src="${p.capa||p.fotos[0]}" loading="lazy" alt="">${ico[p.tipo]||""}${p.views?`<span class="views">▶ ${p.views}</span>`:""}`;
+  b.onclick=()=>abrir(p);grid.appendChild(b);
+});
+const dest=document.getElementById("dest");
+[["Filme","capa.jpg","filme"],["Decorado","d.jpg","decorado"],["Ambientes","c/carrossel-apartamento-b.jpg","apto"],["Rotina","c/carrossel-um-dia-b.jpg","dia"],["Serviços","c/post-pay-per-use-a.jpg","pay"]]
+.forEach(([n,img,id])=>{const b=document.createElement("button");b.innerHTML=`<i><img src="${img}" alt=""></i>${n}`;b.onclick=()=>abrir(posts.find(p=>p.id===id));dest.appendChild(b)});
+
+function montar(p,anuncio){
+  const el=document.createElement("article");el.className="post";
+  const head=`<div class="ph"><div class="mini">22<span>7</span></div><div><b>w3w.imoveis</b><small>${anuncio?"Patrocinado":"São Paulo"}</small></div></div>`;
+  let media="";
+  if(p.tipo==="video"){
+    media=`<div class="media v"><video src="${p.src}" poster="${p.capa}" playsinline muted preload="metadata"></video>
+      <button class="som">🔇</button>
+      <div class="form">
+        <h3><span>227 m²</span> ao lado do parque</h3>
+        <p>Atendimento individual com especialista. Endereço sob consulta.</p>
+        <input placeholder="Nome completo" autocomplete="off">
+        <input placeholder="WhatsApp" inputmode="tel" autocomplete="off">
+        <a class="env" href="${LP}#contato" target="_blank">Enviar</a>
+        <small>Ao enviar, você vai para a página do apartamento.</small>
+        <button class="rever">Assistir de novo</button>
+      </div></div>`;
+  }else{
+    const n=p.fotos.length;
+    media=`<div class="media r"><div class="trilho">${p.fotos.map(f=>`<img src="${f}" loading="lazy" alt="">`).join("")}</div>
+      ${n>1?`<span class="cont">1/${n}</span><button class="seta e" hidden>‹</button><button class="seta d">›</button>`:""}</div>`;
+  }
+  el.innerHTML=head+media+
+   `<a class="cta" href="${p.tipo==="video"?"#":LP}" ${p.tipo==="video"?"data-form":'target="_blank"'}>${p.cta}<span>›</span></a>`+
+   (p.fotos&&p.fotos.length>1?`<div class="pontos">${p.fotos.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div>`:"")+
+   `<div class="barra"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="m21 3-9.5 9.5M21 3l-6.5 18-3-8.5L3 9.5 21 3Z"/></svg></div>`+
+   `<div class="leg fechada"><b>w3w.imoveis</b> ${p.leg}<span class="tags">${TAGS}</span></div><button class="mais">mais</button>`;
+  // legenda
+  const leg=el.querySelector(".leg"),mais=el.querySelector(".mais");
+  mais.onclick=()=>{leg.classList.toggle("fechada");mais.textContent=leg.classList.contains("fechada")?"mais":"menos"};
+  // carrossel
+  const tr=el.querySelector(".trilho");
+  if(tr&&p.fotos.length>1){
+    const cont=el.querySelector(".cont"),pts=el.querySelectorAll(".pontos i"),e=el.querySelector(".seta.e"),d=el.querySelector(".seta.d");
+    const at=()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);cont.textContent=(i+1)+"/"+p.fotos.length;pts.forEach((x,j)=>x.classList.toggle("on",j===i));e.hidden=i===0;d.hidden=i===p.fotos.length-1};
+    tr.addEventListener("scroll",at,{passive:true});
+    e.onclick=()=>tr.scrollBy({left:-tr.clientWidth,behavior:"smooth"});
+    d.onclick=()=>tr.scrollBy({left:tr.clientWidth,behavior:"smooth"});
+  }
+  // vídeo + formulário no fim
+  const v=el.querySelector("video");
+  if(v){
+    const f=el.querySelector(".form"),s=el.querySelector(".som");
+    v.onclick=()=>v.paused?v.play():v.pause();
+    s.onclick=()=>{v.muted=!v.muted;s.textContent=v.muted?"🔇":"🔊"};
+    v.onended=()=>f.classList.add("on");
+    el.querySelector("[data-form]").onclick=ev=>{ev.preventDefault();v.pause();f.classList.add("on")};
+    el.querySelector(".rever").onclick=()=>{f.classList.remove("on");v.currentTime=0;v.play()};
+    new IntersectionObserver(es=>es.forEach(x=>{if(f.classList.contains("on"))return;x.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.6}).observe(v);
+  }
+  return el;
+}
+const feed=document.getElementById("feed");
+ord.forEach(p=>feed.appendChild(montar(p,true)));
+
+const vis=document.getElementById("vis"),visIn=document.getElementById("visIn");
+function abrir(p){visIn.innerHTML="";visIn.appendChild(montar(p,false));vis.classList.add("on");vis.scrollTop=0;document.body.style.overflow="hidden"}
+document.getElementById("fechar").onclick=()=>{vis.classList.remove("on");visIn.innerHTML="";document.body.style.overflow=""};
+
+document.querySelectorAll(".abas button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".abas button").forEach(x=>x.classList.toggle("on",x===b));
+  const g=b.dataset.aba==="grid";grid.style.display=g?"grid":"none";feed.style.display=g?"none":"block";
+  if(g)feed.querySelectorAll("video").forEach(v=>v.pause());
+});
+</script>
+</body>
+</html>
