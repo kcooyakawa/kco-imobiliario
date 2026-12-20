@@ -59,6 +59,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cont{position:absolute;top:12px;right:12px;background:#000a;border-radius:12px;padding:3px 9px;font-size:12px}
 .seta{position:absolute;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#fffd;color:#000;font-size:16px;display:flex;align-items:center;justify-content:center}
 .seta.e{left:10px}.seta.d{right:10px}
+.dica{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#000b;border-radius:16px;padding:6px 12px;font-size:12.5px;white-space:nowrap;pointer-events:none}
 .som{position:absolute;right:12px;bottom:12px;width:30px;height:30px;border-radius:50%;background:#000a;display:flex;align-items:center;justify-content:center}
 .cta{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#0d1626;font-weight:600;font-size:14px}
 .cta:active{opacity:.8}
@@ -136,6 +137,7 @@ function liberar(){if(!window.SOM)return;document.querySelectorAll('video').forE
 ['pointerdown','touchend','keydown','click'].forEach(ev=>document.addEventListener(ev,liberar,{capture:true,passive:true}));
 </script>
 <script>
+let SOM=false;
 const LP="https://kcooyakawa.github.io/kco-imobiliario/r227/v3/";
 const TAGS="\n\n#altopadrao #apartamentodeluxo #imoveissp #zonasulsp #morarbem #prontoparamorar";
 const posts=[
