@@ -130,6 +130,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </div>
 
 <script>
+window.SOM=true;
+function tocar(v,s){document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()});v.muted=!window.SOM;v.play().then(()=>{if(s)s.textContent=v.muted?"🔇":"🔊"}).catch(()=>{v.muted=true;if(s)s.textContent="🔇";v.play().catch(()=>{})})}
+function liberar(){if(!window.SOM)return;document.querySelectorAll('video').forEach(v=>{if(!v.paused){v.muted=false;const b=v.parentElement.querySelector('.som');if(b)b.textContent="🔊"}})}
+['pointerdown','touchend','keydown','click'].forEach(ev=>document.addEventListener(ev,liberar,{capture:true,passive:true}));
+</script>
+<script>
 const LP="https://kcooyakawa.github.io/kco-imobiliario/r227/v3/";
 const TAGS="\n\n#altopadrao #apartamentodeluxo #imoveissp #zonasulsp #morarbem #prontoparamorar";
 const posts=[
@@ -172,8 +178,8 @@ function montar(p,anuncio){
   const head=`<div class="ph"><div class="mini">22<span>7</span></div><div><b>w3w.imoveis</b><small>${anuncio?"Patrocinado":"São Paulo"}</small></div></div>`;
   let media="";
   if(p.tipo==="video"){
-    media=`<div class="media v"><video src="${p.src}" poster="${p.capa}" playsinline muted preload="metadata"></video>
-      <button class="som">🔇</button>
+    media=`<div class="media v"><video src="${p.src}" poster="${p.capa}" playsinline autoplay preload="metadata"></video>
+      <button class="som">🔊</button>
       <div class="form">
         <h3><span>227 m²</span> ao lado do parque</h3>
         <p>Atendimento individual com especialista. Endereço sob consulta.</p>
@@ -210,11 +216,11 @@ function montar(p,anuncio){
   if(v){
     const f=el.querySelector(".form"),s=el.querySelector(".som");
     v.onclick=()=>v.paused?v.play():v.pause();
-    s.onclick=()=>{v.muted=!v.muted;s.textContent=v.muted?"🔇":"🔊"};
+    s.onclick=e=>{e.stopPropagation();v.muted=!v.muted;window.SOM=!v.muted;s.textContent=v.muted?"🔇":"🔊"};
     v.onended=()=>f.classList.add("on");
     el.querySelector("[data-form]").onclick=ev=>{ev.preventDefault();v.pause();f.classList.add("on")};
     el.querySelector(".rever").onclick=()=>{f.classList.remove("on");v.currentTime=0;v.play()};
-    new IntersectionObserver(es=>es.forEach(x=>{if(f.classList.contains("on"))return;x.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.6}).observe(v);
+    new IntersectionObserver(es=>es.forEach(x=>{if(f.classList.contains("on"))return;x.isIntersecting?tocar(v,s):v.pause()}),{threshold:.6}).observe(v);
   }
   return el;
 }
