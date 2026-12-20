@@ -57,6 +57,7 @@ h2{font-size:clamp(40px,5.4vw,84px)}
 @keyframes zm{to{transform:scale(1)}}
 .hero .vd::after{content:"";position:absolute;inset:0;background:none}
 @media(max-width:900px){.hero{grid-template-columns:1fr;position:relative}.hero .vd{position:absolute;inset:0;min-height:0}.hero .vd::after{background:linear-gradient(180deg,rgba(10,9,8,.88) 0%,rgba(10,9,8,.7) 50%,rgba(10,9,8,.35) 78%,rgba(10,9,8,.85) 100%)}.hero .tx{position:relative;z-index:1;padding:120px 22px 34px;min-height:100svh}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
+.fs{background:var(--dk);padding:56px 0;box-shadow:inset 0 1px 0 #253145}.facts.fx{margin-top:0;padding-top:0}
 /* sections */
 section{position:relative}
 .ap{padding:clamp(110px,13vw,200px) 0;background:var(--iv);color:var(--dk)}.ap .lead{color:var(--mut2)}
@@ -183,17 +184,17 @@ h2.sw .w2{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom
   <div class="tx">
     <p class="kick">Zona Sul · São Paulo</p>
     <h1><span class="ln"><span>Viver no alto,</span></span><span class="ln"><span class="gr">com tudo</span></span><span class="ln"><span class="gr">ao alcance.</span></span></h1>
-    <p class="lead">Apartamento de <strong class="hl">227 m²</strong> em andar alto, com três suítes, hall privativo e quatro vagas demarcadas, a poucos passos das sedes das maiores empresas da cidade.</p>
-    <div class="cta"><a class="btn" href="#contato">Agendar visita</a><a class="btn line" href="#tour">Assistir ao tour</a></div>
-    <div class="facts">
+    <p class="lead">Três suítes e hall privativo, ao lado do parque.</p>
+    <div class="cta"><a class="btn" href="#contato">Agendar visita</a></div>
+  </div>
+  <div class="vd" id="sl"><video class="hv" autoplay muted loop playsinline preload="auto" poster="media/sol.jpg" aria-label="Sol entrando no living"><source src="media/sol.mp4" type="video/mp4"></video></div>
+</header>
+<section class="fs"><div class="w"><div class="facts fx">
       <div><b class="gr">227 m²</b><span>de área privativa</span></div>
       <div><b>3 suítes</b><span>master com banheiros Sr. e Sra.</span></div>
       <div><b>4 vagas</b><span>demarcadas, com depósito</span></div>
       <div><b>Andar alto</b><span>vista aberta da cidade</span></div>
-    </div>
-  </div>
-  <div class="vd" id="sl"><video class="hv" autoplay muted loop playsinline preload="auto" poster="media/hero.jpg" aria-label="O apartamento: living com sol, casal na sala e jantar em família"><source src="media/hero.mp4" type="video/mp4"></video></div>
-</header>
+    </div></div></section>
 
 <section class="ap" id="apartamento"><div class="w">
   <div class="aph">
@@ -279,11 +280,10 @@ h2.sw .w2{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom
 <section class="mo" id="momentos"><div class="w rv"><p class="kick">Momentos</p><h2 class="sw ob" style="max-width:11em"><span class="w2"><span>A</span></span> <span class="w2"><span>casa</span></span> <span class="w2"><span>em</span></span> <span class="w2"><span><span class="gr">movimento.</span></span></span></h2></div>
   <div class="w mog">
     <figure class="rv"><video muted loop playsinline preload="none" poster="media/persiana.jpg"><source src="media/persiana.mp4" type="video/mp4"></video><figcaption>Kit conforto<span>Persianas automatizadas</span></figcaption></figure>
-    <figure class="rv d1"><video muted loop playsinline preload="none" poster="media/lounge.jpg"><source src="media/lounge.mp4" type="video/mp4"></video><figcaption>Conveniência de hotel<span>Serviços pay per use</span></figcaption></figure>
-    <figure class="rv d2"><video muted loop playsinline preload="none" poster="media/gourmet.jpg"><source src="media/gourmet.mp4" type="video/mp4"></video><figcaption>Para receber<span>Espaço gourmet</span></figcaption></figure>
+    <figure class="rv d1"><video muted loop playsinline preload="none" poster="media/sol.jpg"><source src="media/sol.mp4" type="video/mp4"></video><figcaption>Living<span>Luz natural o dia todo</span></figcaption></figure>
+    <figure class="rv d2"><video muted loop playsinline preload="none" poster="media/piscina-v.jpg"><source src="media/piscina-v.mp4" type="video/mp4"></video><figcaption>Lazer<span>Piscina coberta com raia</span></figcaption></figure>
     <figure class="rv d3"><video muted loop playsinline preload="none" poster="media/escada.jpg"><source src="media/escada.mp4" type="video/mp4"></video><figcaption>Arquitetura premiada<span>Escada helicoidal</span></figcaption></figure>
   </div>
-  <p class="w mon">Cenas ilustrativas com pessoas criadas a partir de fotos reais dos ambientes.</p>
 </section>
 
 <section class="lz" id="lazer"><div class="w lzh rv"><div><p class="kick">Lazer completo</p><h2 class="sw ob"><span class="w2"><span>Um</span></span> <span class="w2"><span>clube</span></span> <span class="w2"><span>inteiro,</span></span> <span class="w2"><span>sem</span></span> <span class="w2"><span>sair</span></span> <span class="w2"><span>de</span></span> <span class="w2"><span>casa.</span></span></h2></div><div class="arr"><button type="button" data-c="car" data-d="-1" aria-label="Anterior">←</button><button type="button" data-c="car" data-d="1" aria-label="Próximo">→</button></div></div>
@@ -301,7 +301,7 @@ h2.sw .w2{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom
     <figure><div class="im clip"><img src="../img/lz-estudio.webp" alt="Estúdio de dança e pilates" loading="lazy"></div><figcaption>Estúdio<span>Pilates, yoga e dança</span></figcaption></figure>
     <figure><div class="im clip"><img src="../img/lz-kids.webp" alt="Brinquedoteca" loading="lazy"></div><figcaption>Brinquedoteca<span>Para os pequenos</span></figcaption></figure>
   </div>
-  <div class="w"><p class="ilus">Fotos reais das áreas comuns, entregues equipadas e decoradas. Piscina e spa em perspectiva ilustrativa.</p></div>
+  
 </section>
 
 <section class="sv" id="servicos"><div class="w">
