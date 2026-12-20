@@ -343,7 +343,7 @@ document.querySelectorAll('.arr button').forEach(b=>b.addEventListener('click',(
 const pv=document.getElementById('pv'),pvz=document.getElementById('pvz');let lastF;
 const pvo=()=>{lastF=document.activeElement;pv.classList.add('on');pv.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('pvc').focus()};
 const pvx=()=>{pv.classList.remove('on','z');pvz.textContent='Ampliar';pv.setAttribute('aria-hidden','true');document.body.style.overflow='';lastF&&lastF.focus()};
-document.getElementById('plbtn').addEventListener('click',pvo);document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));const f='img/'+b.dataset.p+'.webp';document.getElementById('plim').src=f;document.getElementById('pvim').src=f}));document.getElementById('pvc').addEventListener('click',pvx);pvz.addEventListener('click',()=>{pvz.textContent=pv.classList.toggle('z')?'Reduzir':'Ampliar'});
+document.getElementById('plbtn').addEventListener('click',pvo);document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));const f='../img/'+b.dataset.p+'.webp';document.getElementById('plim').src=f;document.getElementById('pvim').src=f}));document.getElementById('pvc').addEventListener('click',pvx);pvz.addEventListener('click',()=>{pvz.textContent=pv.classList.toggle('z')?'Reduzir':'Ampliar'});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(pv.classList.contains('on'))pvx();else tm(false)});
 // formulário
 const CFG={whats:'5511978786777',sheet:'SHEET_URL'};
