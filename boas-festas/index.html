@@ -18,7 +18,7 @@ html,body{height:100%;background:#050913;overflow:hidden;color:#fff}
 body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .fill{position:fixed;inset:-40px;background:url(globo.jpg) center/cover;filter:blur(30px) brightness(.55)}
 .stage{position:fixed;left:50%;top:50%;height:min(100dvh,177.78vw);aspect-ratio:9/16;transform:translate(-50%,-50%);overflow:hidden;container-type:size}
-.scene{position:absolute;inset:0;transform-origin:50% 45%;animation:push 34s cubic-bezier(.2,.7,.2,1) forwards}
+.scene{position:absolute;inset:0;transform-origin:50% 45%;animation:push 26s cubic-bezier(.2,.7,.2,1) forwards}
 .par{position:absolute;inset:-3%;will-change:transform}
 .photo{position:absolute;inset:0;background:url(globo.jpg) center/cover}
 #fg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;will-change:transform}
@@ -32,8 +32,8 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 @keyframes glint{to{transform:translateX(80%)}}
 .line{position:absolute;left:9%;right:9%;top:50%;transform:translateY(-50%);text-align:center;text-wrap:balance;opacity:0;transition:opacity 1.2s ease,filter 1.2s ease}
 .line.on,.line.out{opacity:1}
-.line.out{opacity:0;filter:blur(10px);transition:opacity 1s ease,filter 1s ease,transform 1.2s ease;transform:translateY(-50%) scale(1.06)}
-.line .c{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(.45em) scale(.9);transition:opacity .9s ease,filter 1s ease,transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*38ms)}
+.line.out{opacity:0;filter:blur(12px);transition:opacity 1.1s cubic-bezier(.4,0,.2,1),filter 1.1s ease,transform 1.4s cubic-bezier(.4,0,.2,1);transform:translateY(-50%) scale(1.06)}
+.line .c{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(.45em) scale(.9);transition:opacity 1.1s cubic-bezier(.22,1,.36,1),filter 1.3s cubic-bezier(.22,1,.36,1),transform 1.5s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i)*30ms)}
 .line.on .c{opacity:1;filter:blur(0);transform:none}
 .line .w{display:inline-block;white-space:nowrap}
 .line .base{color:#dfe6f1;filter:drop-shadow(0 2px 10px rgba(4,10,24,.7))}
@@ -92,7 +92,7 @@ function split(el){let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nod
 /* fundo: céu com neve suave */
 const bg=$('bg'),bx=bg.getContext('2d');let W,H,dpr=Math.min(devicePixelRatio||1,2),flakes=[];
 function rs(){const R=bg.getBoundingClientRect();W=R.width;H=R.height;bg.width=W*dpr;bg.height=H*dpr;bx.setTransform(dpr,0,0,dpr,0,0);
- flakes=Array.from({length:Math.round(W*H/7000)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,s:Math.random()*.35+.12,o:Math.random()*.5+.15,p:Math.random()*6}));}
+ flakes=Array.from({length:Math.round(W*H/3500)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,s:Math.random()*.35+.12,o:Math.random()*.5+.15,p:Math.random()*6}));}
 const fg=$('fg'),fx=fg.getContext('2d');let bok=[];
 function rsF(){fg.width=W*dpr;fg.height=H*dpr;fx.setTransform(dpr,0,0,dpr,0,0);bok=Array.from({length:14},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*10+5,s:Math.random()*.9+.6,o:Math.random()*.25+.12,p:Math.random()*6}))}
 addEventListener('resize',()=>{rs();rsF();rsSnow()});rs();rsF();
@@ -102,11 +102,11 @@ const sc=$('snow'),sx=sc.getContext('2d');let S,parts=[];
 function rsSnow(){const r=sc.getBoundingClientRect();S=r.width;sc.width=S*dpr;sc.height=S*dpr;sx.setTransform(dpr,0,0,dpr,0,0)}
 rsSnow();
 const spr=document.createElement('canvas');spr.width=spr.height=32;{const c=spr.getContext('2d'),g=c.createRadialGradient(16,16,0,16,16,16);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.85)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;c.fillRect(0,0,32,32)}
-let launchT=0;
-function seed(){parts=Array.from({length:3800},()=>{const x=.1+Math.random()*.8,soft=Math.random()<.18;return{x,y:.88+Math.random()*.03,vx:0,vy:0,r:soft?Math.random()*5+3:(Math.random()<.15?Math.random()*1.8+1.4:Math.random()*1.1+.4),o:soft?Math.random()*.18+.06:Math.random()*.5+.5,soft,d:0,live:false}})}
+let launchT=0,swirlT=0;
+function seed(){parts=Array.from({length:5200},()=>{const x=.1+Math.random()*.8,soft=Math.random()<.18;return{x,y:.88+Math.random()*.03,vx:0,vy:0,r:soft?Math.random()*5+3:(Math.random()<.15?Math.random()*1.8+1.4:Math.random()*1.1+.4),o:soft?Math.random()*.18+.06:Math.random()*.5+.5,soft,d:0,live:false}})}
 seed();let swirl=0;
 /* explosão: a neve sobe em pluma a partir do canto inferior esquerdo e gira pela bola */
-function explode(k=1){launchT=performance.now();parts.forEach(p=>{p.d=(k>=1?(p.x-.1)*900:0)+Math.random()*(k>=1?260:120);p.k=k;p.live=false});swirl=k>=1?2.2:.9*k}
+function explode(k=1){launchT=performance.now();parts.forEach(p=>{p.d=(k>=1?(p.x-.1)*650:0)+Math.random()*(k>=1?220:500);p.k=k;if(k>=1)p.live=false});swirlT=k>=1?2.4:Math.max(swirl,.9*k)}
 function shake(k){explode(k)}
 let last=performance.now(),mx=0,my=0,tx=0,ty=0;const par=$('par'),msg=$('msg');
 addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*2;my=(e.clientY/innerHeight-.5)*2});
@@ -119,13 +119,13 @@ function frame(now){const dt=Math.min(50,now-last)/16.7;last=now;
  /* parallax */
  tx+=(mx-tx)*.05;ty+=(my-ty)*.05;const ax=tx+Math.sin(now/5200)*.35,ay=ty+Math.cos(now/6400)*.25;
  par.style.transform=`translate3d(${ax*-1.2}%,${ay*-.9}%,0)`;bg.style.transform=`translate3d(${ax*-.5}%,${ay*-.4}%,0)`;fg.style.transform=`translate3d(${ax*-3.2}%,${ay*-2.4}%,0)`;
- sx.clearRect(0,0,S,S);swirl*=Math.pow(.9955,dt);const el=now-launchT;
+ sx.clearRect(0,0,S,S);swirlT*=Math.pow(.9955,dt);swirl+=(swirlT-swirl)*Math.min(1,.08*dt);const el=now-launchT;
  for(const p of parts){
-  if(!p.live&&p.k&&el>p.d){p.live=true;const k=p.k;p.vy=-(.03+Math.random()*.045)*Math.min(k,1.2);p.vx=(.006+Math.random()*.016)*Math.min(k,1.2)*(k>=1?1:(Math.random()-.5)*2);p.k=0}
+  if(p.k&&el>p.d){const k=p.k;if(k>=1){p.live=true;p.vy=-(.03+Math.random()*.045)*1.15;p.vx=(.006+Math.random()*.016)*1.15}else if(!p.live&&Math.random()<.55){p.live=true;p.vy=-(.012+Math.random()*.02)*k*1.6;p.vx=(Math.random()-.5)*.012*k}p.k=0}
   if(p.live){const dx=p.x-.5,dy=p.y-.5;
    p.vx+=(-dy*.0016*swirl)*dt;p.vy+=(dx*.0016*swirl)*dt+.00008*dt;
    const dr=Math.pow(.978,dt);p.vx*=dr;p.vy*=dr;
-   if(swirl<.35){p.vy=Math.min(p.vy,.0007+p.r*.00012);p.vx+=Math.sin(now/900+p.r*9)*.00003*dt}
+   if(swirl<.35){p.vy+=(Math.min(p.vy,.0007+p.r*.00012)-p.vy)*.04*dt;p.vx+=Math.sin(now/900+p.r*9)*.00003*dt}
    p.x+=p.vx*dt;p.y+=p.vy*dt;
    const d=Math.hypot(p.x-.5,p.y-.5);if(d>.47){const nx=(p.x-.5)/d,ny=(p.y-.5)/d,dot=p.vx*nx+p.vy*ny;p.x=.5+nx*.47;p.y=.5+ny*.47;if(dot>0){p.vx-=1.6*dot*nx;p.vy-=1.6*dot*ny}}
    if(p.y>.89){p.y=.89;p.vy=0;p.vx=0;p.live=false}}
@@ -142,11 +142,11 @@ function show(id){$(id).classList.remove('out');$(id).classList.add('on');const 
 function hide(id){$(id).classList.add('out');setTimeout(()=>$(id).classList.remove('on','out'),1200)}
 function play(){timers.forEach(clearTimeout);timers=[];L.forEach(i=>$(i).classList.remove('on','out'));$('replay').classList.remove('on');
  const sc=document.querySelector('.scene');sc.style.animation='none';void sc.offsetWidth;sc.style.animation='';
- seed();setTimeout(()=>{shake(1.4);gust=1},250);
+ seed();setTimeout(()=>{shake(1.4);gust=1},80);
  const at=(ms,fn)=>timers.push(setTimeout(fn,ms));
- [['l1',3400,8600],['l2',9800,15200],['l3',16600,21800],['l4',23200,27600],['l5',29000,null]].forEach(([id,a,b])=>{at(a,()=>show(id));if(b)at(b,()=>hide(id))});
- at(8900,()=>{shake(.45);gust=.5});at(15500,()=>{shake(.4);gust=.4});at(22000,()=>{shake(.45);gust=.5});at(27900,()=>{shake(.8);gust=.8});
- at(34000,()=>$('replay').classList.add('on'))}
+ [['l1',1500,6600],['l2',7600,12800],['l3',13800,18900],['l4',19900,24200],['l5',25200,null]].forEach(([id,a,b])=>{at(a,()=>show(id));if(b)at(b,()=>hide(id))});
+ at(6900,()=>{shake(.45);gust=.5});at(13100,()=>{shake(.4);gust=.4});at(19200,()=>{shake(.45);gust=.5});at(24500,()=>{shake(.8);gust=.8});
+ at(30000,()=>$('replay').classList.add('on'))}
 $('gate').onclick=()=>{$('gate').classList.add('off');$('snd').style.display='block';try{music()}catch(e){}play()};
 $('replay').onclick=()=>{music();play()};
 </script>
