@@ -140,6 +140,7 @@ section{position:relative}
 .form input,.form select{font:400 17px var(--f);padding:14px 14px;border:0;background:#fff;color:var(--dk);border-radius:0;box-shadow:inset 0 0 0 1px #d4ccbf;width:100%}
 .form input:focus,.form select:focus{outline:2px solid var(--bz);outline-offset:0}
 .form .lgpd{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45}.form .lgpd input{width:18px;height:18px;flex:none;margin-top:1px}
+.form .seg,.form .lgpd{text-wrap:balance}
 .form .seg{font-size:13px;line-height:1.45;color:var(--mut2);margin-top:-4px}.err{color:#a23b2a;font-size:14px;min-height:0}
 .ok{display:none;background:var(--iv);color:var(--dk);padding:clamp(28px,3vw,44px)}.ok.on{display:block}.ok h3{font-size:30px;font-weight:300}.ok p{color:var(--mut2);margin:12px 0 24px}
 @media(max-width:900px){.ctg{grid-template-columns:1fr}.form,.ok{margin:0 -22px}}
@@ -319,8 +320,10 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
       <label>WhatsApp<input name="whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required></label>
       <label>E-mail<input name="email" type="email" autocomplete="email"></label>
       <label>Melhor horário para contato<select name="horario"><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Qualquer horário</option></select></label>
+      <label>Quando pretende comprar?<select name="prazo" required><option value="">Selecione</option><option>Agora</option><option>Em até 3 meses</option><option>Em até 6 meses</option><option>Estou pesquisando</option></select></label>
+      <label>Como pretende comprar?<select name="pagto" required><option value="">Selecione</option><option>Recursos próprios</option><option>Financiamento</option><option>Venda de outro imóvel</option><option>Ainda não sei</option></select></label>
       <label class="lgpd"><input type="checkbox" name="lgpd" required>Autorizo o contato da W3W sobre este imóvel por WhatsApp, telefone ou e-mail.</label>
-      <p class="seg">Seus dados estão seguros conosco. Utilizamos suas informações apenas para agendar seu atendimento exclusivo, sem compartilhamento com terceiros e sem spam.</p>
+      <p class="seg">Seus dados estão seguros conosco. Utilizamos suas informações apenas para agendar e preparar seu atendimento, sem compartilhamento com terceiros e sem spam.</p>
       <p class="err" role="alert"></p>
       <button class="btn" type="submit">Enviar</button>
     </form>
@@ -354,13 +357,13 @@ const CFG={whats:'5511978786777',sheet:'SHEET_URL'};
 const qs=new URLSearchParams(location.search);const utm=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(k=>qs.get(k)?k+'='+qs.get(k):'').filter(Boolean).join('&');
 document.querySelectorAll('.fwrap').forEach(w=>{const f=w.querySelector('form'),err=w.querySelector('.err'),sb=f.querySelector('button');
  f.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';const d=new FormData(f);const nome=(d.get('nome')||'').trim(),whats=(d.get('whats')||'').replace(/\D/g,'');
-  if(nome.length<2){err.textContent='Informe seu nome.';return}if(whats.length<10){err.textContent='Informe um WhatsApp com DDD.';return}if(!d.get('lgpd')){err.textContent='Marque a autorização de contato para continuar.';return}
-  const lead={data:new Date().toLocaleString('pt-BR'),nome,whats,email:d.get('email')||'',metragem:'227 m² · 3 suítes',quer:'Visita',horario:d.get('horario'),origem:utm||'direto',pagina:'r227'};
+  if(nome.length<2){err.textContent='Informe seu nome.';return}if(whats.length<10){err.textContent='Informe um WhatsApp com DDD.';return}if(!d.get('prazo')){err.textContent='Escolha quando pretende comprar.';return}if(!d.get('pagto')){err.textContent='Escolha como pretende comprar.';return}if(!d.get('lgpd')){err.textContent='Marque a autorização de contato para continuar.';return}
+  const lead={data:new Date().toLocaleString('pt-BR'),nome,whats,email:d.get('email')||'',metragem:'227 m² · 3 suítes',quer:'Visita',horario:d.get('horario'),prazo:d.get('prazo'),pagto:d.get('pagto'),origem:utm||'direto',pagina:'r227'};
   sb.disabled=true;sb.textContent='Enviando…';
-  let salvo=false;const fd=new URLSearchParams({'entry.2032610334':lead.nome,'entry.1536070902':lead.whats,'entry.2062376268':lead.email,'entry.1445957611':lead.horario||'','entry.663371366':lead.origem,'entry.1849999079':lead.pagina,'entry.1327251240':lead.data});for(let i=0;i<3&&!salvo;i++){try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdgfHXDGUUl33-TcZ9KRpILw-SLTuhZrG-A3dwyB9_hglVGMg/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:fd,signal:AbortSignal.timeout(8000)});salvo=true}catch{await new Promise(k=>setTimeout(k,700))}}
+  let salvo=false;const fd=new URLSearchParams({'entry.2032610334':lead.nome,'entry.1536070902':lead.whats,'entry.2062376268':lead.email,'entry.1445957611':lead.horario||'','entry.663371366':lead.origem,'entry.1849999079':lead.pagina,'entry.1327251240':lead.data,'entry.1668247087':lead.prazo,'entry.1488636246':lead.pagto});for(let i=0;i<3&&!salvo;i++){try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdgfHXDGUUl33-TcZ9KRpILw-SLTuhZrG-A3dwyB9_hglVGMg/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:fd,signal:AbortSignal.timeout(8000)});salvo=true}catch{await new Promise(k=>setTimeout(k,700))}}
   if(salvo){try{window.fbq&&fbq('track','Lead',{content_name:'Apartamento 227'})}catch{}
   try{window.gtag&&gtag('event','generate_lead',{form:'r227'})}catch{}}else{w.querySelector('.ok h3').textContent='Falta um toque.';w.querySelector('.ok p').textContent='Sua conexão falhou no envio. Toque abaixo para mandar seu contato direto pelo WhatsApp.'}
-  const msg=`Olá! Vi o anúncio do apartamento de 227 m² com 3 suítes e quero agendar uma visita.\nNome: ${nome}\nMelhor horário: ${lead.horario}`;
+  const msg=`Olá! Vi o anúncio do apartamento de 227 m² com 3 suítes e quero agendar uma visita.\nNome: ${nome}\nMelhor horário: ${lead.horario}\nQuando pretendo comprar: ${lead.prazo}\nComo pretendo comprar: ${lead.pagto}`;
   w.querySelector('.wa').href=`https://wa.me/${CFG.whats}?text=${encodeURIComponent(msg)}`;f.style.display='none';w.querySelector('.ok').classList.add('on')})});
 
 // motion
