@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,200;100,300;100,400;100,500&display=swap" rel="stylesheet">
 <!-- PIXEL_META -->
-<!-- GA4 -->
+<!-- GA4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-VHGK12C8S6"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-VHGK12C8S6');</script>
 <style>
 :root{--f:'Archivo',system-ui,sans-serif;--dk:#0e1522;--dk2:#16202f;--iv:#f3efe8;--iv2:#e9e4da;--mut:#9aa3b0;--mut2:#5f5a52;--bz:#a8774f;--lt:#d9ab80;--e:cubic-bezier(.22,1,.36,1);--g:linear-gradient(100deg,#e7c29a 0%,#c4935f 45%,#9c6b45 100%)}
 *{box-sizing:border-box}[hidden]{display:none!important}
@@ -357,9 +357,9 @@ document.querySelectorAll('.fwrap').forEach(w=>{const f=w.querySelector('form'),
   if(nome.length<2){err.textContent='Informe seu nome.';return}if(whats.length<10){err.textContent='Informe um WhatsApp com DDD.';return}if(!d.get('lgpd')){err.textContent='Marque a autorização de contato para continuar.';return}
   const lead={data:new Date().toLocaleString('pt-BR'),nome,whats,email:d.get('email')||'',metragem:'227 m² · 3 suítes',quer:'Visita',horario:d.get('horario'),origem:utm||'direto',pagina:'r227'};
   sb.disabled=true;sb.textContent='Enviando…';
-  try{const fd=new URLSearchParams({'entry.2032610334':lead.nome,'entry.1536070902':lead.whats,'entry.2062376268':lead.email,'entry.1445957611':lead.horario||'','entry.663371366':lead.origem,'entry.1849999079':lead.pagina,'entry.1327251240':lead.data});await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdgfHXDGUUl33-TcZ9KRpILw-SLTuhZrG-A3dwyB9_hglVGMg/formResponse',{method:'POST',mode:'no-cors',body:fd})}catch{}
-  try{window.fbq&&fbq('track','Lead',{content_name:'Apartamento 227'})}catch{}
-  try{window.gtag&&gtag('event','generate_lead',{form:'r227'})}catch{}
+  let salvo=false;const fd=new URLSearchParams({'entry.2032610334':lead.nome,'entry.1536070902':lead.whats,'entry.2062376268':lead.email,'entry.1445957611':lead.horario||'','entry.663371366':lead.origem,'entry.1849999079':lead.pagina,'entry.1327251240':lead.data});for(let i=0;i<3&&!salvo;i++){try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdgfHXDGUUl33-TcZ9KRpILw-SLTuhZrG-A3dwyB9_hglVGMg/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:fd,signal:AbortSignal.timeout(8000)});salvo=true}catch{await new Promise(k=>setTimeout(k,700))}}
+  if(salvo){try{window.fbq&&fbq('track','Lead',{content_name:'Apartamento 227'})}catch{}
+  try{window.gtag&&gtag('event','generate_lead',{form:'r227'})}catch{}}else{w.querySelector('.ok h3').textContent='Falta um toque.';w.querySelector('.ok p').textContent='Sua conexão falhou no envio. Toque abaixo para mandar seu contato direto pelo WhatsApp.'}
   const msg=`Olá! Vi o anúncio do apartamento de 227 m² com 3 suítes e quero agendar uma visita.\nNome: ${nome}\nMelhor horário: ${lead.horario}`;
   w.querySelector('.wa').href=`https://wa.me/${CFG.whats}?text=${encodeURIComponent(msg)}`;f.style.display='none';w.querySelector('.ok').classList.add('on')})});
 
