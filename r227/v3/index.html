@@ -357,7 +357,7 @@ document.querySelectorAll('.fwrap').forEach(w=>{const f=w.querySelector('form'),
   if(nome.length<2){err.textContent='Informe seu nome.';return}if(whats.length<10){err.textContent='Informe um WhatsApp com DDD.';return}if(!d.get('lgpd')){err.textContent='Marque a autorização de contato para continuar.';return}
   const lead={data:new Date().toLocaleString('pt-BR'),nome,whats,email:d.get('email')||'',metragem:'227 m² · 3 suítes',quer:'Visita',horario:d.get('horario'),origem:utm||'direto',pagina:'r227'};
   sb.disabled=true;sb.textContent='Enviando…';
-  if(CFG.sheet.startsWith('https://')){try{await fetch(CFG.sheet,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)})}catch{}}
+  try{const fd=new URLSearchParams({'entry.2032610334':lead.nome,'entry.1536070902':lead.whats,'entry.2062376268':lead.email,'entry.1445957611':lead.horario||'','entry.663371366':lead.origem,'entry.1849999079':lead.pagina,'entry.1327251240':lead.data});await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdgfHXDGUUl33-TcZ9KRpILw-SLTuhZrG-A3dwyB9_hglVGMg/formResponse',{method:'POST',mode:'no-cors',body:fd})}catch{}
   try{window.fbq&&fbq('track','Lead',{content_name:'Apartamento 227'})}catch{}
   try{window.gtag&&gtag('event','generate_lead',{form:'r227'})}catch{}
   const msg=`Olá! Vi o anúncio do apartamento de 227 m² com 3 suítes e quero agendar uma visita.\nNome: ${nome}\nMelhor horário: ${lead.horario}`;
