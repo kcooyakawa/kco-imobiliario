@@ -72,17 +72,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .leg.fechada{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .mais{color:#a8a8a8;padding:2px 14px;font-size:13.5px}
 .tags{color:#e0f1ff}
-/* formulário instantâneo */
-.form{position:absolute;inset:0;background:linear-gradient(#0d1626f2,#0b1220fa);display:none;flex-direction:column;justify-content:center;padding:28px 24px;gap:12px;text-align:center}
-.form.on{display:flex;animation:sobe .45s cubic-bezier(.2,.8,.2,1)}
-@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.form h3{text-wrap:balance;font-weight:300;font-size:30px;letter-spacing:-.01em}
-.form h3 span{background:linear-gradient(90deg,#c9a46a,#f0dcb2,#a8824b);-webkit-background-clip:text;color:transparent;font-weight:400}
-.form p{font-size:13.5px;color:#cfd6e2;text-wrap:balance}
-.form input{width:100%;background:#ffffff10;border:1px solid #ffffff2a;border-radius:10px;padding:13px 14px;color:#fff;font-size:15px}
-.form .env{background:linear-gradient(90deg,#b8915a,#e2c58f);color:#141009;font-weight:700;border-radius:10px;padding:14px;font-size:15px}
-.form small{font-size:11px;color:#8c97a8}
-.form .rever{font-size:12.5px;color:#cfd6e2;text-decoration:underline}
+/* fim do vídeo: último quadro continua à vista e o botão leva para a landing */
+.fim{position:absolute;left:0;right:0;bottom:0;display:none;flex-direction:column;align-items:center;gap:6px;padding:70px 24px 18px;background:linear-gradient(#0000,#000c)}
+.fim.on{display:flex;animation:sobe .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes sobe{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.fim a{width:100%;max-width:320px;text-align:center;background:linear-gradient(90deg,#b8915a,#e2c58f);color:#141009;font-weight:700;border-radius:10px;padding:14px;font-size:15px}
+.fim button{min-height:44px;padding:0 16px;font-size:13px;color:#fff;text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.fim.on{animation:none}}
 .sobre{padding:22px 18px 40px;color:#9a9a9a;font-size:12.5px;text-align:center;text-wrap:balance}
 /* visualizador */
 .vis{position:fixed;inset:0;background:#000;z-index:10;overflow-y:auto;display:none}
@@ -122,7 +118,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
   <div class="grid" id="grid"></div>
   <div class="feed" id="feed"></div>
-  <div class="sobre">Filme, vídeos e carrosséis com as legendas que vão no ar. Os vídeos terminam no formulário, e os carrosséis e posts levam para a landing page.</div>
+  <div class="sobre">Filme, vídeos e carrosséis com as legendas que vão no ar. Os vídeos, os carrosséis e os posts levam para a landing page.</div>
 </div>
 
 <div class="vis" id="vis">
@@ -141,11 +137,11 @@ let SOM=false;
 const LP="https://kcooyakawa.github.io/kco-imobiliario/r227/v3/";
 const TAGS="\n\n#altopadrao #apartamentodeluxo #imoveissp #zonasulsp #morarbem #prontoparamorar";
 const posts=[
- {id:"filme",tipo:"video",src:"f.mp4",capa:"capa.jpg",views:"18,4 mil",cta:"Agendar visita privada",
+ {id:"filme",tipo:"video",src:"f.mp4",capa:"capa.jpg",views:"18,4 mil",cta:"Saiba mais",
   leg:"Imóvel pronto. Sem esperar a construtora.\n\nUm apartamento de 227 m² ao lado do parque, para você finalizar do seu jeito. Três suítes, quatro vagas, hall privativo e serviços de hotel quando você precisar.\n\nÉ uma unidade única, e a visita é com hora marcada. Toque em Agendar visita privada.\n\nImagens e decoração meramente ilustrativas."},
- {id:"decorado",tipo:"video",src:"apto.mp4",capa:"d.jpg",views:"9.870",cta:"Receber o tour completo",
+ {id:"decorado",tipo:"video",src:"apto.mp4",capa:"d.jpg",views:"9.870",cta:"Saiba mais",
   leg:"Prédio pronto. Seu projeto, do seu jeito.\n\nInspire-se no decorado de 196 m² do mesmo empreendimento: living amplo, cozinha integrada e suítes com closet. O apartamento à venda tem 227 m² e está esperando a sua cara.\n\nInspiração: decorado de 196 m². Imagens ilustrativas."},
- {id:"tour",tipo:"video",src:"t.mp4",capa:"t.jpg",views:"7.215",cta:"Quero ver pessoalmente",
+ {id:"tour",tipo:"video",src:"t.mp4",capa:"t.jpg",views:"7.215",cta:"Saiba mais",
   leg:"Olha esse 227 m² hoje. Agora olha como ele pode ficar.\n\nImóvel pronto: nada de esperar 3 anos de obra, aqui é só personalizar. Três suítes, living integrado à varanda e espaço de sobra para a família.\n\nAs imagens mobiliadas são uma projeção ilustrativa de decoração."},
  {id:"apto",tipo:"car",fotos:"abcdefg".split("").map(l=>"c/carrossel-apartamento-"+l+".jpg"),cta:"Saiba mais",
   leg:"Imóvel pronto. 227 m² ao lado do parque.\n\nPara você finalizar do seu jeito. Arraste e conheça cada ambiente:\n\n→ Living com luz natural o dia todo\n→ Três suítes e quatro vagas\n→ Hall privativo\n→ Kit conforto: persianas automatizadas, tomadas USB e infra para ar-condicionado\n\nToque em Saiba mais."},
@@ -182,13 +178,8 @@ function montar(p,anuncio){
   if(p.tipo==="video"){
     media=`<div class="media v"><video src="${p.src}" poster="${p.capa}" playsinline autoplay preload="metadata"></video>
       <button class="som">🔊</button>
-      <div class="form">
-        <h3><span>227 m²</span> ao lado do parque</h3>
-        <p>Atendimento individual com especialista. Endereço sob consulta.</p>
-        <input placeholder="Nome completo" autocomplete="off">
-        <input placeholder="WhatsApp" inputmode="tel" autocomplete="off">
-        <a class="env" href="${LP}#contato" target="_blank">Enviar</a>
-        <small>Ao enviar, você vai para a página do apartamento.</small>
+      <div class="fim">
+        <a href="${LP}" target="_blank">Saiba mais</a>
         <button class="rever">Assistir de novo</button>
       </div></div>`;
   }else{
@@ -197,7 +188,7 @@ function montar(p,anuncio){
       ${n>1?`<span class="cont">1/${n}</span><button class="seta e" hidden>‹</button><button class="seta d">›</button>`:""}</div>`;
   }
   el.innerHTML=head+media+
-   `<a class="cta" href="${p.tipo==="video"?"#":LP}" ${p.tipo==="video"?"data-form":'target="_blank"'}>${p.cta}<span>›</span></a>`+
+   `<a class="cta" href="${LP}" target="_blank">${p.cta}<span>›</span></a>`+
    (p.fotos&&p.fotos.length>1?`<div class="pontos">${p.fotos.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div>`:"")+
    `<div class="barra"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="m21 3-9.5 9.5M21 3l-6.5 18-3-8.5L3 9.5 21 3Z"/></svg></div>`+
    `<div class="leg fechada"><b>w3w.imoveis</b> ${p.leg}<span class="tags">${TAGS}</span></div><button class="mais">mais</button>`;
@@ -213,14 +204,14 @@ function montar(p,anuncio){
     e.onclick=()=>tr.scrollBy({left:-tr.clientWidth,behavior:"smooth"});
     d.onclick=()=>tr.scrollBy({left:tr.clientWidth,behavior:"smooth"});
   }
-  // vídeo + formulário no fim
+  // vídeo: no fim aparece o botão para a landing
   const v=el.querySelector("video");
   if(v){
-    const f=el.querySelector(".form"),s=el.querySelector(".som");
+    const f=el.querySelector(".fim"),s=el.querySelector(".som");
     v.onclick=()=>v.paused?v.play():v.pause();
     s.onclick=e=>{e.stopPropagation();v.muted=!v.muted;window.SOM=!v.muted;s.textContent=v.muted?"🔇":"🔊"};
     v.onended=()=>f.classList.add("on");
-    el.querySelector("[data-form]").onclick=ev=>{ev.preventDefault();v.pause();f.classList.add("on")};
+    el.querySelectorAll(".cta,.fim a").forEach(a=>a.addEventListener("click",()=>v.pause()));
     el.querySelector(".rever").onclick=()=>{f.classList.remove("on");v.currentTime=0;v.play()};
     new IntersectionObserver(es=>es.forEach(x=>{if(f.classList.contains("on"))return;x.isIntersecting?tocar(v,s):v.pause()}),{threshold:.6}).observe(v);
   }
