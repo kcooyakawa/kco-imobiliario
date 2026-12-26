@@ -29,7 +29,7 @@ section{padding:clamp(88px,12vw,176px) var(--m) 0}img,video{display:block;width:
 </style>
 <header class="top"><div><img class="marca" src="i/w3w.png" alt="W3W Imóveis"><h1>Que o giz<br>esteja com você</h1>
 <p>A segunda campanha do 227 m² começa com um filme novo. Ele convida a pessoa a imaginar a própria casa e mostra o que o imóvel já entrega.</p></div>
-<div class="film"><video src="v/giz.mp4" poster="i/c-giz.jpg" preload="none" playsinline></video><button aria-label="Assistir ao filme do giz"><span>Assistir, 44 s</span></button></div></header>
+<div class="film"><video src="v/giz2.mp4" poster="i/b-giz.jpg" preload="none" playsinline></video><button aria-label="Assistir ao filme do giz"><span>Assistir, 44 s</span></button></div></header>
 
 <style>
 .ideia{display:grid;gap:28px}.ideia p{max-width:34em}
@@ -58,7 +58,7 @@ section{padding:clamp(88px,12vw,176px) var(--m) 0}img,video{display:block;width:
 <section><h2 class="in">Três filmes na segunda campanha</h2>
 <div class="fases">
 <article class="in"><div class="film"><video src="v/principal.mp4" poster="i/c-principal.jpg" preload="none" playsinline></video><button aria-label="Assistir ao filme principal"><span>Assistir</span></button></div><div><b>Continua no ar</b><h3>Filme principal</h3><p>Apresenta o imóvel completo. A Meta ainda está aprendendo para quem entregar, então fica exatamente como está.</p></div></article>
-<article class="in" style="--d:1"><div class="film"><video src="v/giz.mp4" poster="i/s2.jpg" preload="none" playsinline></video><button aria-label="Assistir ao filme do giz"><span>Assistir</span></button></div><div><b>Entra agora</b><h3>Filme do giz</h3><p>Desperta o desejo. Fala com quem ainda não estava procurando, mas se imagina ali.</p></div></article>
+<article class="in" style="--d:1"><div class="film"><video src="v/giz2.mp4" poster="i/b2.jpg" preload="none" playsinline></video><button aria-label="Assistir ao filme do giz"><span>Assistir</span></button></div><div><b>Entra agora</b><h3>Filme do giz</h3><p>Desperta o desejo. Fala com quem ainda não estava procurando, mas se imagina ali.</p></div></article>
 <article class="in" style="--d:2"><div class="film"><video src="v/decorado.mp4" poster="i/c-decorado.jpg" preload="none" playsinline></video><button aria-label="Assistir ao vídeo do apartamento"><span>Assistir</span></button></div><div><b>Entra agora</b><h3>Vídeo do apartamento</h3><p>Só imagem e lettering. Mostra os ambientes com calma, para quem quer ver de perto.</p></div></article>
 </div></section>
 
@@ -90,7 +90,7 @@ footer{padding:0 var(--m) 48px;font-size:16px}footer p{max-width:44em}
 
 <script>{
 const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
-$('#tira').innerHTML=[['A pergunta','Uma mão risca o chão: como você imagina os seus 227 metros?'],['O sofá','Ela corre e pula. O sofá só existe em giz, até ela cair nele.'],['O brinde','A mesa desenhada na varanda vira jantar ao pôr do sol.'],['A dança','Anoitece, e a sala inteira vira pista.'],['O que já vem','Kit conforto e lazer completo, em imagens reais.'],['Perto de tudo','O caminho até o parque, o shopping e o aeroporto.'],['A assinatura','Sobra o giz no chão. O próximo desenho é de quem assiste.']].map((c,i)=>`<figure><img src="i/s${i+1}.jpg" alt="Cena do filme: ${c[0].toLowerCase()}" width="540" height="960" loading="lazy"><figcaption><h3>${c[0]}</h3>${c[1]}</figcaption></figure>`).join('');
+$('#tira').innerHTML=[['A pergunta','Uma mão risca o chão: como você imagina os seus 227 metros?'],['O sofá','Ela corre e pula. O sofá só existe em giz, até ela cair nele.'],['O brinde','A mesa desenhada na varanda vira jantar ao pôr do sol.'],['A dança','Anoitece, e a sala inteira vira pista.'],['O que já vem','Kit conforto e lazer completo, em imagens reais.'],['Perto de tudo','O caminho até o parque, o shopping e o aeroporto.'],['A assinatura','Sobra o giz no chão. O próximo desenho é de quem assiste.']].map((c,i)=>`<figure><img src="i/b${i+1}.jpg" alt="Cena do filme: ${c[0].toLowerCase()}" width="540" height="960" loading="lazy"><figcaption><h3>${c[0]}</h3>${c[1]}</figcaption></figure>`).join('');
 $$('.film').forEach(f=>{const v=f.querySelector('video'),b=f.querySelector('button');b.onclick=()=>{$$('video').forEach(o=>o!==v&&o.pause());f.classList.add('toca');b.hidden=true;b.style.display='none';v.controls=true;v.play().catch(()=>{});v.focus()}});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});$$('.in').forEach(e=>io.observe(e));
 const c=$('#giz'),x=c.getContext('2d');let r=1,W=0,H=0,tr=[],run=0;
